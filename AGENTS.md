@@ -1,0 +1,4 @@
+# Stanley eğitim mağazası
+Nuxt 3 ve Vue 3 Composition API kullan. Vue dosyalarında script setup lang="ts", TypeScript strict ve merkezi types zorunlu. any kullanma. Bileşen adları PascalCase, composable adları use ile başlar.
+Atomlar bağımsızdır. Moleküller yalnızca prop ve emit kullanır. Organizmalar store ve composable kullanabilir. Layout yalnız iskelettir. Sayfa veri ve SEO sorumluluğunu taşır.
+Katalog Express JSON, kişisel kayıtlar Firebase üzerinden yönetilir. Anahtar kaydetme. Stanley API çağrısı yapma. Ticari yayın ve gerçek ödeme yasaktır. Testleri çalıştır ve AI-LOG.md dosyasını güncelle.
