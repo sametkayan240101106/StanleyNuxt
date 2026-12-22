@@ -1,1 +1,38 @@
-{"name":"summit-store","private":true,"type":"module","scripts":{"dev":"nuxt dev","api":"tsx server-api/index.ts","build":"nuxt build","generate":"nuxt generate","check":"nuxt typecheck","test":"vitest run","postinstall":"nuxt prepare"},"dependencies":{"nuxt":"3","vue":"3","vue-router":"4","pinia":"3","@pinia/nuxt":"0.11","express":"5","firebase":"12","cors":"2"},"devDependencies":{"typescript":"5","vue-tsc":"3","@types/node":"24","tsx":"4","@types/express":"5","@types/cors":"2","vitest":"4","prettier":"3"}}
+{
+  "name": "summit-store",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "api": "tsx server-api/index.ts",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "check": "nuxt typecheck",
+    "test": "vitest run",
+    "postinstall": "nuxt prepare",
+    "demo": "node scripts/start.mjs",
+    "seed": "node scripts/seed.mjs",
+    "emulators": "npx --yes --package firebase-tools@15.40.0 firebase emulators:start --project demo-stanley --only auth,firestore",
+    "start": "node .output/server/index.mjs"
+  },
+  "dependencies": {
+    "nuxt": "3",
+    "vue": "3",
+    "vue-router": "4",
+    "pinia": "3",
+    "@pinia/nuxt": "0.11",
+    "express": "5",
+    "firebase": "12",
+    "cors": "2"
+  },
+  "devDependencies": {
+    "typescript": "5",
+    "vue-tsc": "3",
+    "@types/node": "24",
+    "tsx": "4",
+    "@types/express": "5",
+    "@types/cors": "2",
+    "vitest": "4",
+    "prettier": "3"
+  }
+}
