@@ -732,3 +732,53 @@ body:has(dialog[open]) {
 .wrap h1 {
   text-transform: capitalize;
 }
+.gift,
+.storyImages {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: center;
+}
+.gift {
+  background: #f4f3ee;
+  padding: 4vw;
+  margin: 24px 0;
+}
+.gift .photo {
+  mix-blend-mode: multiply;
+}
+.gift .chips {
+  display: flex;
+  flex-wrap: wrap;
+}
+.gift button {
+  width: 62px;
+  background: white;
+  border-radius: 50%;
+  overflow: hidden;
+}
+.gift button[aria-pressed="true"] {
+  outline: 2px solid #111;
+}
+.storyImages a:first-child {
+  grid-column: 1/-1;
+}
+.storyImages img {
+  object-fit: contain;
+  max-height: 70vh;
+}
+.story p {
+  max-width: 64ch;
+}
+.storyImages {
+  margin: 28px 0;
+}
+@media (max-width: 740px) {
+  .gift,
+  .storyImages {
+    grid-template-columns: 1fr;
+  }
+  .gift button {
+    width: 45px;
+  }
+}
