@@ -1,0 +1,4913 @@
+{
+  "/pages/rewards": {
+    "targets": [
+      "/pages/stanley-club-loyalty-terms-and-conditions",
+      "/pages/stanley-1913-club"
+    ],
+    "photos": [
+      "/media/4db12c6bb2cdd8fb9d39.jpg",
+      "/media/2de76efffc5742605b6b.png",
+      "/media/e0fd345e84e26e087cac.png",
+      "/media/4f2bda0afcd260fefb64.png",
+      "/media/fb9e13fd4e7401f605b4.png"
+    ]
+  },
+  "/pages/contact-help-support": {
+    "targets": [
+      "/pages/contact",
+      "/pages/contact-warranty"
+    ],
+    "photos": []
+  },
+  "/pages/holiday-gift-guide": {
+    "targets": [
+      "/products/the-quencher-protour-flip-straw-tumbler-40-oz",
+      "/products/the-quencher-h2-0-flowstate-tumbler-40-oz",
+      "/products/adventure-quencher-travel-tumbler-40-oz",
+      "/products/clutch-bottle-16-oz",
+      "/products/the-quencher-h2-0-flowstate-tumbler-30-oz",
+      "/products/the-transit-2-0-flip-top-mug-16-oz",
+      "/products/adventure-cooler-16-qt",
+      "/products/adventure-happy-hour-cocktail-shaker-set",
+      "/products/the-iceflow-flip-straw-tumbler-30-oz",
+      "/products/the-all-day-slim-bottle-20-oz",
+      "/products/the-all-day-slim-bottle-34-oz",
+      "/products/the-everyday-slim-can-cooler-cup-10-oz",
+      "/collections/gifts-for-her",
+      "/collections/gifts-for-him",
+      "/collections/holiday-collection"
+    ],
+    "photos": [
+      "/media/6477a47f7df7502b8d33.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/9defd6598a46d335b071.jpg",
+      "/media/69e0de4ffd7814b2870c.jpg",
+      "/media/5cb1445cdd3ec8dff966.png",
+      "/media/47468711959f49bcbefd.png",
+      "/media/d73817e27fc610a8c458.png",
+      "/media/d81defbe5b76a64f185f.png"
+    ]
+  },
+  "/pages/store-locator": {
+    "targets": [],
+    "photos": []
+  },
+  "/pages/privacy-policy": {
+    "targets": [
+      "/pages/terms-of-service",
+      "/pages/consumer-rights-privacy-form"
+    ],
+    "photos": []
+  },
+  "/pages/mobile-messaging-terms": {
+    "targets": [
+      "/pages/terms-of-service",
+      "/pages/privacy-policy"
+    ],
+    "photos": []
+  },
+  "/pages/terms-of-service": {
+    "targets": [
+      "/pages/privacy-policy"
+    ],
+    "photos": []
+  },
+  "/pages/refer-a-friend": {
+    "targets": [
+      "/pages/refer-a-friend-terms-and-conditions"
+    ],
+    "photos": []
+  },
+  "/policies/privacy-policy": {
+    "targets": [
+      "/pages/terms-of-service",
+      "/pages/consumer-rights-privacy-form"
+    ],
+    "photos": []
+  },
+  "/pages/order-tracking": {
+    "targets": [],
+    "photos": []
+  },
+  "/pages/contact": {
+    "targets": [
+      "/pages/faq",
+      "/pages/contact-help-support",
+      "/pages/contact-warranty"
+    ],
+    "photos": [
+      "/media/d3c75155352fe906bccd.jpg"
+    ]
+  },
+  "/pages/about-stanley": {
+    "targets": [
+      "/pages/take-back-program",
+      "/pages/stanley-1913-creators-fund",
+      "/pages/sustainability"
+    ],
+    "photos": [
+      "/media/bd6641a7dae772e308d3.jpg",
+      "/media/5c5173874c98890ef750.jpg",
+      "/media/8c0ad42c833f4697a041.jpg",
+      "/media/908d2929d8b9cd8e4055.jpg",
+      "/media/574674f7007467f3c4d7.jpg",
+      "/media/73521df84710765fbf0b.jpg",
+      "/media/6029c1f970782f13e220.jpg",
+      "/media/f3fe717e579d91906f65.jpg",
+      "/media/846c274d0095dd5d085d.jpg"
+    ]
+  },
+  "/blogs/careers/current-openings": {
+    "targets": [],
+    "photos": [
+      "/media/280a8fd0f7f9a0892c2f.jpg"
+    ]
+  },
+  "/pages/newsroom": {
+    "targets": [
+      "/blogs/stanley-1913-newsroom/stanley-1913-x-nest-spotlight-art-that-moves-you-and-moves-with-you",
+      "/blogs/stanley-1913-newsroom/the-no-regrets-gift-guide",
+      "/blogs/stanley-1913-newsroom/made-with-love-from-the-oldest-heritage-textile-studio-in-bangalore-india-to-you",
+      "/blogs/stanley-1913-newsroom/concepts-and-stanley-1913-unveil-limited-edition-design-forward-collaboration-launching-october-17",
+      "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-and-devin-booker-launch-expansive-new-collection-in-brand-s-first-nba-partnership",
+      "/blogs/stanley-1913-newsroom/stanley-1913-doubles-down-on-partnership-with-togethxr-amplifying-shared-commitment-to-women-s-sports",
+      "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-named-to-fast-company-s-prestigious-list-of-the-100-best-workplaces-for-innovators",
+      "/blogs/stanley-1913-newsroom/stanley-1913-and-brazilian-born-fashion-brand-farm-rio-capture-the-spirit-of-summer-with-lush-tropical-lineup",
+      "/blogs/stanley-1913-newsroom/stanley-1913-deepens-partnership-with-charity-water",
+      "/pages/take-back-program",
+      "/pages/contact",
+      "/collections/new-arrivals",
+      "/products/the-all-day-madeleine-mini-cooler-backpack-20-can-14-qt-13-2-l",
+      "/products/the-all-day-julienne-mini-cooler-10-can-7-4-qt-7-0-l",
+      "/products/the-transit-flip-top-mug-20-oz-1",
+      "/products/the-transit-flip-top-mug-16-oz-1",
+      "/products/the-everyday-can-cooler-cup-10-oz-dotd1",
+      "/products/vitalize-shaker-bottle-20-oz-arsenal",
+      "/products/wellspring-bottle-16-oz-arsenal",
+      "/products/district-pulse-mug-12-oz-arsenal",
+      "/products/district-pulse-mug-12-oz-psg",
+      "/products/wellspring-bottle-16-oz-psg",
+      "/products/vitalize-shaker-bottle-20-oz-psg",
+      "/products/the-quencher-h2-o-ornament-set"
+    ],
+    "photos": [
+      "/media/9935e546cc9849d88272.jpg",
+      "/media/abb07196d1859363836a.jpg",
+      "/media/2536e4b3d707d5cf1e3a.jpg",
+      "/media/defd04e911ca63a49706.jpg",
+      "/media/9a1bb62f8064bd5b5a41.jpg",
+      "/media/e11743eced9f273628cc.jpg",
+      "/media/4f05f4652bc80850ef28.jpg",
+      "/media/b0b4e8fcc817f7abdae2.png",
+      "/media/7d2fa5513d72fdb2a3e9.png"
+    ]
+  },
+  "/pages/stanley-1913-creators-fund": {
+    "targets": [],
+    "photos": [
+      "/media/b73271b4c561f75f40c9.jpg",
+      "/media/e9cc2aa2b9503d1e37c0.png",
+      "/media/38080dd76dea79dc883f.jpg",
+      "/media/ff9a88426f41301171d6.jpg",
+      "/media/d0f0348ae614855d19d4.png",
+      "/media/83df3bc261e418c28823.jpg",
+      "/media/ec9e1620401f5f3ca58e.jpg",
+      "/media/b761e7906dd14c3df6f7.png",
+      "/media/692e88ac22d85e2c339f.jpg"
+    ]
+  },
+  "/pages/sustainability": {
+    "targets": [
+      "/products/classic-legendary-bottle-1-5-qt",
+      "/products/the-quencher-protour-flip-straw-tumbler-30-oz-83",
+      "/products/midi-mini-lunch-boxes-4-qt",
+      "/products/quencher-h2o-flowstate-tumbler-lid-40-oz",
+      "/pages/take-back-program",
+      "/pages/stanley-1913-x-charity-water",
+      "/pages/stanley-1913-creators-fund",
+      "/collections/stanley-1913-x-nest-collab"
+    ],
+    "photos": [
+      "/media/411aad524e6231972d76.jpg",
+      "/media/82da566b97b4793acc95.jpg",
+      "/media/52425154c028eda7c693.jpg",
+      "/media/05906e06cbeea1a4b065.jpg",
+      "/media/cb912759897359448e5a.jpg",
+      "/media/3a71916300d7e4e7a4ce.jpg",
+      "/media/d18eb2f80ee0d251f543.jpg",
+      "/media/07477a3c4100cdba9a07.jpg",
+      "/media/1bab55bfe661278464cb.jpg"
+    ]
+  },
+  "/pages/take-back-program": {
+    "targets": [
+      "/pages/sustainability",
+      "/pages/take-back-faq",
+      "/pages/take-back-terms-and-conditions"
+    ],
+    "photos": [
+      "/media/0e00007b3f7194aa6e65.png",
+      "/media/68edd6b06ce0642c5caf.png",
+      "/media/4397cd1942b8c7807776.png",
+      "/media/7457a41348b3ce4cd965.png",
+      "/media/81657d4268f3a1e0d969.jpg"
+    ]
+  },
+  "/pages/blog": {
+    "targets": [
+      "/blogs/stanley-1913-reads",
+      "/blogs/stanley-1913-reads/how-to-keep-food-warm-for-lunch",
+      "/blogs/stanley-1913-reads/is-drinking-cold-water-bad-for-you",
+      "/blogs/stanley-1913-reads/soft-coolers-vs-hard-coolers-comparison",
+      "/blogs/stanley-1913-reads/soccer-gift-ideas",
+      "/blogs/stanley-1913-reads/best-golf-water-bottle",
+      "/blogs/stanley-1913-reads/easter-basket-ideas",
+      "/blogs/stanley-1913-reads/types-of-water-bottles",
+      "/blogs/stanley-1913-reads/the-best-road-trip-snacks",
+      "/blogs/stanley-1913-reads/soccer-mom-essentials",
+      "/pages/stanley-creators-fund",
+      "/blogs/sustainability",
+      "/blogs/sustainability/protecting-north-americas-wild-places-together",
+      "/blogs/sustainability/women-in-conservation-elizabeth-lillard",
+      "/blogs/sustainability/women-in-conservation-jennifer-schall",
+      "/blogs/sustainability/women-in-conservation-tessa-shetter",
+      "/blogs/outdoor-social/embracing-movement-goals-with-help-from-your-stanley",
+      "/blogs/recipes",
+      "/blogs/recipes/post-workout-snacks",
+      "/blogs/recipes/heat-and-fill-your-stanley-mug-trending-global-beverage-recipes-to-elevate-your-morning-introduction",
+      "/blogs/recipes/make-your-holidays-a-little-sweeter",
+      "/blogs/recipes/end-of-summer-cocktails-with-recipe-developer-nasim-lahbichi",
+      "/blogs/recipes/whiskey-cocktails-summer",
+      "/blogs/recipes/glamp-cooking-with-stephanie-tea",
+      "/blogs/recipes/stanley-style-barbeque-grilling-favorites",
+      "/blogs/recipes/bacon-guacamole-dip",
+      "/blogs/recipes/recipe-three-smoothies-to-fill-up-your-stanley",
+      "/blogs/how-to-guides",
+      "/blogs/how-to-guides/how-to-clean-a-stainless-steel-water-bottle",
+      "/blogs/how-to-guides/cooler-size-guide",
+      "/blogs/how-to-guides/gym-bag-essentials",
+      "/blogs/how-to-guides/how-to-wash-a-lunch-box",
+      "/blogs/how-to-guides/how-to-get-coffee-stains-out-of-mugs",
+      "/blogs/how-to-guides/how-to-stay-hydrated",
+      "/blogs/how-to-guides/how-many-water-bottles-should-i-drink-a-day",
+      "/blogs/how-to-guides/tips-and-ideas-for-hosting-spring-outdoor-party",
+      "/blogs/how-to-guides/10-unique-ideas-for-hosting-a-spring-themed-get-together-for-adults",
+      "/collections/adventure-quencher-travel-tumblers",
+      "/collections/iceflow",
+      "/collections/tumblers",
+      "/collections/water-bottles",
+      "/collections/accessories"
+    ],
+    "photos": [
+      "/media/08784d0164110f705cb6.jpg",
+      "/media/2110c4a9305f813a5772.png",
+      "/media/d6eb91b6a75b0dbd645f.jpg",
+      "/media/fa077b3f3485595927bc.jpg",
+      "/media/b3c887b5da05963545ba.jpg",
+      "/media/64165a07614770c1ede9.jpg",
+      "/media/30c828adfa9b107eaa2e.jpg",
+      "/media/f03fbe182322fd9439a0.jpg",
+      "/media/f2289152ff2029dabff4.jpg"
+    ]
+  },
+  "/pages/affiliate-program": {
+    "targets": [],
+    "photos": [
+      "/media/87493a6a9f0706d6fd06.jpg",
+      "/media/5ae2dc53b8bd7582b8bb.jpg",
+      "/media/325c61dcc7c4385e4510.jpg",
+      "/media/8242f8845454561d5777.png",
+      "/media/905d90b1405a54a174dc.jpg",
+      "/media/b83507f3bc5369bb10dd.jpg",
+      "/media/d55f862e4f052c27f9d5.jpg",
+      "/media/923f45cbf9e995d98cab.jpg"
+    ]
+  },
+  "/pages/stanley-1913-club": {
+    "targets": [
+      "/pages/stanley-club-loyalty-terms-and-conditions"
+    ],
+    "photos": [
+      "/media/4db12c6bb2cdd8fb9d39.jpg",
+      "/media/2de76efffc5742605b6b.png",
+      "/media/e0fd345e84e26e087cac.png",
+      "/media/4f2bda0afcd260fefb64.png",
+      "/media/fb9e13fd4e7401f605b4.png"
+    ]
+  },
+  "/pages/site-map": {
+    "targets": [
+      "/collections/all",
+      "/collections/best-selling-products",
+      "/collections/water-bottle-holder",
+      "/collections/recycled-stainless-steel",
+      "/collections/can-cooler-cups",
+      "/collections/straws",
+      "/collections/soft-cooler-bags-collection",
+      "/collections/the-all-day-slim-bottle",
+      "/collections/transit-collection",
+      "/collections/shop-all",
+      "/collections/the-golden-hour-collection",
+      "/collections/pink",
+      "/collections/black-chroma-collection",
+      "/collections/hiking",
+      "/collections/deal-of-the-day",
+      "/collections/memorial-day-sale",
+      "/collections/barbie-x-stanley",
+      "/collections/post-malone-stanley-collab-2025",
+      "/collections/arsenal",
+      "/collections/stanley-x-frgmt-1",
+      "/collections/x-messi-collab",
+      "/collections/gifts-for-him",
+      "/collections/gifts-for-her",
+      "/collections/gifts-for-grads",
+      "/collections/gifts-for-teachers",
+      "/collections/gifts-for-fitness-lovers",
+      "/collections/holiday-collection",
+      "/collections/summer-gear-water-bottles",
+      "/collections/valentines-day"
+    ],
+    "photos": []
+  },
+  "/pages/faq": {
+    "targets": [
+      "/pages/order-tracking",
+      "/pages/contact-help-support",
+      "/pages/take-back-program",
+      "/pages/contact-warranty",
+      "/pages/product-warranty",
+      "/pages/soft-goods-product-warranty",
+      "/collections/accessories",
+      "/pages/terms-of-sale",
+      "/collections/stanley-create-custom",
+      "/pages/stanley-1913-club",
+      "/pages/stanley-creators-fund-info",
+      "/blogs/careers/current-openings",
+      "/pages/contact"
+    ],
+    "photos": [
+      "/media/903dfc1077b288b6d79a.jpg"
+    ]
+  },
+  "/pages/product-warranty": {
+    "targets": [
+      "/pages/contact-warranty"
+    ],
+    "photos": []
+  },
+  "/pages/soft-goods-product-warranty": {
+    "targets": [
+      "/pages/contact-warranty"
+    ],
+    "photos": []
+  },
+  "/pages/terms-of-sale": {
+    "targets": [],
+    "photos": []
+  },
+  "/pages/consumer-rights-privacy-form": {
+    "targets": [],
+    "photos": []
+  },
+  "/pages/responsible-supply-chain-statement": {
+    "targets": [],
+    "photos": [
+      "/media/2625a4a3a5879f34456d.png"
+    ]
+  },
+  "/pages/ip": {
+    "targets": [],
+    "photos": [
+      "/media/3cec2ff971d00f7d6a62.png"
+    ]
+  },
+  "/pages/since-1913": {
+    "targets": [],
+    "photos": []
+  },
+  "/pages/photo-terms-page": {
+    "targets": [],
+    "photos": [
+      "/media/5f8f9aac28aa35db0d2b.jpg"
+    ]
+  },
+  "/pages/expertvoice": {
+    "targets": [
+      "/collections/adventure-series",
+      "/collections/all"
+    ],
+    "photos": [
+      "/media/2a45df887f71bf72b0ae.jpg",
+      "/media/8cb14bcdde6444393cb4.jpg",
+      "/media/27faf4f0121afab4c188.jpg",
+      "/media/9ea1b1d033c9406ba0b1.jpg"
+    ]
+  },
+  "/pages/cookie-declaration": {
+    "targets": [],
+    "photos": []
+  },
+  "/pages/travel-mugs-cups-tumblers": {
+    "targets": [
+      "/collections/water-bottles",
+      "/collections/barware",
+      "/collections/coolers",
+      "/collections/mugs-cups"
+    ],
+    "photos": []
+  },
+  "/pages/contact-warranty": {
+    "targets": [
+      "/pages/contact"
+    ],
+    "photos": []
+  },
+  "/pages/idme": {
+    "targets": [
+      "/collections/id-me",
+      "/products/assembly-backpack-21-qt-20-l",
+      "/products/the-iceflow-flip-straw-tumbler-30-oz",
+      "/products/the-iceflow-flip-straw-tumbler-20-oz",
+      "/products/assembly-lunch-box-3-7-qt-3-5-l",
+      "/products/adventure-quencher-travel-tumbler-20-oz",
+      "/products/adventure-quencher-travel-tumbler-straws-4-pack",
+      "/products/the-stay-hot-camp-mug-24-oz",
+      "/products/the-iceflow-flip-straw-jug-64-oz",
+      "/products/the-all-day-midi-mini-lunch-boxes-6-qt",
+      "/products/the-quick-flip-go-bottle-24-oz",
+      "/products/iceflow-flip-straw-tumbler-40-oz",
+      "/products/adventure-stacking-beer-pint-16-oz"
+    ],
+    "photos": [
+      "/media/40666f5a66c27c620fd4.jpg"
+    ]
+  },
+  "/pages/milestones-collection": {
+    "targets": [
+      "/collections/drinkware"
+    ],
+    "photos": []
+  },
+  "/pages/dads-grads-gifts": {
+    "targets": [
+      "/collections/gifts-for-dads",
+      "/collections/gifts-for-grads"
+    ],
+    "photos": []
+  },
+  "/pages/historical-clp-quencher": {
+    "targets": [
+      "/products/adventure-quencher-travel-tumbler-20-oz",
+      "/products/adventure-quencher-travel-tumbler-30-oz",
+      "/products/the-quencher-h2-0-flowstate-tumbler-30-oz-sc",
+      "/products/adventure-quencher-travel-tumbler-40-oz",
+      "/collections/accessories",
+      "/blogs/how-to-guides/how-to-properly-clean-your-stanley-products",
+      "/collections/mugs-cups"
+    ],
+    "photos": [
+      "/media/099a68cb3d25c7e7e6b7.png",
+      "/media/bbc7379ae36cb79a51b4.png",
+      "/media/c17d513413e615d17886.png",
+      "/media/615d88c0644278d0efa8.png",
+      "/media/5356f83ee2970267c25d.png",
+      "/media/210b17fb1dd3680927ab.jpg",
+      "/media/f3326256397eed068b18.jpg",
+      "/media/71d47da7980f0443824e.jpg"
+    ]
+  },
+  "/pages/refer": {
+    "targets": [],
+    "photos": []
+  },
+  "/pages/barbie-contest-ny": {
+    "targets": [],
+    "photos": []
+  },
+  "/pages/refer-a-friend-terms-and-conditions": {
+    "targets": [
+      "/pages/terms-of-service",
+      "/pages/privacy-policy"
+    ],
+    "photos": []
+  },
+  "/pages/la-pop-up-contest-entry-page": {
+    "targets": [],
+    "photos": []
+  },
+  "/pages/x-messi-collab": {
+    "targets": [
+      "/collections/x-messi-collab"
+    ],
+    "photos": [
+      "/media/870709495b721a378c40.jpg",
+      "/media/54d326fb4662150b7e12.png",
+      "/media/6a3f07f75c41af032234.jpg",
+      "/media/ba9f7d6bba2e130860c9.jpg",
+      "/media/f06be1c8c179dc26a4e3.jpg",
+      "/media/009e7909b20fb878ad6c.jpg"
+    ]
+  },
+  "/pages/stanley-creators-fund-hope-booth": {
+    "targets": [
+      "/pages/stanley-1913-creators-fund",
+      "/pages/stanley-creators-fund-icon360",
+      "/pages/stanley-creators-fund-instituto-ame-sua-mente",
+      "/pages/stanley-creators-fund-safebae",
+      "/pages/stanley-creators-fund-spring-act",
+      "/pages/stanley-creators-fund-start-empowerment",
+      "/pages/stanley-creators-fund-tela-coral",
+      "/pages/stanley-creators-fund-therapy-fund-foundation"
+    ],
+    "photos": [
+      "/media/58d90e44994d1a16f983.png",
+      "/media/1f5d4cb9010c53d77a14.jpg",
+      "/media/faeca000d37e6404dcbb.png",
+      "/media/5356f83ee2970267c25d.png",
+      "/media/0896d5f2dd2fee54d672.png",
+      "/media/bc7187b5795201235d4f.png",
+      "/media/ca5933ead1d8154ec906.png",
+      "/media/dc1c95d8b4d6153e2b42.jpg",
+      "/media/41406f703e08f083a602.png"
+    ]
+  },
+  "/pages/stanley-creators-fund-icon360": {
+    "targets": [
+      "/pages/stanley-1913-creators-fund",
+      "/pages/stanley-creators-fund-hope-booth",
+      "/pages/stanley-creators-fund-instituto-ame-sua-mente",
+      "/pages/stanley-creators-fund-safebae",
+      "/pages/stanley-creators-fund-spring-act",
+      "/pages/stanley-creators-fund-start-empowerment",
+      "/pages/stanley-creators-fund-tela-coral",
+      "/pages/stanley-creators-fund-therapy-fund-foundation"
+    ],
+    "photos": [
+      "/media/58d90e44994d1a16f983.png",
+      "/media/7bcdccb85caecae366b3.jpg",
+      "/media/891b9cc009e66ac92b86.png",
+      "/media/5356f83ee2970267c25d.png",
+      "/media/0896d5f2dd2fee54d672.png",
+      "/media/bc7187b5795201235d4f.png",
+      "/media/ca5933ead1d8154ec906.png",
+      "/media/dc1c95d8b4d6153e2b42.jpg",
+      "/media/41406f703e08f083a602.png"
+    ]
+  },
+  "/pages/stanley-creators-fund-instituto-ame-sua-mente": {
+    "targets": [
+      "/pages/stanley-1913-creators-fund",
+      "/pages/stanley-creators-fund-hope-booth",
+      "/pages/stanley-creators-fund-icon360",
+      "/pages/stanley-creators-fund-safebae",
+      "/pages/stanley-creators-fund-spring-act",
+      "/pages/stanley-creators-fund-start-empowerment",
+      "/pages/stanley-creators-fund-tela-coral",
+      "/pages/stanley-creators-fund-therapy-fund-foundation"
+    ],
+    "photos": [
+      "/media/58d90e44994d1a16f983.png",
+      "/media/be20a3013c1aa363bb16.jpg",
+      "/media/891b9cc009e66ac92b86.png",
+      "/media/5356f83ee2970267c25d.png",
+      "/media/faeca000d37e6404dcbb.png",
+      "/media/bc7187b5795201235d4f.png",
+      "/media/ca5933ead1d8154ec906.png",
+      "/media/dc1c95d8b4d6153e2b42.jpg",
+      "/media/41406f703e08f083a602.png"
+    ]
+  },
+  "/pages/stanley-creators-fund-safebae": {
+    "targets": [
+      "/pages/stanley-1913-creators-fund",
+      "/pages/stanley-creators-fund-hope-booth",
+      "/pages/stanley-creators-fund-icon360",
+      "/pages/stanley-creators-fund-instituto-ame-sua-mente",
+      "/pages/stanley-creators-fund-spring-act",
+      "/pages/stanley-creators-fund-start-empowerment",
+      "/pages/stanley-creators-fund-tela-coral",
+      "/pages/stanley-creators-fund-therapy-fund-foundation"
+    ],
+    "photos": [
+      "/media/58d90e44994d1a16f983.png",
+      "/media/227c17e226ef48d1bfe2.jpg",
+      "/media/891b9cc009e66ac92b86.png",
+      "/media/5356f83ee2970267c25d.png",
+      "/media/faeca000d37e6404dcbb.png",
+      "/media/0896d5f2dd2fee54d672.png",
+      "/media/ca5933ead1d8154ec906.png",
+      "/media/dc1c95d8b4d6153e2b42.jpg",
+      "/media/41406f703e08f083a602.png"
+    ]
+  },
+  "/pages/stanley-creators-fund-spring-act": {
+    "targets": [
+      "/pages/stanley-1913-creators-fund",
+      "/pages/stanley-creators-fund-hope-booth",
+      "/pages/stanley-creators-fund-icon360",
+      "/pages/stanley-creators-fund-instituto-ame-sua-mente",
+      "/pages/stanley-creators-fund-safebae",
+      "/pages/stanley-creators-fund-start-empowerment",
+      "/pages/stanley-creators-fund-tela-coral",
+      "/pages/stanley-creators-fund-therapy-fund-foundation"
+    ],
+    "photos": [
+      "/media/58d90e44994d1a16f983.png",
+      "/media/ff53747f5e93bbafd26c.jpg",
+      "/media/891b9cc009e66ac92b86.png",
+      "/media/5356f83ee2970267c25d.png",
+      "/media/faeca000d37e6404dcbb.png",
+      "/media/0896d5f2dd2fee54d672.png",
+      "/media/bc7187b5795201235d4f.png",
+      "/media/dc1c95d8b4d6153e2b42.jpg",
+      "/media/41406f703e08f083a602.png"
+    ]
+  },
+  "/pages/stanley-creators-fund-start-empowerment": {
+    "targets": [
+      "/pages/stanley-1913-creators-fund",
+      "/pages/stanley-creators-fund-hope-booth",
+      "/pages/stanley-creators-fund-icon360",
+      "/pages/stanley-creators-fund-instituto-ame-sua-mente",
+      "/pages/stanley-creators-fund-safebae",
+      "/pages/stanley-creators-fund-spring-act",
+      "/pages/stanley-creators-fund-tela-coral",
+      "/pages/stanley-creators-fund-therapy-fund-foundation"
+    ],
+    "photos": [
+      "/media/58d90e44994d1a16f983.png",
+      "/media/58053a327de32d6da85e.jpg",
+      "/media/891b9cc009e66ac92b86.png",
+      "/media/5356f83ee2970267c25d.png",
+      "/media/faeca000d37e6404dcbb.png",
+      "/media/0896d5f2dd2fee54d672.png",
+      "/media/bc7187b5795201235d4f.png",
+      "/media/ca5933ead1d8154ec906.png",
+      "/media/41406f703e08f083a602.png"
+    ]
+  },
+  "/pages/stanley-creators-fund-tela-coral": {
+    "targets": [
+      "/pages/stanley-1913-creators-fund",
+      "/pages/stanley-creators-fund-hope-booth",
+      "/pages/stanley-creators-fund-icon360",
+      "/pages/stanley-creators-fund-instituto-ame-sua-mente",
+      "/pages/stanley-creators-fund-safebae",
+      "/pages/stanley-creators-fund-spring-act",
+      "/pages/stanley-creators-fund-start-empowerment",
+      "/pages/stanley-creators-fund-therapy-fund-foundation"
+    ],
+    "photos": [
+      "/media/58d90e44994d1a16f983.png",
+      "/media/df9ae7973686ddd98635.jpg",
+      "/media/891b9cc009e66ac92b86.png",
+      "/media/5356f83ee2970267c25d.png",
+      "/media/faeca000d37e6404dcbb.png",
+      "/media/0896d5f2dd2fee54d672.png",
+      "/media/bc7187b5795201235d4f.png",
+      "/media/ca5933ead1d8154ec906.png",
+      "/media/dc1c95d8b4d6153e2b42.jpg"
+    ]
+  },
+  "/pages/stanley-creators-fund-therapy-fund-foundation": {
+    "targets": [
+      "/pages/stanley-1913-creators-fund",
+      "/pages/stanley-creators-fund-hope-booth",
+      "/pages/stanley-creators-fund-icon360",
+      "/pages/stanley-creators-fund-instituto-ame-sua-mente",
+      "/pages/stanley-creators-fund-safebae",
+      "/pages/stanley-creators-fund-spring-act",
+      "/pages/stanley-creators-fund-start-empowerment",
+      "/pages/stanley-creators-fund-tela-coral"
+    ],
+    "photos": [
+      "/media/58d90e44994d1a16f983.png",
+      "/media/df4c65223f0b13377072.jpg",
+      "/media/891b9cc009e66ac92b86.png",
+      "/media/5356f83ee2970267c25d.png",
+      "/media/faeca000d37e6404dcbb.png",
+      "/media/0896d5f2dd2fee54d672.png",
+      "/media/bc7187b5795201235d4f.png",
+      "/media/ca5933ead1d8154ec906.png",
+      "/media/dc1c95d8b4d6153e2b42.jpg"
+    ]
+  },
+  "/pages/international-womens-day": {
+    "targets": [
+      "/products/stanley-1913-x-nest-quencher-protour-flip-straw-tumbler-30-oz-freedom-women",
+      "/products/stanley-1913-x-nest-aerolight-transit-flip-top-mug-16-oz-freedom-women",
+      "/products/stanley-1913-x-nest-quencher-protour-flip-straw-tumbler-30-oz-community",
+      "/products/stanley-1913-x-nest-aerolight-transit-flip-top-mug-16-oz-community",
+      "/products/stanley-1913-x-nest-quencher-protour-flip-straw-tumbler-30-oz-her-symbol-her-story",
+      "/products/stanley-1913-x-nest-aerolight-transit-flip-top-mug-16-oz-her-symbol-her-story",
+      "/products/stanley-1913-x-nest-quencher-protour-flip-straw-tumbler-30-oz-kofi-masquerade",
+      "/products/stanley-1913-x-nest-aerolight-transit-flip-top-mug-16-oz-kofi-masquerade"
+    ],
+    "photos": [
+      "/media/39bd5939f0fc87e1989d.png",
+      "/media/c0fdb82a30dfe25ee188.jpg",
+      "/media/38f93d50507cfe5e81fd.jpg",
+      "/media/05d7aba73785a3f630c5.jpg",
+      "/media/27cd5771096924dc0853.jpg",
+      "/media/d9ad09d2f610b2497678.jpg",
+      "/media/9f04f210bc5a24a66d41.jpg",
+      "/media/e8e8d4c8cfaebd08dbec.jpg",
+      "/media/848f0b51c56822cf7f11.jpg"
+    ]
+  },
+  "/pages/gold-standard-sweepstakes-terms-conditions": {
+    "targets": [
+      "/pages/privacy-policy"
+    ],
+    "photos": []
+  },
+  "/pages/stanley-1913-x-charity-water": {
+    "targets": [],
+    "photos": [
+      "/media/ca237ae5a7dfa2f33123.jpg",
+      "/media/1498b20cc611f394833c.png",
+      "/media/c1dbbbbe10fe8d241813.jpg",
+      "/media/7e1fc5144fd87a3c363b.jpg",
+      "/media/a004e6e0d9114e88bb7b.jpg",
+      "/media/1c288176f859f40cc323.png",
+      "/media/814df54947175ec3744b.jpg",
+      "/media/62762f5095decdf4d866.jpg",
+      "/media/c1524c754653c60878f2.jpg"
+    ]
+  },
+  "/pages/holiday-pop-up": {
+    "targets": [],
+    "photos": [
+      "/media/04935dd03d0830b38abc.png",
+      "/media/9ec1259d39f8282882ed.png"
+    ]
+  },
+  "/blogs/stanley-1913-reads": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads/how-to-keep-food-warm-for-lunch",
+      "/blogs/stanley-1913-reads/is-drinking-cold-water-bad-for-you",
+      "/blogs/stanley-1913-reads/soft-coolers-vs-hard-coolers-comparison",
+      "/blogs/stanley-1913-reads/soccer-gift-ideas",
+      "/blogs/stanley-1913-reads/best-golf-water-bottle",
+      "/blogs/stanley-1913-reads/easter-basket-ideas",
+      "/blogs/stanley-1913-reads/types-of-water-bottles",
+      "/blogs/stanley-1913-reads/the-best-road-trip-snacks",
+      "/blogs/stanley-1913-reads/soccer-mom-essentials",
+      "/blogs/stanley-1913-reads/how-many-ounces-in-a-gallon",
+      "/blogs/stanley-1913-reads/benefits-of-drinking-lemon-water",
+      "/blogs/stanley-1913-reads/stanley-cup-sizes-explained"
+    ],
+    "photos": [
+      "/media/2110c4a9305f813a5772.png",
+      "/media/d6eb91b6a75b0dbd645f.jpg",
+      "/media/fa077b3f3485595927bc.jpg",
+      "/media/b3c887b5da05963545ba.jpg",
+      "/media/64165a07614770c1ede9.jpg",
+      "/media/30c828adfa9b107eaa2e.jpg",
+      "/media/f03fbe182322fd9439a0.jpg",
+      "/media/f2289152ff2029dabff4.jpg",
+      "/media/361fe2b143e3ac77d54f.jpg"
+    ]
+  },
+  "/blogs/recipes": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes/post-workout-snacks",
+      "/blogs/recipes/heat-and-fill-your-stanley-mug-trending-global-beverage-recipes-to-elevate-your-morning-introduction",
+      "/blogs/recipes/make-your-holidays-a-little-sweeter",
+      "/blogs/recipes/end-of-summer-cocktails-with-recipe-developer-nasim-lahbichi",
+      "/blogs/recipes/whiskey-cocktails-summer",
+      "/blogs/recipes/glamp-cooking-with-stephanie-tea",
+      "/blogs/recipes/stanley-style-barbeque-grilling-favorites",
+      "/blogs/recipes/bacon-guacamole-dip",
+      "/blogs/recipes/recipe-three-smoothies-to-fill-up-your-stanley",
+      "/blogs/recipes/food-jar-overnight-oats",
+      "/blogs/recipes/what-gets-you-going-in-the-morning-tips-for-making-the-best-cup-of-joe-in-the-outdoors",
+      "/blogs/recipes/eating-well-with-help-from-your-stanley"
+    ],
+    "photos": [
+      "/media/3f96a02c3ffab412d7e1.jpg",
+      "/media/9faf841d3ff7bcfd48a8.jpg",
+      "/media/109a81fb7e301d1962ec.jpg",
+      "/media/607afcdfa19cada544e0.jpg",
+      "/media/43a36f896ec113b8134f.jpg",
+      "/media/fcbf9799551c20e6e885.jpg",
+      "/media/0cd81bcf6a7e681bcfde.jpg",
+      "/media/fdddfc8fe3aa6bc84ea2.jpg",
+      "/media/8a21b7daecdcb00a3ee0.jpg"
+    ]
+  },
+  "/blogs/sustainability": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/sustainability/protecting-north-americas-wild-places-together",
+      "/blogs/sustainability/women-in-conservation-elizabeth-lillard",
+      "/blogs/sustainability/women-in-conservation-jennifer-schall",
+      "/blogs/sustainability/women-in-conservation-tessa-shetter"
+    ],
+    "photos": [
+      "/media/05d0515bd127c71e2de5.jpg",
+      "/media/580590f9155ad1de3397.jpg",
+      "/media/565c279e482848dbf99d.jpg",
+      "/media/5a01590879278f6a57c7.jpg"
+    ]
+  },
+  "/blogs/outdoor-social": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/outdoor-social/embrace-goal-setting-this-year-with-help-from-stanley",
+      "/blogs/outdoor-social/camping-season-is-back-time-to-celebrate-with-stanley",
+      "/blogs/outdoor-social/summer-festivals",
+      "/blogs/outdoor-social/summer-food-jars",
+      "/blogs/outdoor-social/the-best-places-to-hike-in-new-york-state",
+      "/blogs/outdoor-social/reaching-mindfulness-goals-with-help-from-your-stanley",
+      "/blogs/outdoor-social/embracing-movement-goals-with-help-from-your-stanley",
+      "/blogs/outdoor-social/must-have-gear-for-wintry-outdoor-gatherings",
+      "/blogs/outdoor-social/gear-up-for-holiday",
+      "/blogs/outdoor-social/14-helpful-camping-safety-tips-for-families-with-children",
+      "/blogs/outdoor-social/trailgate-in-style",
+      "/blogs/outdoor-social/your-homegating-playbook"
+    ],
+    "photos": [
+      "/media/efe97060a60d92e73e90.jpg",
+      "/media/0d957a05166a8e46e89a.jpg",
+      "/media/b08ae184b99d6561b73b.jpg",
+      "/media/a000c227d71e8418c0f7.jpg",
+      "/media/7bb5d05cb55c6c50a73d.jpg",
+      "/media/fcf5c85c45bc5a3a0c8a.jpg",
+      "/media/2d015d7dd1830998766d.jpg",
+      "/media/68e00290d0da9c23fe13.jpg",
+      "/media/7c964ce8718a3d64a493.jpg"
+    ]
+  },
+  "/blogs/stanley-story": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-story/lainey-wilson"
+    ],
+    "photos": [
+      "/media/989a059e4dd21fd0efc7.jpg"
+    ]
+  },
+  "/blogs/how-to-guides": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides/how-to-clean-a-stainless-steel-water-bottle",
+      "/blogs/how-to-guides/cooler-size-guide",
+      "/blogs/how-to-guides/gym-bag-essentials",
+      "/blogs/how-to-guides/how-to-wash-a-lunch-box",
+      "/blogs/how-to-guides/how-to-get-coffee-stains-out-of-mugs",
+      "/blogs/how-to-guides/how-to-stay-hydrated",
+      "/blogs/how-to-guides/how-many-water-bottles-should-i-drink-a-day",
+      "/blogs/how-to-guides/tips-and-ideas-for-hosting-spring-outdoor-party",
+      "/blogs/how-to-guides/10-unique-ideas-for-hosting-a-spring-themed-get-together-for-adults",
+      "/blogs/how-to-guides/best-outdoor-winter-activities-for-anyone-to-enjoy",
+      "/blogs/how-to-guides/foods-to-help-you-sleep-better",
+      "/blogs/how-to-guides/homemade-pumpkin-spice-latte-recipe"
+    ],
+    "photos": [
+      "/media/8cffbd649907db09226c.jpg",
+      "/media/2928b549506229bae359.jpg",
+      "/media/609534774ee09c33034a.jpg",
+      "/media/d9eff5808d42aacb4db5.jpg",
+      "/media/f913172984339c035925.jpg",
+      "/media/cb7f3cca7115d6b49f60.jpg",
+      "/media/302d7299e9571775cbc5.jpg",
+      "/media/8a5043480b3b8948978a.jpg",
+      "/media/567bd369133b960263b1.jpg"
+    ]
+  },
+  "/blogs/careers": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/careers/current-openings"
+    ],
+    "photos": []
+  },
+  "/blogs/stanley-1913-newsroom": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-newsroom/stanley-1913-x-nest-spotlight-art-that-moves-you-and-moves-with-you",
+      "/blogs/stanley-1913-newsroom/the-no-regrets-gift-guide",
+      "/blogs/stanley-1913-newsroom/made-with-love-from-the-oldest-heritage-textile-studio-in-bangalore-india-to-you",
+      "/blogs/stanley-1913-newsroom/concepts-and-stanley-1913-unveil-limited-edition-design-forward-collaboration-launching-october-17",
+      "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-and-devin-booker-launch-expansive-new-collection-in-brand-s-first-nba-partnership",
+      "/blogs/stanley-1913-newsroom/stanley-1913-doubles-down-on-partnership-with-togethxr-amplifying-shared-commitment-to-women-s-sports",
+      "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-named-to-fast-company-s-prestigious-list-of-the-100-best-workplaces-for-innovators",
+      "/blogs/stanley-1913-newsroom/stanley-1913-and-brazilian-born-fashion-brand-farm-rio-capture-the-spirit-of-summer-with-lush-tropical-lineup",
+      "/blogs/stanley-1913-newsroom/stanley-1913-deepens-partnership-with-charity-water",
+      "/blogs/stanley-1913-newsroom/stanley-1913-takes-the-stage-with-eight-time-grammy-award-winning-superstar-kacey-musgraves-for-iconic-western-inspired-collection",
+      "/blogs/stanley-1913-newsroom/unveiled-the-food-beverage-and-superstitions-fueling-global-football-fans",
+      "/blogs/stanley-1913-newsroom/setting-our-new-global-standard-in-2025-category-leading-sustainability-achievements-including-81-of-hard-goods-made-with-recycled-stainless-steel"
+    ],
+    "photos": [
+      "/media/2536e4b3d707d5cf1e3a.jpg",
+      "/media/defd04e911ca63a49706.jpg",
+      "/media/9a1bb62f8064bd5b5a41.jpg",
+      "/media/e11743eced9f273628cc.jpg",
+      "/media/4f05f4652bc80850ef28.jpg",
+      "/media/b0b4e8fcc817f7abdae2.png",
+      "/media/7d2fa5513d72fdb2a3e9.png",
+      "/media/8ba6bad232303c531db9.jpg",
+      "/media/2a7ba09bd05b70061933.png"
+    ]
+  },
+  "/blogs/outdoor-social/stanley-adventure-stainless-steel-shot-glass-set-receives-backpackers-editors-choice-award": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/outdoor-social",
+      "/blogs/outdoor-social/tips-for-planning-an-epic-outdoor-adventure-with-friends"
+    ],
+    "photos": [
+      "/media/a8b6d7f6a080ab10df8e.jpg",
+      "/media/0a544636c324bc085f9e.png",
+      "/media/79133e8e99cbff283daf.jpg",
+      "/media/596f9e57606c8ceaad48.png",
+      "/media/f801df67f63c860bfdb7.png",
+      "/media/fc09d412c0986716b29c.png",
+      "/media/1e52c4ba12cb13d128f3.jpg",
+      "/media/6241290c143cf8a87337.png"
+    ]
+  },
+  "/blogs/stanley-1913-reads/toughest-of-the-tough-stanley-brand-introduces-master-series-for-spring-2017": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/blogs/stanley-1913-reads/fall-2017-pmis-stanley-collection-century-of-know-how-meets-modern-and-future-innovative-design"
+    ],
+    "photos": [
+      "/media/7bf0f729271dcc805ec5.jpg",
+      "/media/1d3f4096f23ed17f54d5.png",
+      "/media/8ba1c8b053b90c355801.png",
+      "/media/f801df67f63c860bfdb7.png",
+      "/media/fc09d412c0986716b29c.png",
+      "/media/49a94dcbf8bba0a7764c.jpg",
+      "/media/6241290c143cf8a87337.png"
+    ]
+  },
+  "/blogs/stanley-1913-reads/fall-2017-pmis-stanley-collection-century-of-know-how-meets-modern-and-future-innovative-design": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/blogs/stanley-1913-reads/1871",
+      "/blogs/stanley-1913-reads/toughest-of-the-tough-stanley-brand-introduces-master-series-for-spring-2017"
+    ],
+    "photos": [
+      "/media/49a94dcbf8bba0a7764c.jpg",
+      "/media/101bcd84a9ccb768b37a.png",
+      "/media/92b37ff13ba52b49f1a4.png",
+      "/media/0da1a6dca1611bfc4f88.jpg",
+      "/media/9e6ec529e26b54a903c5.png",
+      "/media/596f9e57606c8ceaad48.png",
+      "/media/f801df67f63c860bfdb7.png",
+      "/media/fc09d412c0986716b29c.png",
+      "/media/585cdcc6c8fe151c6aeb.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/1871": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/blogs/stanley-1913-reads/stanley-bottle-hacks-unconventional-uses",
+      "/blogs/stanley-1913-reads/fall-2017-pmis-stanley-collection-century-of-know-how-meets-modern-and-future-innovative-design"
+    ],
+    "photos": [
+      "/media/585cdcc6c8fe151c6aeb.jpg",
+      "/media/596f9e57606c8ceaad48.png",
+      "/media/f801df67f63c860bfdb7.png",
+      "/media/fc09d412c0986716b29c.png",
+      "/media/fb1f8f8db440e4b507a0.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/49a94dcbf8bba0a7764c.jpg"
+    ]
+  },
+  "/blogs/recipes/stanley-boozy-favorites-beer-cheese-dip": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/blogs/recipes/cowboy-coffee"
+    ],
+    "photos": [
+      "/media/b48defb4e9c4177e172c.jpg",
+      "/media/d5d393a24baf50ac0257.jpg",
+      "/media/6241290c143cf8a87337.png"
+    ]
+  },
+  "/blogs/recipes/cowboy-coffee": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/collections/mugs-cups",
+      "/blogs/recipes/1812",
+      "/blogs/recipes/stanley-boozy-favorites-beer-cheese-dip"
+    ],
+    "photos": [
+      "/media/d5d393a24baf50ac0257.jpg",
+      "/media/596f9e57606c8ceaad48.png",
+      "/media/f801df67f63c860bfdb7.png",
+      "/media/fc09d412c0986716b29c.png",
+      "/media/92a1f7454bb728bdd2e0.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/b48defb4e9c4177e172c.jpg"
+    ]
+  },
+  "/blogs/outdoor-social/tips-for-planning-an-epic-outdoor-adventure-with-friends": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/outdoor-social",
+      "/products/classic-stay-hot-french-press-48-oz",
+      "/products/adventure-happy-hour-cocktail-shaker-set",
+      "/products/adventure-cooler-16-qt",
+      "/blogs/outdoor-social/womens-rock-climbing-trip-beckey-route-in-the-washington-pass",
+      "/blogs/outdoor-social/stanley-adventure-stainless-steel-shot-glass-set-receives-backpackers-editors-choice-award"
+    ],
+    "photos": [
+      "/media/1e52c4ba12cb13d128f3.jpg",
+      "/media/c68fbafa892dbc5f7483.jpg",
+      "/media/b14c80a6416a838ca8b0.jpg",
+      "/media/71f72bb8e2c74b4e72bc.jpg",
+      "/media/3e10c5d03e08be3b8d7a.jpg",
+      "/media/84d6fe76233a4c95f051.jpg",
+      "/media/596f9e57606c8ceaad48.png",
+      "/media/f801df67f63c860bfdb7.png",
+      "/media/fc09d412c0986716b29c.png"
+    ]
+  },
+  "/blogs/recipes/1812": {
+    "targets": [
+      "/pages/blog",
+      "/collections/camp-cookware",
+      "/collections/food-jars-storage",
+      "/blogs/recipes",
+      "/blogs/recipes/gourmet-shellfish-recipes",
+      "/blogs/recipes/cowboy-coffee"
+    ],
+    "photos": [
+      "/media/92a1f7454bb728bdd2e0.jpg",
+      "/media/596f9e57606c8ceaad48.png",
+      "/media/f801df67f63c860bfdb7.png",
+      "/media/fc09d412c0986716b29c.png",
+      "/media/edc29704bbe03ec7701d.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/d5d393a24baf50ac0257.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/car-camping-essentials": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/coolers-jugs",
+      "/products/adventure-cooler-16-qt",
+      "/collections/camp-cookware",
+      "/blogs/how-to-guides/how-to-properly-pack-a-cooler-like-a-pro",
+      "/products/classic-stay-hot-french-press-48-oz",
+      "/collections/mugs-cups",
+      "/blogs/recipes/camping-breakfast-recipe-chipotle-egg-skillet",
+      "/blogs/recipes/easy-camp-tacos-recipe"
+    ],
+    "photos": [
+      "/media/b4287b76bd749bdabbb8.jpg",
+      "/media/c3dbb1020a00eac73c10.jpg",
+      "/media/596f9e57606c8ceaad48.png",
+      "/media/f801df67f63c860bfdb7.png",
+      "/media/fc09d412c0986716b29c.png",
+      "/media/2accf74bee39578f898b.jpg",
+      "/media/6241290c143cf8a87337.png"
+    ]
+  },
+  "/blogs/stanley-1913-reads/stanley-bottle-hacks-unconventional-uses": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/blogs/stanley-1913-reads/stories-of-the-unbreakables-the-people-that-define-stanley",
+      "/blogs/stanley-1913-reads/1871"
+    ],
+    "photos": [
+      "/media/fb1f8f8db440e4b507a0.jpg",
+      "/media/991e3eaca94e80fab9e4.jpg",
+      "/media/596f9e57606c8ceaad48.png",
+      "/media/f801df67f63c860bfdb7.png",
+      "/media/fc09d412c0986716b29c.png",
+      "/media/54891dd5e676708554ba.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/585cdcc6c8fe151c6aeb.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/stories-of-the-unbreakables-the-people-that-define-stanley": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/blogs/stanley-1913-reads/old-stanley-vs-new-stanley-whats-really-changed-in-the-unbreakable-bottle",
+      "/blogs/stanley-1913-reads/stanley-bottle-hacks-unconventional-uses"
+    ],
+    "photos": [
+      "/media/54891dd5e676708554ba.jpg",
+      "/media/7d31a4d1cad489195579.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/fb1f8f8db440e4b507a0.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/how-to-properly-pack-a-cooler-like-a-pro": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/drinkware",
+      "/collections/food-jars-storage",
+      "/collections/coolers",
+      "/blogs/how-to-guides/how-to-properly-clean-your-stanley-products",
+      "/blogs/how-to-guides/car-camping-essentials"
+    ],
+    "photos": [
+      "/media/2accf74bee39578f898b.jpg",
+      "/media/b94e183da39cf80a27c5.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/b4287b76bd749bdabbb8.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/how-to-properly-clean-your-stanley-products": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/vacuum-bottles",
+      "/collections/food-jars-storage",
+      "/pages/contact",
+      "/blogs/how-to-guides/benefits-being-in-nature-you-and-the-environment",
+      "/blogs/how-to-guides/how-to-properly-pack-a-cooler-like-a-pro"
+    ],
+    "photos": [
+      "/media/b94e183da39cf80a27c5.jpg",
+      "/media/65d155db8f8ea95d9983.png",
+      "/media/b14545560ac3dd2dd8ae.jpg",
+      "/media/21f0ba462a30de969c51.jpg",
+      "/media/596f9e57606c8ceaad48.png",
+      "/media/f801df67f63c860bfdb7.png",
+      "/media/fc09d412c0986716b29c.png",
+      "/media/3a0fb5b64526954e8758.jpg",
+      "/media/6241290c143cf8a87337.png"
+    ]
+  },
+  "/blogs/stanley-1913-reads/old-stanley-vs-new-stanley-whats-really-changed-in-the-unbreakable-bottle": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/products/classic-legendary-bottle-1-0-qt",
+      "/pages/contact",
+      "/blogs/stanley-1913-reads/introducing-stanley-classic-series",
+      "/blogs/stanley-1913-reads/stories-of-the-unbreakables-the-people-that-define-stanley"
+    ],
+    "photos": [
+      "/media/7d31a4d1cad489195579.jpg",
+      "/media/12c041c60bc191cd0d51.jpg",
+      "/media/596f9e57606c8ceaad48.png",
+      "/media/f801df67f63c860bfdb7.png",
+      "/media/fc09d412c0986716b29c.png",
+      "/media/30b20617174a514d6560.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/54891dd5e676708554ba.jpg"
+    ]
+  },
+  "/blogs/outdoor-social/womens-rock-climbing-trip-beckey-route-in-the-washington-pass": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/outdoor-social",
+      "/products/classic-legendary-bottle-1-5-qt",
+      "/blogs/outdoor-social/the-maah-daah-hey-trail-a-hidden-mountain-bike-gem-of-north-dakota",
+      "/blogs/outdoor-social/tips-for-planning-an-epic-outdoor-adventure-with-friends"
+    ],
+    "photos": [
+      "/media/d91295b953eeed19ce65.jpg",
+      "/media/59325c2f0cdfc833bffd.jpg",
+      "/media/3914c5d865951a90bcb1.jpg",
+      "/media/ee87e5dbcd7af78bfa70.jpg",
+      "/media/43b440a47493a326d2ae.jpg",
+      "/media/7bc265f6a70f55be1e21.jpg",
+      "/media/596f9e57606c8ceaad48.png",
+      "/media/f801df67f63c860bfdb7.png",
+      "/media/fc09d412c0986716b29c.png"
+    ]
+  },
+  "/blogs/outdoor-social/the-maah-daah-hey-trail-a-hidden-mountain-bike-gem-of-north-dakota": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/outdoor-social",
+      "/collections/camp-cookware",
+      "/products/adventure-stacking-beer-pint-16-oz",
+      "/products/classic-legendary-bottle-1-5-qt",
+      "/blogs/outdoor-social/winter-camping-tips",
+      "/blogs/outdoor-social/womens-rock-climbing-trip-beckey-route-in-the-washington-pass"
+    ],
+    "photos": [
+      "/media/b6a46c015224c663284c.jpg",
+      "/media/28bfdae4d76c09c0e043.jpg",
+      "/media/bfa149521da7703e64c2.jpg",
+      "/media/1378078b1f01628a8fe3.jpg",
+      "/media/a412101ad59604fcd2a5.jpg",
+      "/media/57e87cbf7e159fd2fd42.jpg",
+      "/media/846d2d13a855db0e19e9.png",
+      "/media/94a3abf16dd1bf0e7483.png",
+      "/media/2a398afb8523ad93235d.jpg"
+    ]
+  },
+  "/blogs/outdoor-social/winter-camping-tips": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/outdoor-social",
+      "/collections/food-jars-storage",
+      "/collections/vacuum-bottles",
+      "/blogs/outdoor-social/steelhead-fishing-pacific-northwest",
+      "/blogs/outdoor-social/the-maah-daah-hey-trail-a-hidden-mountain-bike-gem-of-north-dakota"
+    ],
+    "photos": [
+      "/media/2a398afb8523ad93235d.jpg",
+      "/media/3e4dc012ae8691253151.jpg",
+      "/media/0caafadb1a56d6f15510.png",
+      "/media/f801df67f63c860bfdb7.png",
+      "/media/fc09d412c0986716b29c.png",
+      "/media/94a3abf16dd1bf0e7483.png",
+      "/media/ec90116612b9c0cff405.png",
+      "/media/0af1e10b0d97bbf2b866.jpg",
+      "/media/6241290c143cf8a87337.png"
+    ]
+  },
+  "/blogs/outdoor-social/steelhead-fishing-pacific-northwest": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/outdoor-social",
+      "/products/classic-stay-hot-french-press-48-oz",
+      "/collections/mugs-cups",
+      "/blogs/outdoor-social/bass-fishing-in-the-spring",
+      "/blogs/outdoor-social/winter-camping-tips"
+    ],
+    "photos": [
+      "/media/0af1e10b0d97bbf2b866.jpg",
+      "/media/6d655d69b4b6d881f4f0.jpg",
+      "/media/4113e9c989c22447e3dd.jpg",
+      "/media/0ff328196c9164857482.jpg",
+      "/media/ff461c13cb940b0040a1.jpg",
+      "/media/0643f688f1c66d8e2724.jpg",
+      "/media/6706a255a4f57ed9c0cf.jpg",
+      "/media/3e4ac5fc94fc848649d7.png",
+      "/media/94a3abf16dd1bf0e7483.png"
+    ]
+  },
+  "/blogs/recipes/gourmet-shellfish-recipes": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/collections/coolers-jugs",
+      "/collections/camp-cookware",
+      "/blogs/recipes/camping-breakfast-recipe-chipotle-egg-skillet",
+      "/blogs/recipes/1812"
+    ],
+    "photos": [
+      "/media/edc29704bbe03ec7701d.jpg",
+      "/media/732d0928ce0cfe87d417.jpg",
+      "/media/f5530d37acfe9afc3d00.jpg",
+      "/media/59a833103c50df5630c5.jpg",
+      "/media/91c3bb054f628ae4a7fb.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/92a1f7454bb728bdd2e0.jpg"
+    ]
+  },
+  "/blogs/outdoor-social/bass-fishing-in-the-spring": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/outdoor-social",
+      "/blogs/outdoor-social/explorer-eric-larsens-tips-for-surviving-a-winter-camping-trip",
+      "/blogs/outdoor-social/steelhead-fishing-pacific-northwest"
+    ],
+    "photos": [
+      "/media/8064399256eebd2eeef0.jpg",
+      "/media/4b4246b7e35726456570.jpg",
+      "/media/d810198fa39d55bb6a45.jpg",
+      "/media/b0ba7fe51deff0f3d005.jpg",
+      "/media/f801df67f63c860bfdb7.png",
+      "/media/94a3abf16dd1bf0e7483.png",
+      "/media/ec90116612b9c0cff405.png",
+      "/media/ca2aa1bc5a9e2a8cc6bc.jpg",
+      "/media/6241290c143cf8a87337.png"
+    ]
+  },
+  "/blogs/outdoor-social/explorer-eric-larsens-tips-for-surviving-a-winter-camping-trip": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/outdoor-social",
+      "/blogs/outdoor-social/tailgating-essentials-for-the-ultimate-pre-game-party",
+      "/blogs/outdoor-social/bass-fishing-in-the-spring"
+    ],
+    "photos": [
+      "/media/ca2aa1bc5a9e2a8cc6bc.jpg",
+      "/media/596f9e57606c8ceaad48.png",
+      "/media/f801df67f63c860bfdb7.png",
+      "/media/fc09d412c0986716b29c.png",
+      "/media/bbff7329ddac08406a4c.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/8064399256eebd2eeef0.jpg"
+    ]
+  },
+  "/blogs/recipes/camping-breakfast-recipe-chipotle-egg-skillet": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/collections/camp-cookware",
+      "/blogs/recipes/quality-coffee-for-winter-activities",
+      "/blogs/recipes/gourmet-shellfish-recipes"
+    ],
+    "photos": [
+      "/media/91c3bb054f628ae4a7fb.jpg",
+      "/media/044cfe50b6fe2707e960.jpg",
+      "/media/3b333a684bf86cbaebae.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/edc29704bbe03ec7701d.jpg"
+    ]
+  },
+  "/blogs/outdoor-social/tailgating-essentials-for-the-ultimate-pre-game-party": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/outdoor-social",
+      "/collections/coolers-jugs",
+      "/products/adventure-cooler-16-qt",
+      "/blogs/how-to-guides/how-to-properly-pack-a-cooler-like-a-pro",
+      "/collections/growlers-flasks",
+      "/blogs/outdoor-social/this-flask-is-one-of-the-most-practical-pieces-of-gear",
+      "/blogs/outdoor-social/explorer-eric-larsens-tips-for-surviving-a-winter-camping-trip"
+    ],
+    "photos": [
+      "/media/bbff7329ddac08406a4c.jpg",
+      "/media/ed622862be529cf8ea66.jpg",
+      "/media/51ad3dead115b82f69e9.png",
+      "/media/f801df67f63c860bfdb7.png",
+      "/media/fc09d412c0986716b29c.png",
+      "/media/a0f33756b2ab3c903018.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/ca2aa1bc5a9e2a8cc6bc.jpg"
+    ]
+  },
+  "/blogs/outdoor-social/this-flask-is-one-of-the-most-practical-pieces-of-gear": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/outdoor-social",
+      "/blogs/outdoor-social/powder-faces-at-the-powder-cabin",
+      "/blogs/outdoor-social/tailgating-essentials-for-the-ultimate-pre-game-party"
+    ],
+    "photos": [
+      "/media/a0f33756b2ab3c903018.jpg",
+      "/media/1164d12e68b257b31785.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/bbff7329ddac08406a4c.jpg"
+    ]
+  },
+  "/blogs/recipes/quality-coffee-for-winter-activities": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/collections/mugs-cups",
+      "/blogs/recipes/wild-berry-spritz-with-muddled-wormwood",
+      "/blogs/recipes/camping-breakfast-recipe-chipotle-egg-skillet"
+    ],
+    "photos": [
+      "/media/3b333a684bf86cbaebae.jpg",
+      "/media/e4fff76f56f831e07f32.jpg",
+      "/media/579f27cd682979a861b9.jpg",
+      "/media/7a423b25dcedee1919b6.jpg",
+      "/media/215f901935ea5fbcd122.jpg",
+      "/media/73ece2bbb059f82ee14b.jpg",
+      "/media/bf0eb6fae653901ed6ea.jpg",
+      "/media/1c118f59c578f3728e9f.jpg",
+      "/media/c8107f4e5aa30bfb3747.jpg"
+    ]
+  },
+  "/blogs/recipes/wild-berry-spritz-with-muddled-wormwood": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/products/adventure-happy-hour-cocktail-shaker-set",
+      "/blogs/recipes/boozy-blueberry-tea-recipe",
+      "/blogs/recipes/quality-coffee-for-winter-activities"
+    ],
+    "photos": [
+      "/media/31ecefeee8707794d1da.jpg",
+      "/media/e82949874ce8dfe93920.jpg",
+      "/media/e0bc8aa6e2ccbc956db4.jpg",
+      "/media/2a9d324efa4ff1348b13.jpg",
+      "/media/ddd331e98ab294828c68.jpg",
+      "/media/7833bf74123100848e3b.jpg",
+      "/media/05a6aa4901e67ebbe396.jpg",
+      "/media/981bf28fd521a8b46063.jpg",
+      "/media/6241290c143cf8a87337.png"
+    ]
+  },
+  "/blogs/recipes/wild-rice-pudding-with-nagooneberry-sauce": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/blogs/recipes/wild-berry-spritz-with-muddled-wormwood",
+      "/collections/camp-cookware",
+      "/blogs/recipes/the-best-campfire-hot-cocoa-recipe",
+      "/blogs/recipes/recipe-bullet-proof-coffee"
+    ],
+    "photos": [
+      "/media/6e19c19990de214722e4.jpg",
+      "/media/b17ee6215717a3bc857d.jpg",
+      "/media/ba2ba22961f5a9c09e92.jpg",
+      "/media/7ace9f1deac77ca835e8.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/7acacfda8231bca342d8.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/introducing-stanley-classic-series": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/blogs/stanley-1913-reads/stanley-bear-story",
+      "/blogs/stanley-1913-reads/old-stanley-vs-new-stanley-whats-really-changed-in-the-unbreakable-bottle"
+    ],
+    "photos": [
+      "/media/30b20617174a514d6560.jpg",
+      "/media/2dfe77d0f64acd774c66.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/7d31a4d1cad489195579.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/stanley-bear-story": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/collections/vacuum-bottles",
+      "/blogs/stanley-1913-reads/outdoorsy-dad-gift-guide",
+      "/blogs/stanley-1913-reads/introducing-stanley-classic-series"
+    ],
+    "photos": [
+      "/media/2dfe77d0f64acd774c66.jpg",
+      "/media/3e76012710a5f1b1a148.jpg",
+      "/media/d840769a2ab285896bf1.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/30b20617174a514d6560.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/winter-camping-in-the-sea-to-sky-corridor-british-columbia": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/blogs/stanley-1913-reads/ultra-light-meets-ultra-tough-the-stanley-titanium-series",
+      "/blogs/stanley-1913-reads/legacy-of-a-pro-angler-brian-latimer"
+    ],
+    "photos": [
+      "/media/adb6f4069be9a29e3af2.jpg",
+      "/media/ce7c0cd06312c0b5770d.jpg",
+      "/media/1136183bdd87ec66e0cf.jpg",
+      "/media/539ddabaafe4686225f2.jpg",
+      "/media/c480d88e49ae68420a7c.jpg",
+      "/media/6de92db5183176f76ca0.jpg",
+      "/media/cb4adf2611d14aa39bb7.jpg",
+      "/media/b2911b53943661012764.jpg",
+      "/media/35392eb1181960417393.jpg"
+    ]
+  },
+  "/blogs/recipes/boozy-blueberry-tea-recipe": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/blogs/recipes/easy-camp-tacos-recipe",
+      "/blogs/recipes/wild-berry-spritz-with-muddled-wormwood"
+    ],
+    "photos": [
+      "/media/981bf28fd521a8b46063.jpg",
+      "/media/9de75ca0062f17fabcdb.jpg",
+      "/media/240b31c4c1dc2387a201.jpg",
+      "/media/10b86c0ab16f03a32b2d.jpg",
+      "/media/943de342145998024ea4.jpg",
+      "/media/adf000751502f7794b57.jpg",
+      "/media/9bdb7a54f71a97c83e4f.png",
+      "/media/94a3abf16dd1bf0e7483.png",
+      "/media/cb590169eea03f8fe89e.jpg"
+    ]
+  },
+  "/blogs/outdoor-social/powder-faces-at-the-powder-cabin": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/outdoor-social",
+      "/blogs/outdoor-social/discovering-climbing-and-stanley-in-zimbabwe",
+      "/blogs/outdoor-social/this-flask-is-one-of-the-most-practical-pieces-of-gear"
+    ],
+    "photos": [
+      "/media/1164d12e68b257b31785.jpg",
+      "/media/690d3db97579bbea53e5.jpg",
+      "/media/c5bce6c5d1fc8b4f508e.jpg",
+      "/media/275cd48f751ad70a1710.jpg",
+      "/media/092772c4b47757fb7391.jpg",
+      "/media/379da106c7ee4fce5105.jpg",
+      "/media/5a58e981f18b373ed332.png",
+      "/media/94a3abf16dd1bf0e7483.png",
+      "/media/b372b40b5b30bb01d8e4.jpg"
+    ]
+  },
+  "/blogs/outdoor-social/discovering-climbing-and-stanley-in-zimbabwe": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/outdoor-social",
+      "/products/classic-legendary-bottle-1-0-qt",
+      "/collections/vacuum-bottles",
+      "/blogs/outdoor-social/mountain-biking-italy",
+      "/blogs/outdoor-social/powder-faces-at-the-powder-cabin"
+    ],
+    "photos": [
+      "/media/b372b40b5b30bb01d8e4.jpg",
+      "/media/ba4209c078cba9f1ba84.jpg",
+      "/media/a77647c21b12d1988caf.jpg",
+      "/media/52d951fca903897f7691.jpg",
+      "/media/b2589316516a47308df2.jpg",
+      "/media/743aa3c2451dea2054de.jpg",
+      "/media/94a3abf16dd1bf0e7483.png",
+      "/media/16fe27370be69d7bf43d.jpg",
+      "/media/6241290c143cf8a87337.png"
+    ]
+  },
+  "/blogs/stanley-1913-reads/outdoorsy-dad-gift-guide": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/collections/mugs-cups",
+      "/products/adventure-fast-flow-water-jug-2g",
+      "/collections/classic-series",
+      "/blogs/stanley-1913-reads/a-mothers-lesson-in-fishing-and-health",
+      "/blogs/stanley-1913-reads/stanley-bear-story"
+    ],
+    "photos": [
+      "/media/d840769a2ab285896bf1.jpg",
+      "/media/fc8fe9d19e658af3f536.jpg",
+      "/media/01b72f6f07d11cd60d9d.jpg",
+      "/media/51ad3dead115b82f69e9.png",
+      "/media/f801df67f63c860bfdb7.png",
+      "/media/fc09d412c0986716b29c.png",
+      "/media/8d802f3a4905fa1e37e5.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/2dfe77d0f64acd774c66.jpg"
+    ]
+  },
+  "/blogs/recipes/easy-camp-tacos-recipe": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/blogs/recipes/simple-car-camping-cocktail-recipes",
+      "/blogs/recipes/boozy-blueberry-tea-recipe"
+    ],
+    "photos": [
+      "/media/cb590169eea03f8fe89e.jpg",
+      "/media/e2a5cc837dbda26d30cf.jpg",
+      "/media/f9ed66f9daebecd0bf86.jpg",
+      "/media/f192c3206a68703686f3.jpg",
+      "/media/7c4cd201804db01fe653.jpg",
+      "/media/5336152943e87f8c6b3f.jpg",
+      "/media/0320b81a25250a18699a.jpg",
+      "/media/d7caa1cb4092bd824241.jpg",
+      "/media/6241290c143cf8a87337.png"
+    ]
+  },
+  "/blogs/outdoor-social/mountain-biking-italy": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/outdoor-social",
+      "/products/classic-easy-fill-wide-mouth-flask-8-oz",
+      "/blogs/outdoor-social/essentials-for-backyard-gatherings",
+      "/blogs/outdoor-social/discovering-climbing-and-stanley-in-zimbabwe"
+    ],
+    "photos": [
+      "/media/16fe27370be69d7bf43d.jpg",
+      "/media/738cce6ffc04b76faee5.jpg",
+      "/media/cf7cb62590f47478c707.jpg",
+      "/media/6e07391a55b466d16f14.jpg",
+      "/media/0651623f0022f36fc63e.jpg",
+      "/media/8105922f782b6f1427cf.jpg",
+      "/media/5a1cf567401c994147dc.jpg",
+      "/media/94a3abf16dd1bf0e7483.png",
+      "/media/05f33727b0f977004167.jpg"
+    ]
+  },
+  "/blogs/recipes/simple-car-camping-cocktail-recipes": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/products/adventure-happy-hour-cocktail-shaker-set",
+      "/collections/beer-pints-steins",
+      "/blogs/recipes/whiskey-cocktails-summer",
+      "/blogs/recipes/a-foraged-lunch-with-aman-dosanj",
+      "/blogs/recipes/easy-camp-tacos-recipe"
+    ],
+    "photos": [
+      "/media/d7caa1cb4092bd824241.jpg",
+      "/media/456a1f3e4555b43b90b6.jpg",
+      "/media/9e37393e4b6ac1da67e6.jpg",
+      "/media/2d28d3eeb3d623988711.jpg",
+      "/media/96e6b1c07828f9e353bd.jpg",
+      "/media/ce3b6c780cdbfab8817c.jpg",
+      "/media/783000b4780b1cdfd6d2.jpg",
+      "/media/ef76e95a0e62e3cb4a99.jpg",
+      "/media/94a3abf16dd1bf0e7483.png"
+    ]
+  },
+  "/blogs/recipes/a-foraged-lunch-with-aman-dosanj": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/collections/food-jars-storage",
+      "/products/adventure-cooler-16-qt",
+      "/collections/vacuum-bottles",
+      "/blogs/recipes/kick-off-game-day-tailgating-with-this-bbq-beer-meatballs-recipe",
+      "/blogs/recipes/simple-car-camping-cocktail-recipes"
+    ],
+    "photos": [
+      "/media/51fe28a138fa5a655b09.jpg",
+      "/media/6da868a0f7917917e801.jpg",
+      "/media/d0a538732e78a78c8f38.jpg",
+      "/media/519b88f96fd777ef53fe.jpg",
+      "/media/9e77808e6240c02dbaa4.jpg",
+      "/media/5fef48ff29c9365a2892.jpg",
+      "/media/4569c21b572e1413ab77.jpg",
+      "/media/f801df67f63c860bfdb7.png",
+      "/media/94a3abf16dd1bf0e7483.png"
+    ]
+  },
+  "/blogs/recipes/kick-off-game-day-tailgating-with-this-bbq-beer-meatballs-recipe": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/products/the-wildfare-go-two-bowl-prep-cook-set-14-piece-set-1-65-qt",
+      "/products/classic-stay-chill-beer-pint",
+      "/blogs/recipes/batch-drink-painkiller",
+      "/blogs/recipes/a-foraged-lunch-with-aman-dosanj"
+    ],
+    "photos": [
+      "/media/2f0d74a38d32857b03c4.jpg",
+      "/media/178b81b6ba9fcb7a0d33.jpg",
+      "/media/2b86526d4cca1288230d.jpg",
+      "/media/3d39d4727df38e5680c1.jpg",
+      "/media/bc8880c670b2c6c50ecf.jpg",
+      "/media/693eb9630f319698a047.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/51fe28a138fa5a655b09.jpg"
+    ]
+  },
+  "/blogs/recipes/batch-drink-painkiller": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/blogs/recipes/irish-soda-bread",
+      "/blogs/recipes/kick-off-game-day-tailgating-with-this-bbq-beer-meatballs-recipe"
+    ],
+    "photos": [
+      "/media/693eb9630f319698a047.jpg",
+      "/media/49f144958bfa5aacf13c.jpg",
+      "/media/72d6ad41da9dd06b7b22.jpg",
+      "/media/51ad3dead115b82f69e9.png",
+      "/media/f801df67f63c860bfdb7.png",
+      "/media/fc09d412c0986716b29c.png",
+      "/media/8c60f470f20182314b3a.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/2f0d74a38d32857b03c4.jpg"
+    ]
+  },
+  "/blogs/recipes/irish-soda-bread": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/products/adventure-stacking-beer-pint-16-oz",
+      "/blogs/recipes/a-stanley-tale-of-the-sourdough-starter",
+      "/blogs/recipes/batch-drink-painkiller"
+    ],
+    "photos": [
+      "/media/8c60f470f20182314b3a.jpg",
+      "/media/5780f02821ea3064e652.jpg",
+      "/media/d5aa8468a863075d14f4.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/693eb9630f319698a047.jpg"
+    ]
+  },
+  "/blogs/sustainability/women-in-conservation-tessa-shetter": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/sustainability",
+      "/blogs/sustainability/women-in-conservation-jennifer-schall"
+    ],
+    "photos": [
+      "/media/5a01590879278f6a57c7.jpg",
+      "/media/50e50dfe8e2c3f3bcafc.jpg",
+      "/media/8c4735f6841321bae0ca.jpg",
+      "/media/0fb9175cf07c7a9991c2.jpg",
+      "/media/565c279e482848dbf99d.jpg",
+      "/media/6241290c143cf8a87337.png"
+    ]
+  },
+  "/blogs/sustainability/women-in-conservation-jennifer-schall": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/sustainability",
+      "/blogs/sustainability/women-in-conservation-elizabeth-lillard",
+      "/blogs/sustainability/women-in-conservation-tessa-shetter"
+    ],
+    "photos": [
+      "/media/565c279e482848dbf99d.jpg",
+      "/media/a5f8c4419fe07df4d68a.jpg",
+      "/media/a83231d70eb1e5048df9.jpg",
+      "/media/580590f9155ad1de3397.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/5a01590879278f6a57c7.jpg"
+    ]
+  },
+  "/blogs/sustainability/women-in-conservation-elizabeth-lillard": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/sustainability",
+      "/blogs/sustainability/protecting-north-americas-wild-places-together",
+      "/blogs/sustainability/women-in-conservation-jennifer-schall"
+    ],
+    "photos": [
+      "/media/580590f9155ad1de3397.jpg",
+      "/media/883a1bafb8ec25b768a2.jpg",
+      "/media/05d0515bd127c71e2de5.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/565c279e482848dbf99d.jpg"
+    ]
+  },
+  "/blogs/recipes/how-to-7-steps-to-perfect-french-press-coffee": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/products/classic-stay-hot-french-press-48-oz",
+      "/collections/mugs-cups",
+      "/blogs/recipes/barware-gifts-and-a-cocktail-recipe-for-making-spirits-bright",
+      "/blogs/recipes/recipe-vegan-white-russian-cocktail"
+    ],
+    "photos": [
+      "/media/bd5b7089b5be08b8a160.jpg",
+      "/media/51ad3dead115b82f69e9.png",
+      "/media/f801df67f63c860bfdb7.png",
+      "/media/fc09d412c0986716b29c.png",
+      "/media/beb2edd3f089dc3706ac.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/77e7a600919a7d44a767.jpg"
+    ]
+  },
+  "/blogs/recipes/a-stanley-tale-of-the-sourdough-starter": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/blogs/recipes/recipe-sourdough-bread",
+      "/blogs/recipes/irish-soda-bread"
+    ],
+    "photos": [
+      "/media/d5aa8468a863075d14f4.jpg",
+      "/media/9f942fd45e76e2a7ce68.jpg",
+      "/media/e8450c8169ff377b0a65.jpg",
+      "/media/d63071a57039fb7245d8.jpg",
+      "/media/cb3b653d0ee5344ad2a7.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/8c60f470f20182314b3a.jpg"
+    ]
+  },
+  "/blogs/recipes/recipe-sourdough-bread": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/blogs/recipes/a-stanley-tale-of-the-sourdough-starter",
+      "/blogs/recipes/recipe-diy-coffee-liqueur"
+    ],
+    "photos": [
+      "/media/cb3b653d0ee5344ad2a7.jpg",
+      "/media/7652966ab8c72b0e923d.jpg",
+      "/media/1bc5ed106166ea3a12de.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/d5aa8468a863075d14f4.jpg"
+    ]
+  },
+  "/blogs/recipes/recipe-diy-coffee-liqueur": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/blogs/recipes/recipe-vegan-white-russian-cocktail",
+      "/blogs/recipes/how-to-7-steps-to-perfect-french-press-coffee",
+      "/blogs/recipes/recipe-sourdough-bread"
+    ],
+    "photos": [
+      "/media/1bc5ed106166ea3a12de.jpg",
+      "/media/49c36ff22331d80ddc21.jpg",
+      "/media/51ad3dead115b82f69e9.png",
+      "/media/f801df67f63c860bfdb7.png",
+      "/media/fc09d412c0986716b29c.png",
+      "/media/77e7a600919a7d44a767.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/cb3b653d0ee5344ad2a7.jpg"
+    ]
+  },
+  "/blogs/recipes/recipe-bullet-proof-coffee": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/products/classic-legendary-camp-mug-12oz",
+      "/blogs/recipes/wild-rice-pudding-with-nagooneberry-sauce",
+      "/blogs/recipes/chef-adam-glick-s-fall-stuffing-and-spiked-cider"
+    ],
+    "photos": [
+      "/media/7acacfda8231bca342d8.jpg",
+      "/media/c390756f012ccb5f5b1c.jpg",
+      "/media/547e5bd0146d0fd95175.jpg",
+      "/media/6e19c19990de214722e4.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/86115ce7309d7d9c4e98.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/a-mothers-lesson-in-fishing-and-health": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/blogs/stanley-1913-reads/celebrate-oktoberfest-and-good-times-stanley-style",
+      "/blogs/stanley-1913-reads/outdoorsy-dad-gift-guide"
+    ],
+    "photos": [
+      "/media/8d802f3a4905fa1e37e5.jpg",
+      "/media/3a675d2bc5f8add962cf.jpg",
+      "/media/11f2248e2f9dbe423d14.jpg",
+      "/media/51ad3dead115b82f69e9.png",
+      "/media/29a68d00c45e8085a5b0.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/d840769a2ab285896bf1.jpg"
+    ]
+  },
+  "/blogs/recipes/recipe-vegan-white-russian-cocktail": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/blogs/recipes/recipe-diy-coffee-liqueur",
+      "/collections/growlers-flasks",
+      "/blogs/recipes/how-to-7-steps-to-perfect-french-press-coffee"
+    ],
+    "photos": [
+      "/media/77e7a600919a7d44a767.jpg",
+      "/media/97a38aeededd53d5a099.jpg",
+      "/media/126d19064cbea40c38c9.jpg",
+      "/media/51ad3dead115b82f69e9.png",
+      "/media/f801df67f63c860bfdb7.png",
+      "/media/fc09d412c0986716b29c.png",
+      "/media/bd5b7089b5be08b8a160.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/1bc5ed106166ea3a12de.jpg"
+    ]
+  },
+  "/blogs/outdoor-social/essentials-for-backyard-gatherings": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/outdoor-social",
+      "/products/adventure-happy-hour-cocktail-shaker-set",
+      "/products/adventure-stacking-beer-pint-16-oz",
+      "/blogs/outdoor-social/your-homegating-playbook",
+      "/blogs/outdoor-social/mountain-biking-italy"
+    ],
+    "photos": [
+      "/media/05f33727b0f977004167.jpg",
+      "/media/739e50aa0aea20f6bc1d.jpg",
+      "/media/cd037182de81e8de4d6b.png",
+      "/media/eeb5ff8cf75360596615.png",
+      "/media/1cba793b87d30320772e.jpg",
+      "/media/51ad3dead115b82f69e9.png",
+      "/media/f801df67f63c860bfdb7.png",
+      "/media/fc09d412c0986716b29c.png",
+      "/media/43ee021e72972142ade7.jpg"
+    ]
+  },
+  "/blogs/sustainability/protecting-north-americas-wild-places-together": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/sustainability",
+      "/blogs/sustainability/women-in-conservation-elizabeth-lillard"
+    ],
+    "photos": [
+      "/media/05d0515bd127c71e2de5.jpg",
+      "/media/62086cb04a3a9d512235.jpg",
+      "/media/4daaa0c46cc79423c915.jpg",
+      "/media/8c48ff2651bb129adbfe.jpg",
+      "/media/51ad3dead115b82f69e9.png",
+      "/media/f801df67f63c860bfdb7.png",
+      "/media/fc09d412c0986716b29c.png",
+      "/media/580590f9155ad1de3397.jpg",
+      "/media/6241290c143cf8a87337.png"
+    ]
+  },
+  "/blogs/outdoor-social/your-homegating-playbook": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/outdoor-social",
+      "/products/the-wildfare-go-two-bowl-prep-cook-set-14-piece-set-1-65-qt",
+      "/products/adventure-stacking-beer-pint-16-oz",
+      "/blogs/outdoor-social/trailgate-in-style",
+      "/blogs/outdoor-social/essentials-for-backyard-gatherings"
+    ],
+    "photos": [
+      "/media/43ee021e72972142ade7.jpg",
+      "/media/51ad3dead115b82f69e9.png",
+      "/media/f801df67f63c860bfdb7.png",
+      "/media/fc09d412c0986716b29c.png",
+      "/media/edc9fd671cae8bfcf5b2.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/05f33727b0f977004167.jpg"
+    ]
+  },
+  "/blogs/outdoor-social/trailgate-in-style": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/outdoor-social",
+      "/collections/coolers-jugs",
+      "/products/the-iceflow-flip-straw-tumbler-30-oz",
+      "/collections/vacuum-bottles",
+      "/products/adventure-happy-hour-cocktail-shaker-set",
+      "/collections/food-jars-storage",
+      "/products/the-wildfare-go-two-bowl-prep-cook-set-14-piece-set-1-65-qt",
+      "/blogs/outdoor-social/14-helpful-camping-safety-tips-for-families-with-children",
+      "/blogs/outdoor-social/your-homegating-playbook"
+    ],
+    "photos": [
+      "/media/edc9fd671cae8bfcf5b2.jpg",
+      "/media/abadde586d17671f94d3.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/43ee021e72972142ade7.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/legacy-of-a-pro-angler-brian-latimer": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/collections/drinkware",
+      "/blogs/stanley-1913-reads/winter-camping-in-the-sea-to-sky-corridor-british-columbia",
+      "/blogs/stanley-1913-reads/cookware-that-s-built-for-thanksgiving"
+    ],
+    "photos": [
+      "/media/b6c785b95df3af46b0bf.jpg",
+      "/media/f62a447b3899fa3cc6a1.jpg",
+      "/media/7dd3fd5312f8da116ae4.png",
+      "/media/18dd07178c4c5f53b324.png",
+      "/media/732345d131889a1e7fd3.jpg",
+      "/media/adb6f4069be9a29e3af2.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/bec8ee9c7a6ee2ee9498.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/celebrate-oktoberfest-and-good-times-stanley-style": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/collections/barware",
+      "/blogs/recipes",
+      "/products/adventure-stacking-beer-pint-16-oz",
+      "/products/classic-stay-chill-beer-pint",
+      "/blogs/stanley-1913-reads/hydrate-in-style-with-stanley-adventure-quenchers",
+      "/blogs/stanley-1913-reads/a-mothers-lesson-in-fishing-and-health"
+    ],
+    "photos": [
+      "/media/29a68d00c45e8085a5b0.jpg",
+      "/media/476313aaf24268a6cba9.jpg",
+      "/media/acc1b7da8daa496deb89.jpg",
+      "/media/10da80c5e47826f6296f.jpg",
+      "/media/e7de48efd207843f2ebf.jpg",
+      "/media/8b237a4d23aa651cf9c2.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/8d802f3a4905fa1e37e5.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/hydrate-in-style-with-stanley-adventure-quenchers": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/products/adventure-quencher-travel-tumbler-40-oz",
+      "/blogs/stanley-1913-reads/cookware-that-s-built-for-thanksgiving",
+      "/blogs/stanley-1913-reads/celebrate-oktoberfest-and-good-times-stanley-style"
+    ],
+    "photos": [
+      "/media/8b237a4d23aa651cf9c2.jpg",
+      "/media/7d1485287a1d67d8506e.jpg",
+      "/media/74e3720f8d54b4567e75.jpg",
+      "/media/72106700a53eb660a91b.jpg",
+      "/media/48a92ac7f107f3cfaa7b.jpg",
+      "/media/7cf1c34f084953f19e71.jpg",
+      "/media/2b9a42ae22b0243c3794.jpg",
+      "/media/cb3bdd293e50afc63fc7.jpg",
+      "/media/cdd6b89ccf8e94ef28bc.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/how-to-3-ways-to-make-incredible-coffee-at-home": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/products/classic-stay-hot-french-press-48-oz",
+      "/collections/mugs-cups",
+      "/blogs/recipes/how-to-7-steps-to-perfect-french-press-coffee",
+      "/pages/holiday-gift-guide",
+      "/collections/gifts-for-coffee-tea-lovers",
+      "/blogs/how-to-guides/maintain-your-health-wellness-goals-during-outdoor-adventures",
+      "/blogs/how-to-guides/how-to-stay-safe-outdoors-and-recreate-responsibly"
+    ],
+    "photos": [
+      "/media/a66ee27316a95d4244a6.jpg",
+      "/media/d659c39673c044274257.jpg",
+      "/media/f52cf578e98dba6f0a24.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/349fbda75e8294b61082.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/benefits-being-in-nature-you-and-the-environment": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/blogs/how-to-guides/veterans-and-active-military-outdoor-wilderness-therapy-guide",
+      "/collections/mugs-cups",
+      "/blogs/how-to-guides/how-to-build-an-adventure-friend-group",
+      "/collections/growlers-flasks",
+      "/blogs/how-to-guides/car-camping-essentials",
+      "/blogs/how-to-guides/how-to-stay-safe-outdoors-and-recreate-responsibly",
+      "/blogs/how-to-guides/how-to-properly-clean-your-stanley-products"
+    ],
+    "photos": [
+      "/media/3a0fb5b64526954e8758.jpg",
+      "/media/636d8792819f42373331.png",
+      "/media/6241290c143cf8a87337.png",
+      "/media/b94e183da39cf80a27c5.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/how-to-build-an-adventure-friend-group": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/blogs/outdoor-social/tips-for-planning-an-epic-outdoor-adventure-with-friends",
+      "/blogs/how-to-guides/benefits-being-in-nature-you-and-the-environment",
+      "/blogs/how-to-guides/how-to-stay-safe-outdoors-and-recreate-responsibly",
+      "/blogs/outdoor-social/winter-camping-tips",
+      "/collections/vacuum-bottles",
+      "/blogs/how-to-guides/car-camping-essentials",
+      "/collections/camp-coffee-makers"
+    ],
+    "photos": [
+      "/media/636d8792819f42373331.png",
+      "/media/349fbda75e8294b61082.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/3a0fb5b64526954e8758.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/how-to-stay-safe-outdoors-and-recreate-responsibly": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/blogs/how-to-guides/benefits-being-in-nature-you-and-the-environment",
+      "/blogs/outdoor-social/tips-for-planning-an-epic-outdoor-adventure-with-friends",
+      "/collections/mugs-cups",
+      "/blogs/how-to-guides/car-camping-essentials",
+      "/collections/water-bottles",
+      "/blogs/how-to-guides/how-to-3-ways-to-make-incredible-coffee-at-home",
+      "/blogs/how-to-guides/how-to-build-an-adventure-friend-group"
+    ],
+    "photos": [
+      "/media/349fbda75e8294b61082.jpg",
+      "/media/a66ee27316a95d4244a6.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/636d8792819f42373331.png"
+    ]
+  },
+  "/blogs/stanley-1913-reads/cookware-that-s-built-for-thanksgiving": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/collections/camp-cookware",
+      "/collections/food-jars-storage",
+      "/collections/camp-coffee-makers",
+      "/products/the-wildfare-go-two-bowl-prep-cook-set-14-piece-set-1-65-qt",
+      "/products/the-wildfare-pro-fry-pan-cookset-15-piece-set-1-1-qt",
+      "/blogs/stanley-1913-reads/legacy-of-a-pro-angler-brian-latimer",
+      "/blogs/stanley-1913-reads/hydrate-in-style-with-stanley-adventure-quenchers"
+    ],
+    "photos": [
+      "/media/bec8ee9c7a6ee2ee9498.jpg",
+      "/media/bfde69db1ac67a00041c.jpg",
+      "/media/b465a6d50aa44aa956b2.jpg",
+      "/media/b6c785b95df3af46b0bf.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/8b237a4d23aa651cf9c2.jpg"
+    ]
+  },
+  "/blogs/recipes/barware-gifts-and-a-cocktail-recipe-for-making-spirits-bright": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/products/classic-easy-fill-wide-mouth-flask-8-oz",
+      "/products/adventure-happy-hour-cocktail-shaker-set",
+      "/products/adventure-nesting-shot-glass-set",
+      "/collections/gifts-for-the-mixologists",
+      "/collections/gifts-for-all",
+      "/pages/holiday-gift-guide",
+      "/blogs/recipes/cozy-cocktail-recipes-for-the-holidays",
+      "/blogs/recipes/how-to-7-steps-to-perfect-french-press-coffee"
+    ],
+    "photos": [
+      "/media/beb2edd3f089dc3706ac.jpg",
+      "/media/d4fe25af72b94ab50835.jpg",
+      "/media/7442a46a24b83baad37d.jpg",
+      "/media/cdc4c3a0bff526e3f99c.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/bd5b7089b5be08b8a160.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/meet-stanley-superfan-david-gilley": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/blogs/stanley-1913-reads/loom",
+      "/blogs/stanley-1913-reads/artist-glynn-rosenberg-brings-a-new-quencher-to-life"
+    ],
+    "photos": [
+      "/media/f357ef3ee9c317b4736b.jpg",
+      "/media/205cb097647df38997d1.jpg",
+      "/media/1b7826b26982e96d8c58.webp",
+      "/media/6241290c143cf8a87337.png",
+      "/media/cf4d8b313210e2eaa7dd.jpg"
+    ]
+  },
+  "/blogs/recipes/the-best-campfire-hot-cocoa-recipe": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/products/classic-legendary-bottle-1-0-qt",
+      "/blogs/recipes/eating-well-with-help-from-your-stanley",
+      "/blogs/recipes/wild-rice-pudding-with-nagooneberry-sauce"
+    ],
+    "photos": [
+      "/media/7ace9f1deac77ca835e8.jpg",
+      "/media/4d524e93c4b1ed3770bd.jpg",
+      "/media/5e370edac89c7fa8f29b.jpg",
+      "/media/61329eb0c19a7dd7db36.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/6e19c19990de214722e4.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/ultra-light-meets-ultra-tough-the-stanley-titanium-series": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/collections/mugs-cups",
+      "/blogs/stanley-1913-reads/a-little-warmth-goes-a-long-way",
+      "/blogs/stanley-1913-reads/winter-camping-in-the-sea-to-sky-corridor-british-columbia"
+    ],
+    "photos": [
+      "/media/87cc7312763e41c1a044.png",
+      "/media/07bc6a44b74a8c7c2397.jpg",
+      "/media/6ae9a5f4b65e56bf909d.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/adb6f4069be9a29e3af2.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/a-little-warmth-goes-a-long-way": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/collections/barware",
+      "/products/classic-legendary-bottle-2-0-qt",
+      "/products/classic-legendary-camp-mug-12oz",
+      "/blogs/stanley-1913-reads/great-gift-ideas-for-the-great-moms-in-your-life",
+      "/blogs/stanley-1913-reads/ultra-light-meets-ultra-tough-the-stanley-titanium-series"
+    ],
+    "photos": [
+      "/media/6ae9a5f4b65e56bf909d.jpg",
+      "/media/5e968e31cf3ad8d81ae2.jpg",
+      "/media/4cdc3dbb297752fd10b3.jpg",
+      "/media/e2327b898fc511dc749f.jpg",
+      "/media/b7a13cfe1f79dacd8dbd.jpg",
+      "/media/740283723350674f50b4.jpg",
+      "/media/ca16c512bddd7ae25f04.png",
+      "/media/6241290c143cf8a87337.png",
+      "/media/87cc7312763e41c1a044.png"
+    ]
+  },
+  "/blogs/stanley-1913-reads/how-to-prepare-a-camp-cook-kit-make-memorable-meals-during-your-next-outdoor-adventure": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/collections/outdoor-camping",
+      "/products/the-wildfare-go-two-bowl-prep-cook-set-14-piece-set-1-65-qt",
+      "/blogs/stanley-1913-reads/give-back-for-giving-tuesday",
+      "/blogs/stanley-1913-reads/a-creator-s-journey-through-seattle-s-international-district"
+    ],
+    "photos": [
+      "/media/5f4ea3fa1d9d16992f9b.jpg",
+      "/media/8c8882ce015351a79402.jpg",
+      "/media/3aa2d35ffb395a8d2258.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/d1a3c462874b9beadfa7.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/level-up-your-hydration-with-the-new-iceflow-flip-straw-collection": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/collections/water-bottles",
+      "/products/the-iceflow-flip-straw-jug-40-oz",
+      "/products/the-iceflow-flip-straw-jug-64-oz",
+      "/products/the-iceflow-flip-straw-tumbler-20-oz",
+      "/products/the-iceflow-flip-straw-tumbler-30-oz",
+      "/products/iceflow-flip-straw-tumbler-14-oz",
+      "/blogs/stanley-1913-reads/a-creator-s-journey-through-seattle-s-international-district",
+      "/blogs/stanley-1913-reads/a-creators-journey-through-seattle-international-district"
+    ],
+    "photos": [
+      "/media/322b09b15348adbce002.jpg",
+      "/media/e83eb30fbc9a6d49349f.jpg",
+      "/media/0caa9b3a56a826879b38.png",
+      "/media/d1a3c462874b9beadfa7.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/f300a0c5cd65811aeb81.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/great-gift-ideas-for-the-great-moms-in-your-life": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/collections/water-bottles",
+      "/collections/coolers-jugs",
+      "/products/classic-stay-hot-french-press-48-oz",
+      "/products/the-wildfare-go-two-bowl-prep-cook-set-14-piece-set-1-65-qt",
+      "/collections/mothers-day-gifts",
+      "/blogs/stanley-1913-reads/say-happy-fathers-day-with-stanley",
+      "/blogs/stanley-1913-reads/a-little-warmth-goes-a-long-way"
+    ],
+    "photos": [
+      "/media/ca16c512bddd7ae25f04.png",
+      "/media/c2660912af361fd9f9b5.png",
+      "/media/f2c70a1c22fb68a92b66.jpg",
+      "/media/5b7b9b99ea9b9252f0c6.png",
+      "/media/6241290c143cf8a87337.png",
+      "/media/6ae9a5f4b65e56bf909d.jpg"
+    ]
+  },
+  "/blogs/outdoor-social/camping-season-is-back-time-to-celebrate-with-stanley": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/outdoor-social",
+      "/products/the-wildfare-go-two-bowl-prep-cook-set-14-piece-set-1-65-qt",
+      "/products/the-wildfare-pro-fry-pan-cookset-15-piece-set-1-1-qt",
+      "/collections/mugs-cups",
+      "/products/classic-stay-hot-french-press-48-oz",
+      "/products/classic-easy-fill-wide-mouth-flask-8-oz",
+      "/products/adventure-happy-hour-cocktail-shaker-set",
+      "/products/adventure-easy-carry-outdoor-cooler-7-qt",
+      "/products/adventure-cooler-16-qt",
+      "/products/adventure-fast-flow-water-jug-2g",
+      "/blogs/how-to-guides/how-to-stay-safe-outdoors-and-recreate-responsibly",
+      "/blogs/outdoor-social/embrace-goal-setting-this-year-with-help-from-stanley",
+      "/blogs/outdoor-social/summer-festivals"
+    ],
+    "photos": [
+      "/media/0d957a05166a8e46e89a.jpg",
+      "/media/b80709a2d4341447fa19.jpg",
+      "/media/efe97060a60d92e73e90.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/b08ae184b99d6561b73b.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/say-happy-fathers-day-with-stanley": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/products/classic-lunch-box",
+      "/products/adventure-cooler-16-qt",
+      "/products/classic-easy-fill-wide-mouth-flask-8-oz",
+      "/products/the-iceflow-flip-straw-tumbler-20-oz",
+      "/products/the-iceflow-flip-straw-jug-64-oz",
+      "/products/the-iceflow-flip-straw-tumbler-30-oz",
+      "/collections/gifts-for-dads",
+      "/blogs/stanley-1913-reads/a-creators-journey-through-seattle-international-district",
+      "/blogs/stanley-1913-reads/great-gift-ideas-for-the-great-moms-in-your-life"
+    ],
+    "photos": [
+      "/media/5b7b9b99ea9b9252f0c6.png",
+      "/media/d54b226dddc80e7a29c4.jpg",
+      "/media/f300a0c5cd65811aeb81.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/ca16c512bddd7ae25f04.png"
+    ]
+  },
+  "/blogs/how-to-guides/maintain-your-health-wellness-goals-during-outdoor-adventures": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/new-arrivals",
+      "/collections/water-bottles",
+      "/collections/water-jugs",
+      "/blogs/how-to-guides/a-guide-to-maximizing-your-fitness-goals-as-an-outdoor-enthusiast",
+      "/blogs/how-to-guides/how-to-3-ways-to-make-incredible-coffee-at-home"
+    ],
+    "photos": [
+      "/media/f52cf578e98dba6f0a24.jpg",
+      "/media/24015f3d386e5a3562e9.webp",
+      "/media/6241290c143cf8a87337.png",
+      "/media/a66ee27316a95d4244a6.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/a-creator-s-journey-through-seattle-s-international-district": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/products/classic-legendary-camp-mug-12oz",
+      "/blogs/stanley-1913-reads/how-to-prepare-a-camp-cook-kit-make-memorable-meals-during-your-next-outdoor-adventure",
+      "/blogs/stanley-1913-reads/level-up-your-hydration-with-the-new-iceflow-flip-straw-collection"
+    ],
+    "photos": [
+      "/media/d1a3c462874b9beadfa7.jpg",
+      "/media/6397fb07291ea7a3afe4.jpg",
+      "/media/112a86c91f21f63ba074.jpg",
+      "/media/ce1077e549f02bc1bccc.jpg",
+      "/media/5f4ea3fa1d9d16992f9b.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/322b09b15348adbce002.jpg"
+    ]
+  },
+  "/blogs/outdoor-social/14-helpful-camping-safety-tips-for-families-with-children": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/outdoor-social",
+      "/blogs/how-to-guides/how-to-stay-safe-outdoors-and-recreate-responsibly",
+      "/blogs/how-to-guides/car-camping-essentials",
+      "/collections/mugs-cups",
+      "/products/the-iceflow-flip-straw-jug-64-oz",
+      "/collections/vacuum-bottles",
+      "/collections/water-bottles",
+      "/blogs/outdoor-social/gear-up-for-holiday",
+      "/blogs/outdoor-social/trailgate-in-style"
+    ],
+    "photos": [
+      "/media/abadde586d17671f94d3.jpg",
+      "/media/7c964ce8718a3d64a493.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/edc9fd671cae8bfcf5b2.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/a-guide-to-maximizing-your-fitness-goals-as-an-outdoor-enthusiast": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/lunch-boxes",
+      "/collections/tumblers",
+      "/collections/water-bottles",
+      "/blogs/how-to-guides/danger-of-hydration-and-how-to-avoid-them",
+      "/blogs/how-to-guides/how-to-clean-your-neverleak-lid",
+      "/blogs/how-to-guides/maintain-your-health-wellness-goals-during-outdoor-adventures"
+    ],
+    "photos": [
+      "/media/24015f3d386e5a3562e9.webp",
+      "/media/d9ebb54e6041edd6c87a.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/f52cf578e98dba6f0a24.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/how-to-clean-your-neverleak-lid": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/blogs/how-to-guides/how-to-host-a-badass-football-watch-party",
+      "/blogs/how-to-guides/a-guide-to-maximizing-your-fitness-goals-as-an-outdoor-enthusiast"
+    ],
+    "photos": [
+      "/media/d9ebb54e6041edd6c87a.jpg",
+      "/media/a2bfdb479ad159990531.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/24015f3d386e5a3562e9.webp"
+    ]
+  },
+  "/blogs/stanley-1913-reads/a-creators-journey-through-seattle-international-district": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/products/classic-legendary-camp-mug-12oz",
+      "/blogs/stanley-1913-reads/level-up-your-hydration-with-the-new-iceflow-flip-straw-collection",
+      "/blogs/stanley-1913-reads/say-happy-fathers-day-with-stanley"
+    ],
+    "photos": [
+      "/media/f300a0c5cd65811aeb81.jpg",
+      "/media/322b09b15348adbce002.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/5b7b9b99ea9b9252f0c6.png"
+    ]
+  },
+  "/blogs/outdoor-social/gear-up-for-holiday": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/outdoor-social",
+      "/collections/limited-edition",
+      "/collections/water-bottles",
+      "/products/adventure-happy-hour-cocktail-shaker-set",
+      "/collections/barware",
+      "/collections/mugs-cups",
+      "/pages/holiday-gift-guide",
+      "/blogs/outdoor-social/must-have-gear-for-wintry-outdoor-gatherings",
+      "/blogs/outdoor-social/14-helpful-camping-safety-tips-for-families-with-children"
+    ],
+    "photos": [
+      "/media/7c964ce8718a3d64a493.jpg",
+      "/media/68e00290d0da9c23fe13.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/abadde586d17671f94d3.jpg"
+    ]
+  },
+  "/blogs/recipes/cozy-cocktail-recipes-for-the-holidays": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/pages/holiday-gift-guide",
+      "/products/classic-legendary-camp-mug-12oz",
+      "/collections/tumblers",
+      "/products/classic-stay-chill-pitcher-64-oz",
+      "/collections/camp-cookware",
+      "/blogs/recipes/chef-adam-glick-s-fall-stuffing-and-spiked-cider",
+      "/blogs/recipes/barware-gifts-and-a-cocktail-recipe-for-making-spirits-bright"
+    ],
+    "photos": [
+      "/media/cdc4c3a0bff526e3f99c.jpg",
+      "/media/86115ce7309d7d9c4e98.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/beb2edd3f089dc3706ac.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/its-cranberry-season-a-day-at-the-cranberry-bog": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/products/classic-lunch-box",
+      "/products/classic-legendary-bottle-1-5-qt",
+      "/products/the-wildfare-go-two-bowl-prep-cook-set-14-piece-set-1-65-qt",
+      "/products/adventure-happy-hour-cocktail-shaker-set",
+      "/blogs/stanley-1913-reads/5-valentine-s-gifts-that-don-t-suck",
+      "/blogs/stanley-1913-reads/give-back-for-giving-tuesday"
+    ],
+    "photos": [
+      "/media/84f9e9b17eab15663b78.jpg",
+      "/media/a65eb4e882a5f0b70b17.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/3aa2d35ffb395a8d2258.jpg"
+    ]
+  },
+  "/blogs/recipes/chef-adam-glick-s-fall-stuffing-and-spiked-cider": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/products/the-wildfare-go-two-bowl-prep-cook-set-14-piece-set-1-65-qt",
+      "/collections/tumblers",
+      "/blogs/recipes/recipe-bullet-proof-coffee",
+      "/blogs/recipes/cozy-cocktail-recipes-for-the-holidays"
+    ],
+    "photos": [
+      "/media/86115ce7309d7d9c4e98.jpg",
+      "/media/7acacfda8231bca342d8.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/cdc4c3a0bff526e3f99c.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/give-back-for-giving-tuesday": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/blogs/stanley-1913-reads/its-cranberry-season-a-day-at-the-cranberry-bog",
+      "/blogs/stanley-1913-reads/how-to-prepare-a-camp-cook-kit-make-memorable-meals-during-your-next-outdoor-adventure"
+    ],
+    "photos": [
+      "/media/3aa2d35ffb395a8d2258.jpg",
+      "/media/84f9e9b17eab15663b78.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/5f4ea3fa1d9d16992f9b.jpg"
+    ]
+  },
+  "/blogs/outdoor-social/must-have-gear-for-wintry-outdoor-gatherings": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/outdoor-social",
+      "/products/classic-legendary-bottle-1-5-qt",
+      "/collections/mugs-cups",
+      "/products/the-iceflow-flip-straw-tumbler-30-oz",
+      "/products/the-iceflow-flip-straw-jug-64-oz",
+      "/products/adventure-fast-flow-water-jug-2g",
+      "/products/adventure-happy-hour-cocktail-shaker-set",
+      "/collections/tumblers",
+      "/products/classic-stay-chill-beer-pint",
+      "/products/adventure-big-grip-beer-stein-24-oz",
+      "/pages/holiday-gift-guide",
+      "/blogs/outdoor-social/embracing-movement-goals-with-help-from-your-stanley",
+      "/blogs/outdoor-social/gear-up-for-holiday"
+    ],
+    "photos": [
+      "/media/68e00290d0da9c23fe13.jpg",
+      "/media/2d015d7dd1830998766d.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/7c964ce8718a3d64a493.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/26-things-to-always-have-in-your-car": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/blogs/how-to-guides/benefits-being-in-nature-you-and-the-environment",
+      "/collections/water-bottles",
+      "/collections/vacuum-bottles",
+      "/blogs/how-to-guides/car-camping-essentials",
+      "/blogs/how-to-guides/how-to-host-a-fun-byob-party",
+      "/blogs/how-to-guides/veterans-and-active-military-outdoor-wilderness-therapy-guide"
+    ],
+    "photos": [
+      "/media/0465e929c53f7d2c88c9.jpg",
+      "/media/b50956fda003de608077.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/1f04145a05115410b5ce.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/how-to-host-a-fun-byob-party": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/coolers-jugs",
+      "/collections/mugs-cups",
+      "/collections/beer-pints-steins",
+      "/collections/growlers-flasks",
+      "/blogs/how-to-guides/6-benefits-of-coffee-in-the-workplace",
+      "/blogs/how-to-guides/26-things-to-always-have-in-your-car"
+    ],
+    "photos": [
+      "/media/b50956fda003de608077.jpg",
+      "/media/7194c1e9a5d2f0fdba0a.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/0465e929c53f7d2c88c9.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/6-benefits-of-coffee-in-the-workplace": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/products/classic-stay-hot-french-press-48-oz",
+      "/collections/mugs-cups",
+      "/blogs/how-to-guides/how-to-3-ways-to-make-incredible-coffee-at-home",
+      "/blogs/how-to-guides/how-to-stay-energized-the-whole-day"
+    ],
+    "photos": [
+      "/media/7194c1e9a5d2f0fdba0a.jpg",
+      "/media/2507f06c71ed667d0d2a.jpg",
+      "/media/6241290c143cf8a87337.png"
+    ]
+  },
+  "/blogs/how-to-guides/how-to-stay-energized-the-whole-day": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/water-bottles",
+      "/collections/mugs-cups",
+      "/blogs/how-to-guides/6-benefits-of-coffee-in-the-workplace"
+    ],
+    "photos": [
+      "/media/2507f06c71ed667d0d2a.jpg",
+      "/media/7194c1e9a5d2f0fdba0a.jpg",
+      "/media/6241290c143cf8a87337.png"
+    ]
+  },
+  "/blogs/how-to-guides/homebrewing-101-an-introduction-to-crafting-your-own-brew-from-home": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/barware",
+      "/collections/gifts-for-all",
+      "/collections/mugs-cups",
+      "/products/classic-stay-chill-pitcher-64-oz",
+      "/collections/beer-pints-steins",
+      "/collections/growlers-flasks",
+      "/blogs/how-to-guides/how-to-stay-hydrated-throughout-your-workday",
+      "/blogs/how-to-guides/how-to-stay-energized-the-whole-day"
+    ],
+    "photos": [
+      "/media/f4dc2651dbd80470b010.jpg",
+      "/media/0c5d660c2379fa592b80.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/2507f06c71ed667d0d2a.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/how-to-stay-hydrated-throughout-your-workday": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/mugs-cups",
+      "/collections/barware",
+      "/collections/growlers-flasks",
+      "/collections/tumblers",
+      "/collections/water-bottles",
+      "/collections/drinkware",
+      "/blogs/how-to-guides/a-guide-to-maximizing-your-fitness-goals-as-an-outdoor-enthusiast",
+      "/collections/food-jars-storage",
+      "/blogs/how-to-guides/how-to-camp-responsibly-in-large-groups",
+      "/blogs/how-to-guides/homebrewing-101-an-introduction-to-crafting-your-own-brew-from-home"
+    ],
+    "photos": [
+      "/media/0c5d660c2379fa592b80.jpg",
+      "/media/1fc2c8dbb941e2a8e60d.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/f4dc2651dbd80470b010.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/how-to-camp-responsibly-in-large-groups": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/blogs/how-to-guides/how-to-build-an-adventure-friend-group",
+      "/blogs/how-to-guides/veterans-and-active-military-outdoor-wilderness-therapy-guide",
+      "/blogs/outdoor-social/14-helpful-camping-safety-tips-for-families-with-children",
+      "/blogs/how-to-guides/how-to-stay-safe-outdoors-and-recreate-responsibly",
+      "/collections/beer-pints-steins",
+      "/collections/vacuum-bottles",
+      "/collections/mugs-cups",
+      "/blogs/recipes/simple-car-camping-cocktail-recipes",
+      "/blogs/how-to-guides/pros-and-cons-of-glamping-balancing-technology-comfort-and-nature",
+      "/blogs/how-to-guides/how-to-stay-hydrated-throughout-your-workday"
+    ],
+    "photos": [
+      "/media/1fc2c8dbb941e2a8e60d.jpg",
+      "/media/9a934234dc296bd7a96c.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/0c5d660c2379fa592b80.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/5-valentine-s-gifts-that-don-t-suck": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/products/classic-lunch-box",
+      "/collections/lunch-boxes",
+      "/collections/barware",
+      "/products/classic-legendary-bottle-1-5-qt",
+      "/products/classic-stay-hot-french-press-48-oz",
+      "/blogs/recipes/how-to-7-steps-to-perfect-french-press-coffee",
+      "/collections/outdoor-camping",
+      "/blogs/stanley-1913-reads/8-gift-basket-items-that-employees-will-use",
+      "/blogs/stanley-1913-reads/its-cranberry-season-a-day-at-the-cranberry-bog"
+    ],
+    "photos": [
+      "/media/a65eb4e882a5f0b70b17.jpg",
+      "/media/9ce89a9d0afecfdc9eda.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/84f9e9b17eab15663b78.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/pros-and-cons-of-glamping-balancing-technology-comfort-and-nature": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/blogs/how-to-guides/veterans-and-active-military-outdoor-wilderness-therapy-guide",
+      "/collections/water-bottles",
+      "/collections/tumblers",
+      "/blogs/how-to-guides/how-to-stay-safe-outdoors-and-recreate-responsibly",
+      "/collections/mugs-cups",
+      "/collections/beer-pints-steins",
+      "/blogs/how-to-guides/benefits-being-in-nature-you-and-the-environment",
+      "/blogs/how-to-guides/mix-and-match-your-stanley-quencher-tabs-to-fit-your-style",
+      "/blogs/how-to-guides/how-to-camp-responsibly-in-large-groups"
+    ],
+    "photos": [
+      "/media/9a934234dc296bd7a96c.jpg",
+      "/media/d8a631143d62524ca665.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/1fc2c8dbb941e2a8e60d.jpg"
+    ]
+  },
+  "/blogs/outdoor-social/embracing-movement-goals-with-help-from-your-stanley": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/outdoor-social",
+      "/products/classic-legendary-bottle-1-5-qt",
+      "/collections/water-bottles",
+      "/blogs/outdoor-social/reaching-mindfulness-goals-with-help-from-your-stanley",
+      "/blogs/outdoor-social/must-have-gear-for-wintry-outdoor-gatherings"
+    ],
+    "photos": [
+      "/media/2d015d7dd1830998766d.jpg",
+      "/media/fcf5c85c45bc5a3a0c8a.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/68e00290d0da9c23fe13.jpg"
+    ]
+  },
+  "/blogs/outdoor-social/embrace-goal-setting-this-year-with-help-from-stanley": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/outdoor-social",
+      "/products/adventure-quencher-travel-tumbler-40-oz",
+      "/blogs/outdoor-social/camping-season-is-back-time-to-celebrate-with-stanley"
+    ],
+    "photos": [
+      "/media/efe97060a60d92e73e90.jpg",
+      "/media/0d957a05166a8e46e89a.jpg",
+      "/media/6241290c143cf8a87337.png"
+    ]
+  },
+  "/blogs/recipes/eating-well-with-help-from-your-stanley": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/collections/lunch-boxes",
+      "/collections/food-jars-storage",
+      "/blogs/recipes/what-gets-you-going-in-the-morning-tips-for-making-the-best-cup-of-joe-in-the-outdoors",
+      "/blogs/recipes/the-best-campfire-hot-cocoa-recipe"
+    ],
+    "photos": [
+      "/media/61329eb0c19a7dd7db36.jpg",
+      "/media/46e83bddc298904989a0.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/7ace9f1deac77ca835e8.jpg"
+    ]
+  },
+  "/blogs/outdoor-social/reaching-mindfulness-goals-with-help-from-your-stanley": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/outdoor-social",
+      "/products/classic-stay-hot-french-press-48-oz",
+      "/collections/tumblers",
+      "/products/classic-legendary-camp-mug-12oz",
+      "/blogs/outdoor-social/the-best-places-to-hike-in-new-york-state",
+      "/blogs/outdoor-social/embracing-movement-goals-with-help-from-your-stanley"
+    ],
+    "photos": [
+      "/media/fcf5c85c45bc5a3a0c8a.jpg",
+      "/media/7bb5d05cb55c6c50a73d.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/2d015d7dd1830998766d.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/veterans-and-active-military-outdoor-wilderness-therapy-guide": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/blogs/outdoor-social/tips-for-planning-an-epic-outdoor-adventure-with-friends",
+      "/collections/camp-cookware",
+      "/collections/mugs-cups",
+      "/collections/water-bottles",
+      "/collections/food-jars-storage",
+      "/blogs/how-to-guides/26-things-to-always-have-in-your-car",
+      "/blogs/how-to-guides/how-to-host-a-badass-football-watch-party"
+    ],
+    "photos": [
+      "/media/1f04145a05115410b5ce.jpg",
+      "/media/0465e929c53f7d2c88c9.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/a2bfdb479ad159990531.jpg"
+    ]
+  },
+  "/blogs/outdoor-social/the-best-places-to-hike-in-new-york-state": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/outdoor-social",
+      "/collections/iceflow",
+      "/blogs/outdoor-social/summer-food-jars",
+      "/blogs/outdoor-social/reaching-mindfulness-goals-with-help-from-your-stanley"
+    ],
+    "photos": [
+      "/media/7bb5d05cb55c6c50a73d.jpg",
+      "/media/a000c227d71e8418c0f7.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/fcf5c85c45bc5a3a0c8a.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/mix-and-match-your-stanley-quencher-tabs-to-fit-your-style": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/products/adventure-quencher-travel-tumbler-40-oz",
+      "/collections/adventure-quencher-travel-tumblers",
+      "/blogs/how-to-guides/5-reasons-why-your-next-gathering-should-be-outdoors",
+      "/blogs/how-to-guides/pros-and-cons-of-glamping-balancing-technology-comfort-and-nature"
+    ],
+    "photos": [
+      "/media/d8a631143d62524ca665.jpg",
+      "/media/448287f5bca98444240f.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/9a934234dc296bd7a96c.jpg"
+    ]
+  },
+  "/blogs/recipes/whiskey-cocktails-summer": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/collections/barware",
+      "/blogs/recipes/end-of-summer-cocktails-with-recipe-developer-nasim-lahbichi",
+      "/blogs/recipes/glamp-cooking-with-stephanie-tea"
+    ],
+    "photos": [
+      "/media/43a36f896ec113b8134f.jpg",
+      "/media/607afcdfa19cada544e0.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/fcbf9799551c20e6e885.jpg"
+    ]
+  },
+  "/blogs/recipes/bacon-guacamole-dip": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/collections/food-jars-storage",
+      "/blogs/recipes/stanley-style-barbeque-grilling-favorites"
+    ],
+    "photos": [
+      "/media/fdddfc8fe3aa6bc84ea2.jpg",
+      "/media/0cd81bcf6a7e681bcfde.jpg",
+      "/media/6241290c143cf8a87337.png"
+    ]
+  },
+  "/blogs/recipes/stanley-style-barbeque-grilling-favorites": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/collections/backyard-gatherings",
+      "/blogs/recipes/bacon-guacamole-dip"
+    ],
+    "photos": [
+      "/media/0cd81bcf6a7e681bcfde.jpg",
+      "/media/fdddfc8fe3aa6bc84ea2.jpg",
+      "/media/6241290c143cf8a87337.png"
+    ]
+  },
+  "/blogs/recipes/recipe-three-smoothies-to-fill-up-your-stanley": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/collections/tumblers",
+      "/collections/beer-pints-steins",
+      "/blogs/recipes/bacon-guacamole-dip",
+      "/blogs/recipes/food-jar-overnight-oats"
+    ],
+    "photos": [
+      "/media/8a21b7daecdcb00a3ee0.jpg",
+      "/media/fdddfc8fe3aa6bc84ea2.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/a36a4540a8399bcaf119.jpg"
+    ]
+  },
+  "/blogs/recipes/what-gets-you-going-in-the-morning-tips-for-making-the-best-cup-of-joe-in-the-outdoors": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/collections/mugs-cups",
+      "/collections/vacuum-bottles",
+      "/collections/food-jars-storage",
+      "/blogs/recipes/food-jar-overnight-oats",
+      "/blogs/recipes/eating-well-with-help-from-your-stanley"
+    ],
+    "photos": [
+      "/media/46e83bddc298904989a0.jpg",
+      "/media/a36a4540a8399bcaf119.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/61329eb0c19a7dd7db36.jpg"
+    ]
+  },
+  "/blogs/recipes/food-jar-overnight-oats": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/collections/food-jars-storage",
+      "/blogs/recipes/recipe-three-smoothies-to-fill-up-your-stanley",
+      "/blogs/recipes/what-gets-you-going-in-the-morning-tips-for-making-the-best-cup-of-joe-in-the-outdoors"
+    ],
+    "photos": [
+      "/media/a36a4540a8399bcaf119.jpg",
+      "/media/8a21b7daecdcb00a3ee0.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/46e83bddc298904989a0.jpg"
+    ]
+  },
+  "/blogs/outdoor-social/summer-festivals": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/outdoor-social",
+      "/blogs/how-to-guides/how-to-stay-energized-the-whole-day",
+      "/products/the-iceflow-flip-straw-tumbler-30-oz",
+      "/products/the-quick-flip-go-bottle-24-oz",
+      "/collections/adventure-quencher-travel-tumblers",
+      "/products/adventure-fast-flow-water-jug-2g",
+      "/blogs/how-to-guides/mix-and-match-your-stanley-quencher-tabs-to-fit-your-style",
+      "/blogs/outdoor-social/camping-season-is-back-time-to-celebrate-with-stanley",
+      "/blogs/outdoor-social/summer-food-jars"
+    ],
+    "photos": [
+      "/media/b08ae184b99d6561b73b.jpg",
+      "/media/0d957a05166a8e46e89a.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/a000c227d71e8418c0f7.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/how-to-host-a-badass-football-watch-party": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/new-arrivals",
+      "/blogs/recipes/bacon-guacamole-dip",
+      "/blogs/recipes/stanley-boozy-favorites-beer-cheese-dip",
+      "/blogs/recipes/stanley-style-barbeque-grilling-favorites",
+      "/blogs/how-to-guides/veterans-and-active-military-outdoor-wilderness-therapy-guide",
+      "/blogs/how-to-guides/how-to-clean-your-neverleak-lid"
+    ],
+    "photos": [
+      "/media/a2bfdb479ad159990531.jpg",
+      "/media/1f04145a05115410b5ce.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/d9ebb54e6041edd6c87a.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/artist-glynn-rosenberg-brings-a-new-quencher-to-life": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/products/adventure-quencher-travel-tumbler-40-oz",
+      "/blogs/stanley-1913-reads/meet-stanley-superfan-david-gilley",
+      "/blogs/stanley-1913-reads/a-new-hydration-favorite"
+    ],
+    "photos": [
+      "/media/cf4d8b313210e2eaa7dd.jpg",
+      "/media/f357ef3ee9c317b4736b.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/fa95dc5e6a317152b071.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/8-gift-basket-items-that-employees-will-use": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/collections/water-bottles",
+      "/collections/tumblers",
+      "/collections/vacuum-bottles",
+      "/collections/drinkware",
+      "/pages/travel-mugs-cups-tumblers",
+      "/collections/mugs-cups",
+      "/blogs/stanley-1913-reads/a-new-hydration-favorite",
+      "/blogs/stanley-1913-reads/5-valentine-s-gifts-that-don-t-suck"
+    ],
+    "photos": [
+      "/media/9ce89a9d0afecfdc9eda.jpg",
+      "/media/fa95dc5e6a317152b071.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/a65eb4e882a5f0b70b17.jpg"
+    ]
+  },
+  "/blogs/recipes/glamp-cooking-with-stephanie-tea": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/products/the-wildfare-go-two-bowl-prep-cook-set-14-piece-set-1-65-qt",
+      "/products/adventure-happy-hour-cocktail-shaker-set",
+      "/products/classic-lunch-box",
+      "/collections/tumblers",
+      "/blogs/recipes/whiskey-cocktails-summer",
+      "/blogs/recipes/stanley-style-barbeque-grilling-favorites"
+    ],
+    "photos": [
+      "/media/fcbf9799551c20e6e885.jpg",
+      "/media/43a36f896ec113b8134f.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/0cd81bcf6a7e681bcfde.jpg"
+    ]
+  },
+  "/blogs/outdoor-social/summer-food-jars": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/outdoor-social",
+      "/blogs/recipes/food-jar-overnight-oats",
+      "/blogs/recipes/eating-well-with-help-from-your-stanley",
+      "/blogs/recipes/recipe-three-smoothies-to-fill-up-your-stanley",
+      "/products/classic-legendary-food-jar-spork-14-oz",
+      "/products/classic-legendary-food-jar-24-oz",
+      "/products/classic-legendary-food-jar-1-0-qt",
+      "/blogs/outdoor-social/summer-festivals",
+      "/blogs/outdoor-social/the-best-places-to-hike-in-new-york-state"
+    ],
+    "photos": [
+      "/media/a000c227d71e8418c0f7.jpg",
+      "/media/b08ae184b99d6561b73b.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/7bb5d05cb55c6c50a73d.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/5-reasons-why-your-next-gathering-should-be-outdoors": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/pages/travel-mugs-cups-tumblers",
+      "/collections/water-bottles",
+      "/collections/camp-cookware",
+      "/blogs/how-to-guides/how-to-prepare-an-outdoor-adventure-as-a-company-bonding-opportunity",
+      "/blogs/how-to-guides/mix-and-match-your-stanley-quencher-tabs-to-fit-your-style"
+    ],
+    "photos": [
+      "/media/448287f5bca98444240f.jpg",
+      "/media/282645d38abaffb7a9f2.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/d8a631143d62524ca665.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/how-to-prepare-an-outdoor-adventure-as-a-company-bonding-opportunity": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/vacuum-bottles",
+      "/blogs/how-to-guides/how-to-stay-safe-outdoors-and-recreate-responsibly",
+      "/blogs/how-to-guides/5-reasons-why-your-next-gathering-should-be-outdoors",
+      "/pages/travel-mugs-cups-tumblers",
+      "/blogs/how-to-guides/benefits-of-employee-cocktail-hour"
+    ],
+    "photos": [
+      "/media/282645d38abaffb7a9f2.jpg",
+      "/media/24a4bdd9e969e72f751a.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/448287f5bca98444240f.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/a-new-hydration-favorite": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/pages/sustainability",
+      "/collections/adventure-quencher-travel-tumblers",
+      "/products/adventure-quencher-travel-tumbler-20-oz",
+      "/products/adventure-quencher-travel-tumbler-30-oz",
+      "/products/adventure-quencher-travel-tumbler-40-oz",
+      "/blogs/stanley-1913-reads/artist-glynn-rosenberg-brings-a-new-quencher-to-life",
+      "/blogs/stanley-1913-reads/8-gift-basket-items-that-employees-will-use"
+    ],
+    "photos": [
+      "/media/fa95dc5e6a317152b071.jpg",
+      "/media/cf4d8b313210e2eaa7dd.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/9ce89a9d0afecfdc9eda.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/left-hand-right-hand": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/blogs/how-to-guides/four-ways-to-level-your-cocktail-game",
+      "/blogs/how-to-guides/benefits-of-employee-cocktail-hour"
+    ],
+    "photos": [
+      "/media/e43afb9380c0173138c2.jpg",
+      "/media/b08b6e57d443561fae09.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/24a4bdd9e969e72f751a.jpg"
+    ]
+  },
+  "/blogs/recipes/end-of-summer-cocktails-with-recipe-developer-nasim-lahbichi": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/collections/tumblers",
+      "/products/classic-stay-chill-pitcher-64-oz",
+      "/products/adventure-stacking-beer-pint-16-oz",
+      "/blogs/recipes/make-your-holidays-a-little-sweeter",
+      "/blogs/recipes/whiskey-cocktails-summer"
+    ],
+    "photos": [
+      "/media/607afcdfa19cada544e0.jpg",
+      "/media/109a81fb7e301d1962ec.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/43a36f896ec113b8134f.jpg"
+    ]
+  },
+  "/blogs/recipes/heat-and-fill-your-stanley-mug-trending-global-beverage-recipes-to-elevate-your-morning-introduction": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/products/classic-stay-hot-french-press-48-oz",
+      "/blogs/recipes/post-workout-snacks",
+      "/blogs/recipes/make-your-holidays-a-little-sweeter"
+    ],
+    "photos": [
+      "/media/9faf841d3ff7bcfd48a8.jpg",
+      "/media/3f96a02c3ffab412d7e1.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/109a81fb7e301d1962ec.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/four-ways-to-level-your-cocktail-game": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/products/adventure-happy-hour-cocktail-shaker-set",
+      "/collections/barware",
+      "/products/classic-stay-chill-pitcher-64-oz",
+      "/blogs/how-to-guides/stanleys-sustainable-gift-wrap-guide",
+      "/blogs/how-to-guides/left-hand-right-hand"
+    ],
+    "photos": [
+      "/media/b08b6e57d443561fae09.jpg",
+      "/media/c631aec1edd6737e499f.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/e43afb9380c0173138c2.jpg"
+    ]
+  },
+  "/blogs/recipes/make-your-holidays-a-little-sweeter": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/products/classic-legendary-camp-mug-12oz",
+      "/products/classic-stay-hot-french-press-48-oz",
+      "/pages/holiday-gift-guide",
+      "/blogs/recipes/heat-and-fill-your-stanley-mug-trending-global-beverage-recipes-to-elevate-your-morning-introduction",
+      "/blogs/recipes/end-of-summer-cocktails-with-recipe-developer-nasim-lahbichi"
+    ],
+    "photos": [
+      "/media/109a81fb7e301d1962ec.jpg",
+      "/media/9faf841d3ff7bcfd48a8.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/607afcdfa19cada544e0.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/stanleys-sustainable-gift-wrap-guide": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/gifts-for-coffee-tea-lovers",
+      "/collections/camp-cookware",
+      "/collections/gifts-for-travelers",
+      "/blogs/how-to-guides/guide-to-drinking-water-before-bed",
+      "/blogs/how-to-guides/four-ways-to-level-your-cocktail-game"
+    ],
+    "photos": [
+      "/media/c631aec1edd6737e499f.jpg",
+      "/media/012f1217510f55f06ec1.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/b08b6e57d443561fae09.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/loom": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/blogs/stanley-1913-reads/glampcookingwithstephanietea",
+      "/blogs/stanley-1913-reads/meet-stanley-superfan-david-gilley"
+    ],
+    "photos": [
+      "/media/1b7826b26982e96d8c58.webp",
+      "/media/7c399d2d80c5b5a20681.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/f357ef3ee9c317b4736b.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/guide-to-drinking-water-before-bed": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/products/the-iceflow-flip-straw-tumbler-30-oz",
+      "/collections/water-bottles",
+      "/blogs/how-to-guides/danger-of-hydration-and-how-to-avoid-them",
+      "/blogs/how-to-guides/stanleys-sustainable-gift-wrap-guide"
+    ],
+    "photos": [
+      "/media/012f1217510f55f06ec1.jpg",
+      "/media/6712f0d1a2cec027d3a6.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/c631aec1edd6737e499f.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/danger-of-hydration-and-how-to-avoid-them": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/products/the-iceflow-flip-straw-tumbler-20-oz",
+      "/products/the-iceflow-flip-straw-tumbler-30-oz",
+      "/products/adventure-stacking-beer-pint-16-oz",
+      "/blogs/how-to-guides/the-importance-of-staying-hydrated",
+      "/blogs/how-to-guides/guide-to-drinking-water-before-bed"
+    ],
+    "photos": [
+      "/media/6712f0d1a2cec027d3a6.jpg",
+      "/media/b2f73edf868b9aba69fa.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/012f1217510f55f06ec1.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/the-importance-of-staying-hydrated": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/products/the-iceflow-flip-straw-tumbler-20-oz",
+      "/collections/water-bottles",
+      "/products/the-aerolight-transit-bottle-16-oz",
+      "/blogs/how-to-guides/staying-hydrated-pre-post-during-your-workout",
+      "/blogs/how-to-guides/danger-of-hydration-and-how-to-avoid-them"
+    ],
+    "photos": [
+      "/media/b2f73edf868b9aba69fa.jpg",
+      "/media/284c62b2adbf24d2be38.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/6712f0d1a2cec027d3a6.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/staying-hydrated-pre-post-during-your-workout": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/products/adventure-stacking-beer-pint-16-oz",
+      "/collections/water-bottles",
+      "/blogs/how-to-guides/8-best-drinks-for-hydration-and-3-worst",
+      "/blogs/how-to-guides/the-importance-of-staying-hydrated"
+    ],
+    "photos": [
+      "/media/284c62b2adbf24d2be38.jpg",
+      "/media/2f0d80059f1db2930f5c.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/b2f73edf868b9aba69fa.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/8-best-drinks-for-hydration-and-3-worst": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/products/the-iceflow-flip-straw-tumbler-20-oz",
+      "/products/classic-legendary-camp-mug-12oz",
+      "/collections/water-bottles",
+      "/blogs/how-to-guides/winter-meal-prep",
+      "/blogs/how-to-guides/staying-hydrated-pre-post-during-your-workout"
+    ],
+    "photos": [
+      "/media/2f0d80059f1db2930f5c.jpg",
+      "/media/fcb708920957ffd75703.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/284c62b2adbf24d2be38.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/winter-meal-prep": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/blogs/how-to-guides/best-meal-prep-foods",
+      "/collections/food-jars-storage",
+      "/products/classic-legendary-food-jar-1-0-qt",
+      "/products/classic-legendary-food-jar-24-oz",
+      "/products/classic-legendary-food-jar-spork-14-oz",
+      "/blogs/how-to-guides/8-best-drinks-for-hydration-and-3-worst"
+    ],
+    "photos": [
+      "/media/fcb708920957ffd75703.jpg",
+      "/media/b55f78f099f5230be330.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/2f0d80059f1db2930f5c.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/best-meal-prep-foods": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/food-jars-storage",
+      "/blogs/how-to-guides/winter-meal-prep",
+      "/products/classic-legendary-food-jar-spork-14-oz",
+      "/blogs/how-to-guides/what-is-the-sober-curious-movement"
+    ],
+    "photos": [
+      "/media/b55f78f099f5230be330.jpg",
+      "/media/962c8a34c8f1cc109815.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/fcb708920957ffd75703.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/glampcookingwithstephanietea": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/products/the-wildfare-go-two-bowl-prep-cook-set-14-piece-set-1-65-qt",
+      "/products/adventure-happy-hour-cocktail-shaker-set",
+      "/products/classic-lunch-box",
+      "/collections/tumblers",
+      "/blogs/stanley-1913-reads/spotlight-on-covl",
+      "/blogs/stanley-1913-reads/loom"
+    ],
+    "photos": [
+      "/media/7c399d2d80c5b5a20681.jpg",
+      "/media/b7fc3ad06e5b2ab968aa.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/1b7826b26982e96d8c58.webp"
+    ]
+  },
+  "/blogs/how-to-guides/benefits-of-employee-cocktail-hour": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/tumblers",
+      "/collections/barware",
+      "/blogs/how-to-guides/how-to-prepare-an-outdoor-adventure-as-a-company-bonding-opportunity",
+      "/blogs/how-to-guides/four-ways-to-level-your-cocktail-game",
+      "/collections/drinkware",
+      "/blogs/how-to-guides/left-hand-right-hand"
+    ],
+    "photos": [
+      "/media/24a4bdd9e969e72f751a.jpg",
+      "/media/e43afb9380c0173138c2.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/282645d38abaffb7a9f2.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/what-is-the-sober-curious-movement": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/blogs/how-to-guides/the-importance-of-staying-hydrated",
+      "/blogs/outdoor-social/embracing-movement-goals-with-help-from-your-stanley",
+      "/collections/tumblers",
+      "/collections/water-bottles",
+      "/blogs/how-to-guides/spring-detox-from-hydration-to-seasonal-foods",
+      "/blogs/how-to-guides/best-meal-prep-foods"
+    ],
+    "photos": [
+      "/media/962c8a34c8f1cc109815.jpg",
+      "/media/56bf66b0f28175a6cb4e.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/b55f78f099f5230be330.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/spring-detox-from-hydration-to-seasonal-foods": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/water-bottles",
+      "/collections/food-jars-storage",
+      "/blogs/how-to-guides/tips-to-relieve-seasonal-allergies",
+      "/blogs/how-to-guides/what-is-the-sober-curious-movement"
+    ],
+    "photos": [
+      "/media/56bf66b0f28175a6cb4e.jpg",
+      "/media/0b094a4272236e87d254.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/962c8a34c8f1cc109815.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/tips-to-relieve-seasonal-allergies": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/blogs/how-to-guides/ways-to-enhance-your-spring-wellness-routine",
+      "/blogs/how-to-guides/spring-detox-from-hydration-to-seasonal-foods"
+    ],
+    "photos": [
+      "/media/0b094a4272236e87d254.jpg",
+      "/media/aaf57bed7456975abb13.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/56bf66b0f28175a6cb4e.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/ways-to-enhance-your-spring-wellness-routine": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/products/iceflow-flip-straw-tumbler-14-oz",
+      "/collections/water-bottles",
+      "/collections/food-jars-storage",
+      "/blogs/how-to-guides/what-makes-sleep-deprivation-dangerous",
+      "/blogs/how-to-guides/tips-to-relieve-seasonal-allergies"
+    ],
+    "photos": [
+      "/media/aaf57bed7456975abb13.jpg",
+      "/media/628d1ebe90d79056ffa8.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/0b094a4272236e87d254.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/what-makes-sleep-deprivation-dangerous": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/blogs/how-to-guides/warning-signs-of-sleep-deprivation",
+      "/blogs/how-to-guides/ways-to-enhance-your-spring-wellness-routine"
+    ],
+    "photos": [
+      "/media/628d1ebe90d79056ffa8.jpg",
+      "/media/667caa95785572c9bcc1.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/aaf57bed7456975abb13.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/warning-signs-of-sleep-deprivation": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/blogs/how-to-guides/secret-to-a-good-nights-sleep-tips-and-tricks",
+      "/blogs/how-to-guides/what-makes-sleep-deprivation-dangerous"
+    ],
+    "photos": [
+      "/media/667caa95785572c9bcc1.jpg",
+      "/media/b7e803671d5a025d0912.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/628d1ebe90d79056ffa8.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/secret-to-a-good-nights-sleep-tips-and-tricks": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/blogs/how-to-guides/lifestyle-habits-leaving-you-dehydrated",
+      "/blogs/how-to-guides/warning-signs-of-sleep-deprivation"
+    ],
+    "photos": [
+      "/media/b7e803671d5a025d0912.jpg",
+      "/media/a1ba21e93f45f07f95ac.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/667caa95785572c9bcc1.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/spotlight-on-covl": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/collections/shop-all",
+      "/blogs/stanley-1913-reads/stanley-anniversary"
+    ],
+    "photos": [
+      "/media/b7fc3ad06e5b2ab968aa.jpg",
+      "/media/8a0e6db6c4083e9ec2ca.webp",
+      "/media/6241290c143cf8a87337.png"
+    ]
+  },
+  "/blogs/stanley-1913-reads/make-this-stanley-your-stanley": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/collections/stanley-create-custom",
+      "/products/adventure-quencher-travel-tumbler-30-oz",
+      "/blogs/stanley-1913-reads/national-hydration-day",
+      "/blogs/stanley-1913-reads/stanley-anniversary"
+    ],
+    "photos": [
+      "/media/291aed12edd8a7454eaa.jpg",
+      "/media/9ce82be8d76cd0d28efb.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/8a0e6db6c4083e9ec2ca.webp"
+    ]
+  },
+  "/blogs/stanley-1913-reads/national-hydration-day": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/collections/water-bottles",
+      "/blogs/stanley-1913-reads/give-the-gift-of-stanley-personalization",
+      "/blogs/stanley-1913-reads/make-this-stanley-your-stanley"
+    ],
+    "photos": [
+      "/media/9ce82be8d76cd0d28efb.jpg",
+      "/media/4a7df9fd46b45b7cae24.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/291aed12edd8a7454eaa.jpg"
+    ]
+  },
+  "/blogs/stanley-story/lainey-wilson": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-story",
+      "/pages/stanley-1913-club",
+      "/collections/tumblers"
+    ],
+    "photos": [
+      "/media/989a059e4dd21fd0efc7.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/lifestyle-habits-leaving-you-dehydrated": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/blogs/how-to-guides/5-best-hydrating-fruit-desserts-for-summer",
+      "/blogs/how-to-guides/secret-to-a-good-nights-sleep-tips-and-tricks"
+    ],
+    "photos": [
+      "/media/a1ba21e93f45f07f95ac.jpg",
+      "/media/092833eb18e05cc824ee.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/b7e803671d5a025d0912.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/5-best-hydrating-fruit-desserts-for-summer": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/blogs/how-to-guides/how-to-stay-hydrated-traveling-this-summer",
+      "/blogs/how-to-guides/lifestyle-habits-leaving-you-dehydrated"
+    ],
+    "photos": [
+      "/media/092833eb18e05cc824ee.jpg",
+      "/media/df26b6d236475acd5c96.png",
+      "/media/6241290c143cf8a87337.png",
+      "/media/a1ba21e93f45f07f95ac.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/stanley-anniversary": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/collections/vacuum-bottles",
+      "/collections/adventure-quencher-travel-tumblers",
+      "/pages/sustainability",
+      "/collections/stanley-create-custom",
+      "/blogs/stanley-1913-reads/spotlight-on-covl"
+    ],
+    "photos": [
+      "/media/8a0e6db6c4083e9ec2ca.webp",
+      "/media/b7fc3ad06e5b2ab968aa.jpg",
+      "/media/6241290c143cf8a87337.png"
+    ]
+  },
+  "/blogs/how-to-guides/how-to-stay-hydrated-traveling-this-summer": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/blogs/how-to-guides/benefits-of-stretching-before-bed",
+      "/blogs/how-to-guides/5-best-hydrating-fruit-desserts-for-summer"
+    ],
+    "photos": [
+      "/media/df26b6d236475acd5c96.png",
+      "/media/b7ce0ab28a427b794139.webp",
+      "/media/6241290c143cf8a87337.png",
+      "/media/092833eb18e05cc824ee.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/the-importance-of-electrolytes-in-hydration": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/water-bottles",
+      "/blogs/how-to-guides/best-gifts-for-college-students",
+      "/blogs/how-to-guides/fall-self-care-rituals"
+    ],
+    "photos": [
+      "/media/599b7b39642012f4855d.jpg",
+      "/media/4e6c3bf7af3f8f34fd87.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/56e1d82fa745d5c745e5.webp"
+    ]
+  },
+  "/blogs/how-to-guides/benefits-of-stretching-before-bed": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/blogs/how-to-guides/fall-mindfulness-activities",
+      "/blogs/how-to-guides/how-to-stay-hydrated-traveling-this-summer"
+    ],
+    "photos": [
+      "/media/b7ce0ab28a427b794139.webp",
+      "/media/809bdf6a505199244237.webp",
+      "/media/6241290c143cf8a87337.png",
+      "/media/df26b6d236475acd5c96.png"
+    ]
+  },
+  "/blogs/how-to-guides/fall-mindfulness-activities": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/blogs/how-to-guides/fall-fitness-workouts-and-activities",
+      "/blogs/how-to-guides/benefits-of-stretching-before-bed"
+    ],
+    "photos": [
+      "/media/809bdf6a505199244237.webp",
+      "/media/36556a9db99ae7327721.webp",
+      "/media/6241290c143cf8a87337.png",
+      "/media/b7ce0ab28a427b794139.webp"
+    ]
+  },
+  "/blogs/how-to-guides/fall-fitness-workouts-and-activities": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/water-bottles",
+      "/collections/mugs-cups",
+      "/blogs/how-to-guides/healthy-fall-drinks-to-keep-you-hydrated",
+      "/blogs/how-to-guides/fall-mindfulness-activities"
+    ],
+    "photos": [
+      "/media/36556a9db99ae7327721.webp",
+      "/media/10cbb2ad8cd905ee1883.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/809bdf6a505199244237.webp"
+    ]
+  },
+  "/blogs/how-to-guides/healthy-fall-drinks-to-keep-you-hydrated": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/mugs-cups",
+      "/blogs/how-to-guides/5-hydrating-fall-soups",
+      "/blogs/how-to-guides/fall-fitness-workouts-and-activities"
+    ],
+    "photos": [
+      "/media/10cbb2ad8cd905ee1883.jpg",
+      "/media/124fc4860e07baef7d66.webp",
+      "/media/6241290c143cf8a87337.png",
+      "/media/36556a9db99ae7327721.webp"
+    ]
+  },
+  "/blogs/how-to-guides/5-hydrating-fall-soups": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/food-jars-storage",
+      "/blogs/how-to-guides/fall-self-care-rituals",
+      "/blogs/how-to-guides/healthy-fall-drinks-to-keep-you-hydrated"
+    ],
+    "photos": [
+      "/media/124fc4860e07baef7d66.webp",
+      "/media/56e1d82fa745d5c745e5.webp",
+      "/media/6241290c143cf8a87337.png",
+      "/media/10cbb2ad8cd905ee1883.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/fall-self-care-rituals": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/mugs-cups",
+      "/collections/food-jars-storage",
+      "/blogs/how-to-guides/the-importance-of-electrolytes-in-hydration",
+      "/blogs/how-to-guides/5-hydrating-fall-soups"
+    ],
+    "photos": [
+      "/media/56e1d82fa745d5c745e5.webp",
+      "/media/599b7b39642012f4855d.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/124fc4860e07baef7d66.webp"
+    ]
+  },
+  "/blogs/stanley-1913-reads/merry-and-mindful-grateful-to-celebrate-the-season": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/products/adventure-happy-hour-cocktail-shaker-set",
+      "/products/adventure-quencher-travel-tumbler-40-oz",
+      "/blogs/stanley-1913-reads/a-day-on-the-town-with-the-stanley-all-day-collection",
+      "/blogs/stanley-1913-reads/give-the-gift-of-stanley-personalization"
+    ],
+    "photos": [
+      "/media/0168e8a68fa86f078d4d.webp",
+      "/media/0c0580c9079b543358c3.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/4a7df9fd46b45b7cae24.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/give-the-gift-of-stanley-personalization": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/collections/stanley-create-custom",
+      "/products/adventure-quencher-travel-tumbler-40-oz",
+      "/products/adventure-stacking-beer-pint-16-oz",
+      "/products/the-iceflow-flip-straw-tumbler-20-oz",
+      "/blogs/stanley-1913-reads/merry-and-mindful-grateful-to-celebrate-the-season",
+      "/blogs/stanley-1913-reads/national-hydration-day"
+    ],
+    "photos": [
+      "/media/4a7df9fd46b45b7cae24.jpg",
+      "/media/0168e8a68fa86f078d4d.webp",
+      "/media/6241290c143cf8a87337.png",
+      "/media/9ce82be8d76cd0d28efb.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/best-gifts-for-college-students": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/water-bottles",
+      "/collections/stanley-create-custom",
+      "/collections/mugs-cups",
+      "/collections/tumblers",
+      "/blogs/how-to-guides/stanley-dupes",
+      "/blogs/how-to-guides/the-importance-of-electrolytes-in-hydration"
+    ],
+    "photos": [
+      "/media/4e6c3bf7af3f8f34fd87.jpg",
+      "/media/b6c2fa81eae164a049ee.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/599b7b39642012f4855d.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/stanley-dupes": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/blogs/stanley-1913-reads/stanley-bear-story",
+      "/collections/vacuum-bottles",
+      "/collections/tumblers",
+      "/products/adventure-quencher-travel-tumbler-30-oz",
+      "/collections/water-bottles",
+      "/blogs/how-to-guides/easy-fall-cocktail-recipes",
+      "/blogs/how-to-guides/best-gifts-for-college-students"
+    ],
+    "photos": [
+      "/media/b6c2fa81eae164a049ee.jpg",
+      "/media/0f62fbd6539fe0485001.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/4e6c3bf7af3f8f34fd87.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/easy-fall-cocktail-recipes": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/barware",
+      "/collections/stanley-create-custom",
+      "/collections/tumblers",
+      "/products/adventure-happy-hour-cocktail-shaker-set",
+      "/products/classic-stay-chill-pitcher-64-oz",
+      "/products/adventure-stacking-beer-pint-16-oz",
+      "/collections/fall-drinkware-collection",
+      "/blogs/how-to-guides/how-to-host-a-backyard-movie-night",
+      "/blogs/how-to-guides/stanley-dupes"
+    ],
+    "photos": [
+      "/media/0f62fbd6539fe0485001.jpg",
+      "/media/2a0c555abc834447fa36.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/b6c2fa81eae164a049ee.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/how-to-host-a-backyard-movie-night": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/fall-drinkware-collection",
+      "/collections/food-jars-storage",
+      "/products/adventure-fast-flow-water-jug-2g",
+      "/collections/coolers-jugs",
+      "/collections/vacuum-bottles",
+      "/collections/tumblers",
+      "/blogs/how-to-guides/creating-an-unforgettable-outdoor-fall-wedding",
+      "/blogs/how-to-guides/easy-fall-cocktail-recipes"
+    ],
+    "photos": [
+      "/media/2a0c555abc834447fa36.jpg",
+      "/media/360164d075cd99defbe0.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/0f62fbd6539fe0485001.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/creating-an-unforgettable-outdoor-fall-wedding": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/stanley-create-custom",
+      "/collections/mugs-cups",
+      "/collections/vacuum-bottles",
+      "/collections/barware",
+      "/blogs/how-to-guides/homemade-pumpkin-spice-latte-recipe",
+      "/blogs/how-to-guides/how-to-host-a-backyard-movie-night"
+    ],
+    "photos": [
+      "/media/360164d075cd99defbe0.jpg",
+      "/media/2f4e49d29f46075598e2.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/2a0c555abc834447fa36.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/homemade-pumpkin-spice-latte-recipe": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/vacuum-bottles",
+      "/collections/mugs-cups",
+      "/products/adventure-stacking-beer-pint-16-oz",
+      "/products/cafe-to-go-travel-mug-16-oz",
+      "/blogs/how-to-guides/foods-to-help-you-sleep-better",
+      "/blogs/how-to-guides/creating-an-unforgettable-outdoor-fall-wedding"
+    ],
+    "photos": [
+      "/media/2f4e49d29f46075598e2.jpg",
+      "/media/c492356a76d9df5a9e2d.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/360164d075cd99defbe0.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/foods-to-help-you-sleep-better": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/blogs/how-to-guides/best-outdoor-winter-activities-for-anyone-to-enjoy",
+      "/blogs/how-to-guides/homemade-pumpkin-spice-latte-recipe"
+    ],
+    "photos": [
+      "/media/c492356a76d9df5a9e2d.jpg",
+      "/media/14c7aa8ccc30462fb4e3.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/2f4e49d29f46075598e2.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/best-outdoor-winter-activities-for-anyone-to-enjoy": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/water-bottles",
+      "/collections/vacuum-bottles",
+      "/products/the-iceflow-aerolight-water-bottle-fast-flow-24-oz",
+      "/products/adventure-fast-flow-water-jug-2g",
+      "/blogs/how-to-guides/10-unique-ideas-for-hosting-a-spring-themed-get-together-for-adults",
+      "/blogs/how-to-guides/foods-to-help-you-sleep-better"
+    ],
+    "photos": [
+      "/media/14c7aa8ccc30462fb4e3.jpg",
+      "/media/567bd369133b960263b1.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/c492356a76d9df5a9e2d.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/a-day-on-the-town-with-the-stanley-all-day-collection": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/products/the-all-day-40-oz-quencher-carry-all",
+      "/products/the-all-day-madeleine-midi-cooler-backpack-20-can",
+      "/blogs/stanley-1913-reads/wear-your-water-the-stanley-cross-bottle",
+      "/blogs/stanley-1913-reads/merry-and-mindful-grateful-to-celebrate-the-season"
+    ],
+    "photos": [
+      "/media/0c0580c9079b543358c3.jpg",
+      "/media/06460af2e2192cc0f7fb.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/0168e8a68fa86f078d4d.webp"
+    ]
+  },
+  "/blogs/how-to-guides/10-unique-ideas-for-hosting-a-spring-themed-get-together-for-adults": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/coolers-jugs",
+      "/collections/tumblers",
+      "/collections/mugs-cups",
+      "/blogs/how-to-guides/5-reasons-why-your-next-gathering-should-be-outdoors",
+      "/blogs/how-to-guides/tips-and-ideas-for-hosting-spring-outdoor-party",
+      "/blogs/how-to-guides/best-outdoor-winter-activities-for-anyone-to-enjoy"
+    ],
+    "photos": [
+      "/media/567bd369133b960263b1.jpg",
+      "/media/b615a728d7de8f60c624.jpg",
+      "/media/cb7a006dbaadf858c530.jpg",
+      "/media/8a5043480b3b8948978a.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/14c7aa8ccc30462fb4e3.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/tips-and-ideas-for-hosting-spring-outdoor-party": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/blogs/how-to-guides/5-reasons-why-your-next-gathering-should-be-outdoors",
+      "/blogs/outdoor-social/your-homegating-playbook",
+      "/blogs/how-to-guides/what-is-the-sober-curious-movement",
+      "/collections/tumblers",
+      "/collections/water-bottles",
+      "/collections/mugs-cups",
+      "/blogs/outdoor-social/essentials-for-backyard-gatherings",
+      "/collections/coolers-jugs",
+      "/blogs/how-to-guides/how-many-water-bottles-should-i-drink-a-day",
+      "/blogs/how-to-guides/10-unique-ideas-for-hosting-a-spring-themed-get-together-for-adults"
+    ],
+    "photos": [
+      "/media/8a5043480b3b8948978a.jpg",
+      "/media/82d45ca31af4c56e7f11.jpg",
+      "/media/1bdcaa67841c9c98be1c.jpg",
+      "/media/034a550ac204f864ffd3.jpg",
+      "/media/302d7299e9571775cbc5.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/567bd369133b960263b1.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/wear-your-water-the-stanley-cross-bottle": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/products/the-stanley-cross-bottle-23-oz",
+      "/blogs/stanley-1913-reads/benefits-of-drinking-tea",
+      "/blogs/stanley-1913-reads/a-day-on-the-town-with-the-stanley-all-day-collection"
+    ],
+    "photos": [
+      "/media/06460af2e2192cc0f7fb.jpg",
+      "/media/5466079650b8516f23ed.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/0c0580c9079b543358c3.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/holiday-gift-guide": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/collections/holiday-collection",
+      "/products/the-all-day-slim-bottle-34-oz",
+      "/collections/gifts-for-her",
+      "/collections/gifts-for-him",
+      "/products/vitalize-shaker-bottle-20-oz",
+      "/collections/gifts-for-dads",
+      "/products/the-cold-for-days-wheeled-outdoor-cooler-51-qt",
+      "/collections/gifts-for-the-teenager",
+      "/collections/quenchers",
+      "/collections/tumblers",
+      "/products/quencher-luxe-h2-0-flowstate-tumbler-40-oz",
+      "/products/classic-lunch-box",
+      "/collections/water-bottles",
+      "/collections/gifts-for-teachers",
+      "/products/the-stay-hot-camp-mug-24-oz",
+      "/collections/transit-collection",
+      "/collections/gifts-for-coffee-tea-lovers",
+      "/collections/mugs-cups",
+      "/products/classic-stay-hot-french-press-48-oz",
+      "/products/the-everyday-suburban-mug-30-oz",
+      "/products/the-yerba-mate-bombilla-straw",
+      "/products/classic-legendary-camp-mug-12oz",
+      "/collections/gifts-for-the-mixologists",
+      "/collections/barware",
+      "/products/adventure-happy-hour-cocktail-shaker-set",
+      "/products/classic-easy-fill-wide-mouth-flask-8-oz",
+      "/collections/stocking-stuffers",
+      "/collections/gifts-under-50",
+      "/products/adventure-quencher-travel-tumbler-40-oz",
+      "/products/classic-legendary-food-jar-spork-14-oz",
+      "/collections/gifts-for-fitness-lovers",
+      "/collections/soccer-collection",
+      "/collections/basketball",
+      "/products/iceflow-flip-straw-tumbler-40-oz",
+      "/collections/gifts-for-travelers",
+      "/products/the-iceflow-flip-straw-2-0-bottle-24-oz",
+      "/products/stanley-quencher-boot-and-straw-cover-set-fits-20oz-to-30oz-quencher",
+      "/collections/hiking",
+      "/collections/camp-cookware",
+      "/collections/coolers",
+      "/products/the-fresh-to-table-stay-hot-crock-3-qt",
+      "/products/adventure-cooler-16-qt",
+      "/collections/gifts-for-wellness",
+      "/products/the-quencher-protour-flip-straw-tumbler-14-oz",
+      "/collections/gift-sets",
+      "/products/the-lifted-spirits-prismatic-craft-cocktail-set-6-oz-12-oz-warehouse-sale",
+      "/collections/stanley-x-loveshackfancy-gift-sets",
+      "/blogs/how-to-guides/stanleys-sustainable-gift-wrap-guide",
+      "/blogs/stanley-1913-reads/what-is-a-tumbler",
+      "/blogs/stanley-1913-reads/benefits-of-drinking-tea"
+    ],
+    "photos": [
+      "/media/feb6759189f285908def.jpg",
+      "/media/b926a814b8457028f3ec.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/5466079650b8516f23ed.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/what-is-a-tumbler": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/collections/tumblers",
+      "/collections/water-bottles",
+      "/collections/adventure-quencher-travel-tumblers",
+      "/collections/water-bottle-holder",
+      "/collections/iceflow",
+      "/collections/drinkware",
+      "/blogs/stanley-1913-reads/stanley-cup-sizes-explained",
+      "/blogs/stanley-1913-reads/holiday-gift-guide"
+    ],
+    "photos": [
+      "/media/b926a814b8457028f3ec.jpg",
+      "/media/2a2e13681b7133691912.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/feb6759189f285908def.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/how-many-water-bottles-should-i-drink-a-day": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/blogs/how-to-guides/the-importance-of-staying-hydrated",
+      "/collections/water-bottles",
+      "/collections/tumblers",
+      "/collections/drinkware",
+      "/blogs/how-to-guides/guide-to-drinking-water-before-bed",
+      "/blogs/how-to-guides/danger-of-hydration-and-how-to-avoid-them",
+      "/blogs/how-to-guides/how-to-stay-hydrated",
+      "/blogs/how-to-guides/tips-and-ideas-for-hosting-spring-outdoor-party"
+    ],
+    "photos": [
+      "/media/302d7299e9571775cbc5.jpg",
+      "/media/cb7f3cca7115d6b49f60.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/8a5043480b3b8948978a.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/benefits-of-drinking-tea": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/products/the-stay-hot-camp-mug-24-oz",
+      "/products/classic-legendary-camp-mug-12oz",
+      "/collections/mugs-cups",
+      "/blogs/how-to-guides/how-to-properly-clean-your-stanley-products",
+      "/products/cafe-to-go-travel-mug-20-oz",
+      "/products/the-stay-hot-stacking-cup-10-oz",
+      "/collections/drinkware",
+      "/blogs/stanley-1913-reads/holiday-gift-guide",
+      "/blogs/stanley-1913-reads/wear-your-water-the-stanley-cross-bottle"
+    ],
+    "photos": [
+      "/media/5466079650b8516f23ed.jpg",
+      "/media/feb6759189f285908def.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/06460af2e2192cc0f7fb.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/stanley-cup-sizes-explained": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/collections/mugs-cups",
+      "/collections/water-bottles",
+      "/collections/iceflow",
+      "/collections/tumblers",
+      "/collections/adventure-quencher-travel-tumblers",
+      "/collections/vacuum-bottles",
+      "/collections/drinkware",
+      "/blogs/stanley-1913-reads/benefits-of-drinking-lemon-water",
+      "/blogs/stanley-1913-reads/what-is-a-tumbler"
+    ],
+    "photos": [
+      "/media/2a2e13681b7133691912.jpg",
+      "/media/897f9ccf3df36445d3d9.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/b926a814b8457028f3ec.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/benefits-of-drinking-lemon-water": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/blogs/how-to-guides/the-importance-of-electrolytes-in-hydration",
+      "/collections/tumblers",
+      "/collections/quenchers",
+      "/collections/mugs-cups",
+      "/collections/food-jars-storage",
+      "/collections/water-bottles",
+      "/collections/drinkware",
+      "/blogs/stanley-1913-reads/how-many-ounces-in-a-gallon",
+      "/blogs/stanley-1913-reads/stanley-cup-sizes-explained"
+    ],
+    "photos": [
+      "/media/897f9ccf3df36445d3d9.jpg",
+      "/media/b468a765dd1b8500a0c5.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/2a2e13681b7133691912.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/how-many-ounces-in-a-gallon": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/collections/tumblers",
+      "/collections/leakproof-water-bottles",
+      "/collections/mugs-cups",
+      "/collections/adventure-quencher-travel-tumblers",
+      "/collections/iceflow",
+      "/collections/vacuum-bottles",
+      "/collections/water-bottles",
+      "/collections/drinkware",
+      "/blogs/stanley-1913-reads/soccer-mom-essentials",
+      "/blogs/stanley-1913-reads/benefits-of-drinking-lemon-water"
+    ],
+    "photos": [
+      "/media/b468a765dd1b8500a0c5.jpg",
+      "/media/361fe2b143e3ac77d54f.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/897f9ccf3df36445d3d9.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-newsroom/stanley-1913-brand-and-messi-brands-return-new-striker-blue-collection-celebrates-messis-argentinian-roots-peak-performance": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-newsroom",
+      "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-teams-up-with-basketball-superstar-caitlin-clark-to-launch-a-powerhouse-partnership",
+      "/blogs/stanley-1913-newsroom/two-icons-unite-post-malone-announces-global-partnership-with-the-legendary-food-drinkware-brand-stanley-1913"
+    ],
+    "photos": [
+      "/media/543f80f3881d32194373.jpg",
+      "/media/df097d68ba3be495bb3d.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/33d8c4f93026e63b8fc9.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-newsroom/stanley-1913-extends-its-built-for-life-brand-promise-with-new-take-back-program": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-newsroom",
+      "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-launches-new-vitalize-collection-featuring-totes-and-backpacks",
+      "/blogs/stanley-1913-newsroom/stanley-1913-brand-and-paris-saint-germain-fuse-culture-lifestyle-and-performance-in-official-new-multi-year-partnership"
+    ],
+    "photos": [
+      "/media/e173be1354a5b07ae035.jpg",
+      "/media/e4b141c11fd5d802876c.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/40f83cb07cd6bd22f292.jpg"
+    ]
+  },
+  "/blogs/recipes/post-workout-snacks": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/recipes",
+      "/products/vitalize-shaker-bottle-20-oz",
+      "/collections/all",
+      "/collections/food-jars-storage",
+      "/collections/water-bottles",
+      "/blogs/recipes/heat-and-fill-your-stanley-mug-trending-global-beverage-recipes-to-elevate-your-morning-introduction"
+    ],
+    "photos": [
+      "/media/3f96a02c3ffab412d7e1.jpg",
+      "/media/9faf841d3ff7bcfd48a8.jpg",
+      "/media/6241290c143cf8a87337.png"
+    ]
+  },
+  "/blogs/how-to-guides/how-to-stay-hydrated": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/water-bottles",
+      "/collections/leakproof-water-bottles",
+      "/collections/adventure-quencher-travel-tumblers",
+      "/collections/food-jars-storage",
+      "/collections/tumblers",
+      "/collections/iceflow",
+      "/collections/vacuum-bottles",
+      "/collections/drinkware",
+      "/blogs/how-to-guides/how-to-get-coffee-stains-out-of-mugs",
+      "/blogs/how-to-guides/how-many-water-bottles-should-i-drink-a-day"
+    ],
+    "photos": [
+      "/media/cb7f3cca7115d6b49f60.jpg",
+      "/media/f913172984339c035925.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/302d7299e9571775cbc5.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/soccer-mom-essentials": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/collections/soccer-collection",
+      "/collections/iceflow",
+      "/collections/tumblers",
+      "/collections/adventure-quencher-travel-tumblers",
+      "/collections/vitalize-collection",
+      "/collections/mugs-cups",
+      "/collections/food-jars-storage",
+      "/collections/lunch-boxes",
+      "/collections/coolers-jugs",
+      "/collections/drinkware",
+      "/blogs/stanley-1913-reads/the-best-road-trip-snacks",
+      "/blogs/stanley-1913-reads/how-many-ounces-in-a-gallon"
+    ],
+    "photos": [
+      "/media/361fe2b143e3ac77d54f.jpg",
+      "/media/f2289152ff2029dabff4.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/b468a765dd1b8500a0c5.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-newsroom/two-icons-unite-post-malone-announces-global-partnership-with-the-legendary-food-drinkware-brand-stanley-1913": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-newsroom",
+      "/blogs/stanley-1913-newsroom/stanley-1913-brand-and-messi-brands-return-new-striker-blue-collection-celebrates-messis-argentinian-roots-peak-performance"
+    ],
+    "photos": [
+      "/media/33d8c4f93026e63b8fc9.jpg",
+      "/media/543f80f3881d32194373.jpg",
+      "/media/6241290c143cf8a87337.png"
+    ]
+  },
+  "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-teams-up-with-basketball-superstar-caitlin-clark-to-launch-a-powerhouse-partnership": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-newsroom",
+      "/collections/stanley-x-caitlin-clark-collab",
+      "/blogs/stanley-1913-newsroom/stanley-1913-unites-with-chart-topping-phenomenon-jennie-to-launch-ultimate-luxe-hydration-collection",
+      "/blogs/stanley-1913-newsroom/stanley-1913-brand-and-messi-brands-return-new-striker-blue-collection-celebrates-messis-argentinian-roots-peak-performance"
+    ],
+    "photos": [
+      "/media/df097d68ba3be495bb3d.jpg",
+      "/media/8e797565a6bcd7fa44cf.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/543f80f3881d32194373.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-newsroom/stanley-1913-unites-with-chart-topping-phenomenon-jennie-to-launch-ultimate-luxe-hydration-collection": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-newsroom",
+      "/collections/stanley-x-jennie-collab",
+      "/blogs/stanley-1913-newsroom/stanley-1913-brand-and-paris-saint-germain-fuse-culture-lifestyle-and-performance-in-official-new-multi-year-partnership",
+      "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-teams-up-with-basketball-superstar-caitlin-clark-to-launch-a-powerhouse-partnership"
+    ],
+    "photos": [
+      "/media/8e797565a6bcd7fa44cf.jpg",
+      "/media/40f83cb07cd6bd22f292.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/df097d68ba3be495bb3d.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/the-best-road-trip-snacks": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/products/vitalize-shaker-bottle-20-oz",
+      "/collections/lunch-boxes",
+      "/collections/coolers-jugs",
+      "/collections/water-bottles",
+      "/collections/tumblers",
+      "/collections/adventure-quencher-travel-tumblers",
+      "/collections/soft-cooler-bags-collection",
+      "/collections/food-jars-storage",
+      "/blogs/stanley-1913-reads/types-of-water-bottles",
+      "/blogs/stanley-1913-reads/soccer-mom-essentials"
+    ],
+    "photos": [
+      "/media/f2289152ff2029dabff4.jpg",
+      "/media/f03fbe182322fd9439a0.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/361fe2b143e3ac77d54f.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/types-of-water-bottles": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-reads",
+      "/collections/vacuum-bottles",
+      "/collections/the-all-day-slim-bottle",
+      "/collections/lids",
+      "/collections/tumblers",
+      "/collections/leakproof-water-bottles",
+      "/collections/water-bottle-holder",
+      "/collections/iceflow",
+      "/collections/water-bottles",
+      "/blogs/stanley-1913-reads/easter-basket-ideas",
+      "/blogs/stanley-1913-reads/the-best-road-trip-snacks"
+    ],
+    "photos": [
+      "/media/f03fbe182322fd9439a0.jpg",
+      "/media/30c828adfa9b107eaa2e.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/f2289152ff2029dabff4.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/how-to-get-coffee-stains-out-of-mugs": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/how-to-guides",
+      "/collections/drinkware",
+      "/collections/tumblers",
+      "/collections/mugs-cups",
+      "/blogs/how-to-guides/how-to-wash-a-lunch-box",
+      "/blogs/how-to-guides/how-to-stay-hydrated"
+    ],
+    "photos": [
+      "/media/f913172984339c035925.jpg",
+      "/media/d9eff5808d42aacb4db5.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/cb7f3cca7115d6b49f60.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-launches-new-vitalize-collection-featuring-totes-and-backpacks": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-newsroom",
+      "/collections/vitalize-collection",
+      "/products/vitalize-macro-method-backpack-30-9-qt",
+      "/products/vitalize-macro-method-tote-27-6-qt",
+      "/products/vitalize-shaker-bottle-20-oz",
+      "/products/the-vitalize-macro-method-crossbody-bag-10-qt",
+      "/products/the-vitalize-carry-all-3-2-qt",
+      "/blogs/stanley-1913-newsroom/stanley-1913-creators-fund-2026-grantees-revealed",
+      "/blogs/stanley-1913-newsroom/stanley-1913-extends-its-built-for-life-brand-promise-with-new-take-back-program"
+    ],
+    "photos": [
+      "/media/e4b141c11fd5d802876c.jpg",
+      "/media/86a0df663cc2284f35bb.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/e173be1354a5b07ae035.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-newsroom/stanley-1913-creators-fund-2026-grantees-revealed": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-newsroom",
+      "/pages/stanley-1913-creators-fund",
+      "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-partners-with-global-superstar-karol-g-to-launch-an-iconic-quencher-fit-for-festival-season",
+      "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-launches-new-vitalize-collection-featuring-totes-and-backpacks"
+    ],
+    "photos": [
+      "/media/86a0df663cc2284f35bb.jpg",
+      "/media/39164f597f044ad2e952.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/e4b141c11fd5d802876c.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-partners-with-global-superstar-karol-g-to-launch-an-iconic-quencher-fit-for-festival-season": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-newsroom",
+      "/collections/stanley-1913-x-karol-g-collab",
+      "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-and-togethxr-announce-partnership-as-women-s-college-basketball-takes-center-stage",
+      "/blogs/stanley-1913-newsroom/stanley-1913-creators-fund-2026-grantees-revealed"
+    ],
+    "photos": [
+      "/media/39164f597f044ad2e952.jpg",
+      "/media/a57e2fe3c92c4fd8e190.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/86a0df663cc2284f35bb.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-and-togethxr-announce-partnership-as-women-s-college-basketball-takes-center-stage": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-newsroom",
+      "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-tees-off-a-limited-edition-collection-with-nelly-korda",
+      "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-partners-with-global-superstar-karol-g-to-launch-an-iconic-quencher-fit-for-festival-season"
+    ],
+    "photos": [
+      "/media/a57e2fe3c92c4fd8e190.jpg",
+      "/media/4458a132089e9dd4702e.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/39164f597f044ad2e952.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-tees-off-a-limited-edition-collection-with-nelly-korda": {
+    "targets": [
+      "/pages/blog",
+      "/blogs/stanley-1913-newsroom",
+      "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-unveils-2026-global-football-collections-fueling-fan-culture-worldwide",
+      "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-and-togethxr-announce-partnership-as-women-s-college-basketball-takes-center-stage"
+    ],
+    "photos": [
+      "/media/4458a132089e9dd4702e.jpg",
+      "/media/06a093f4f1ca9dbd250e.png",
+      "/media/6241290c143cf8a87337.png",
+      "/media/a57e2fe3c92c4fd8e190.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-unveils-2026-global-football-collections-fueling-fan-culture-worldwide": {
+    "targets": [
+      "/blogs/stanley-1913-newsroom",
+      "/collections/soccer-collection",
+      "/blogs/stanley-1913-newsroom/setting-our-new-global-standard-in-2025-category-leading-sustainability-achievements-including-81-of-hard-goods-made-with-recycled-stainless-steel",
+      "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-tees-off-a-limited-edition-collection-with-nelly-korda"
+    ],
+    "photos": [
+      "/media/06a093f4f1ca9dbd250e.png",
+      "/media/fbf8893f04f0111c40d6.png",
+      "/media/2f18c4747e33d2c76747.jpg",
+      "/media/c00785a6cb495b78d18e.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/4458a132089e9dd4702e.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-newsroom/unveiled-the-food-beverage-and-superstitions-fueling-global-football-fans": {
+    "targets": [
+      "/blogs/stanley-1913-newsroom",
+      "/collections/beer-pints-steins",
+      "/collections/coolers-jugs",
+      "/collections/country-collection",
+      "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-unveils-2026-global-football-collections-fueling-fan-culture-worldwide",
+      "/blogs/stanley-1913-newsroom/stanley-1913-takes-the-stage-with-eight-time-grammy-award-winning-superstar-kacey-musgraves-for-iconic-western-inspired-collection",
+      "/blogs/stanley-1913-newsroom/setting-our-new-global-standard-in-2025-category-leading-sustainability-achievements-including-81-of-hard-goods-made-with-recycled-stainless-steel"
+    ],
+    "photos": [
+      "/media/167a2f24df16b52043ab.jpg",
+      "/media/a2b1ce87cc40ec6e471a.png",
+      "/media/6241290c143cf8a87337.png",
+      "/media/c00785a6cb495b78d18e.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-newsroom/stanley-1913-deepens-partnership-with-charity-water": {
+    "targets": [
+      "/blogs/stanley-1913-newsroom",
+      "/pages/stanley-1913-x-charity-water",
+      "/blogs/stanley-1913-newsroom/stanley-1913-and-brazilian-born-fashion-brand-farm-rio-capture-the-spirit-of-summer-with-lush-tropical-lineup",
+      "/blogs/stanley-1913-newsroom/stanley-1913-takes-the-stage-with-eight-time-grammy-award-winning-superstar-kacey-musgraves-for-iconic-western-inspired-collection"
+    ],
+    "photos": [
+      "/media/2a7ba09bd05b70061933.png",
+      "/media/8ba6bad232303c531db9.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/a2b1ce87cc40ec6e471a.png"
+    ]
+  },
+  "/blogs/stanley-1913-reads/easter-basket-ideas": {
+    "targets": [
+      "/blogs/stanley-1913-reads",
+      "/collections/tumblers",
+      "/collections/adventure-quencher-travel-tumblers",
+      "/collections/barware",
+      "/collections/beer-pints-steins",
+      "/collections/camp-cookware",
+      "/collections/water-bottles",
+      "/collections/iceflow",
+      "/collections/vacuum-bottles",
+      "/collections/mugs-cups",
+      "/collections/straws-toppers",
+      "/collections/lids",
+      "/collections/accessories",
+      "/collections/drinkware",
+      "/blogs/stanley-1913-reads/best-golf-water-bottle",
+      "/blogs/stanley-1913-reads/types-of-water-bottles"
+    ],
+    "photos": [
+      "/media/30c828adfa9b107eaa2e.jpg",
+      "/media/64165a07614770c1ede9.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/f03fbe182322fd9439a0.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/best-golf-water-bottle": {
+    "targets": [
+      "/blogs/stanley-1913-reads",
+      "/collections/iceflow",
+      "/collections/water-bottle-holder",
+      "/collections/water-bottles",
+      "/collections/the-all-day-slim-bottle",
+      "/collections/leakproof-water-bottles",
+      "/collections/tumblers",
+      "/collections/mugs-cups",
+      "/collections/coolers-jugs",
+      "/collections/can-cooler-cups",
+      "/collections/lunch-boxes",
+      "/collections/golf-collection",
+      "/blogs/stanley-1913-reads/soccer-gift-ideas",
+      "/blogs/stanley-1913-reads/easter-basket-ideas"
+    ],
+    "photos": [
+      "/media/64165a07614770c1ede9.jpg",
+      "/media/b3c887b5da05963545ba.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/30c828adfa9b107eaa2e.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-newsroom/stanley-1913-and-brazilian-born-fashion-brand-farm-rio-capture-the-spirit-of-summer-with-lush-tropical-lineup": {
+    "targets": [
+      "/blogs/stanley-1913-newsroom",
+      "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-named-to-fast-company-s-prestigious-list-of-the-100-best-workplaces-for-innovators",
+      "/blogs/stanley-1913-newsroom/stanley-1913-deepens-partnership-with-charity-water"
+    ],
+    "photos": [
+      "/media/8ba6bad232303c531db9.jpg",
+      "/media/7d2fa5513d72fdb2a3e9.png",
+      "/media/6241290c143cf8a87337.png",
+      "/media/2a7ba09bd05b70061933.png"
+    ]
+  },
+  "/blogs/how-to-guides/how-to-wash-a-lunch-box": {
+    "targets": [
+      "/blogs/how-to-guides",
+      "/collections/lunch-boxes",
+      "/collections/food-jars-storage",
+      "/collections/leakproof-water-bottles",
+      "/collections/tumblers",
+      "/collections/mugs-cups",
+      "/blogs/how-to-guides/how-to-get-coffee-stains-out-of-mugs",
+      "/blogs/how-to-guides/how-to-properly-clean-your-stanley-products",
+      "/blogs/how-to-guides/gym-bag-essentials"
+    ],
+    "photos": [
+      "/media/d9eff5808d42aacb4db5.jpg",
+      "/media/609534774ee09c33034a.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/f913172984339c035925.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/gym-bag-essentials": {
+    "targets": [
+      "/blogs/how-to-guides",
+      "/collections/water-bottles",
+      "/products/vitalize-shaker-bottle-20-oz",
+      "/blogs/recipes/post-workout-snacks",
+      "/collections/food-jars-storage",
+      "/collections/tumblers",
+      "/collections/leakproof-water-bottles",
+      "/collections/vitalize-collection",
+      "/blogs/how-to-guides/cooler-size-guide",
+      "/blogs/how-to-guides/how-to-wash-a-lunch-box"
+    ],
+    "photos": [
+      "/media/609534774ee09c33034a.jpg",
+      "/media/2928b549506229bae359.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/d9eff5808d42aacb4db5.jpg"
+    ]
+  },
+  "/blogs/how-to-guides/cooler-size-guide": {
+    "targets": [
+      "/blogs/how-to-guides",
+      "/collections/soft-cooler-bags-collection",
+      "/collections/lunch-boxes",
+      "/collections/leakproof-water-bottles",
+      "/collections/food-jars-storage",
+      "/collections/tailgating",
+      "/collections/coolers-jugs",
+      "/collections/tumblers",
+      "/collections/coolers",
+      "/blogs/how-to-guides/how-to-clean-a-stainless-steel-water-bottle",
+      "/blogs/how-to-guides/gym-bag-essentials"
+    ],
+    "photos": [
+      "/media/2928b549506229bae359.jpg",
+      "/media/8cffbd649907db09226c.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/609534774ee09c33034a.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/soccer-gift-ideas": {
+    "targets": [
+      "/blogs/stanley-1913-reads",
+      "/collections/leakproof-water-bottles",
+      "/collections/iceflow",
+      "/collections/tumblers",
+      "/collections/coolers-jugs",
+      "/collections/lunch-boxes",
+      "/collections/x-messi-collab",
+      "/collections/drinkware",
+      "/collections/barware",
+      "/collections/arsenal",
+      "/collections/stanley-1913-x-paris-saint-germain",
+      "/collections/soccer-collection",
+      "/collections/basketball",
+      "/collections/golf-collection",
+      "/blogs/stanley-1913-reads/soft-coolers-vs-hard-coolers-comparison",
+      "/blogs/stanley-1913-reads/best-golf-water-bottle"
+    ],
+    "photos": [
+      "/media/b3c887b5da05963545ba.jpg",
+      "/media/fa077b3f3485595927bc.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/64165a07614770c1ede9.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/soft-coolers-vs-hard-coolers-comparison": {
+    "targets": [
+      "/blogs/stanley-1913-reads",
+      "/collections/soft-cooler-bags-collection",
+      "/collections/tailgating",
+      "/collections/outdoor-camping",
+      "/collections/golf-collection",
+      "/collections/soccer-collection",
+      "/collections/coolers-jugs",
+      "/blogs/stanley-1913-reads/is-drinking-cold-water-bad-for-you",
+      "/blogs/stanley-1913-reads/soccer-gift-ideas"
+    ],
+    "photos": [
+      "/media/fa077b3f3485595927bc.jpg",
+      "/media/d6eb91b6a75b0dbd645f.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/b3c887b5da05963545ba.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/is-drinking-cold-water-bad-for-you": {
+    "targets": [
+      "/blogs/stanley-1913-reads",
+      "/collections/water-bottles",
+      "/collections/tumblers",
+      "/collections/drinkware",
+      "/blogs/stanley-1913-reads/how-to-keep-food-warm-for-lunch",
+      "/blogs/stanley-1913-reads/soft-coolers-vs-hard-coolers-comparison"
+    ],
+    "photos": [
+      "/media/d6eb91b6a75b0dbd645f.jpg",
+      "/media/2110c4a9305f813a5772.png",
+      "/media/6241290c143cf8a87337.png",
+      "/media/fa077b3f3485595927bc.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-reads/how-to-keep-food-warm-for-lunch": {
+    "targets": [
+      "/blogs/stanley-1913-reads",
+      "/collections/food-jars-storage",
+      "/collections/lunch-boxes",
+      "/blogs/stanley-1913-reads/is-drinking-cold-water-bad-for-you"
+    ],
+    "photos": [
+      "/media/2110c4a9305f813a5772.png",
+      "/media/d6eb91b6a75b0dbd645f.jpg",
+      "/media/6241290c143cf8a87337.png"
+    ]
+  },
+  "/blogs/how-to-guides/how-to-clean-a-stainless-steel-water-bottle": {
+    "targets": [
+      "/blogs/how-to-guides",
+      "/collections/straws-toppers",
+      "/collections/lids",
+      "/collections/tumblers",
+      "/collections/drinkware",
+      "/collections/water-bottles",
+      "/blogs/how-to-guides/cooler-size-guide"
+    ],
+    "photos": [
+      "/media/8cffbd649907db09226c.jpg",
+      "/media/2928b549506229bae359.jpg",
+      "/media/6241290c143cf8a87337.png"
+    ]
+  },
+  "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-named-to-fast-company-s-prestigious-list-of-the-100-best-workplaces-for-innovators": {
+    "targets": [
+      "/blogs/stanley-1913-newsroom",
+      "/blogs/stanley-1913-newsroom/stanley-1913-doubles-down-on-partnership-with-togethxr-amplifying-shared-commitment-to-women-s-sports",
+      "/blogs/stanley-1913-newsroom/stanley-1913-and-brazilian-born-fashion-brand-farm-rio-capture-the-spirit-of-summer-with-lush-tropical-lineup"
+    ],
+    "photos": [
+      "/media/7d2fa5513d72fdb2a3e9.png",
+      "/media/b0b4e8fcc817f7abdae2.png",
+      "/media/6241290c143cf8a87337.png",
+      "/media/8ba6bad232303c531db9.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-newsroom/stanley-1913-doubles-down-on-partnership-with-togethxr-amplifying-shared-commitment-to-women-s-sports": {
+    "targets": [
+      "/blogs/stanley-1913-newsroom",
+      "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-and-devin-booker-launch-expansive-new-collection-in-brand-s-first-nba-partnership",
+      "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-named-to-fast-company-s-prestigious-list-of-the-100-best-workplaces-for-innovators"
+    ],
+    "photos": [
+      "/media/b0b4e8fcc817f7abdae2.png",
+      "/media/038473b9d9c96c8567be.jpg",
+      "/media/4f05f4652bc80850ef28.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/7d2fa5513d72fdb2a3e9.png"
+    ]
+  },
+  "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-and-devin-booker-launch-expansive-new-collection-in-brand-s-first-nba-partnership": {
+    "targets": [
+      "/blogs/stanley-1913-newsroom",
+      "/blogs/stanley-1913-newsroom/concepts-and-stanley-1913-unveil-limited-edition-design-forward-collaboration-launching-october-17",
+      "/blogs/stanley-1913-newsroom/stanley-1913-doubles-down-on-partnership-with-togethxr-amplifying-shared-commitment-to-women-s-sports"
+    ],
+    "photos": [
+      "/media/4f05f4652bc80850ef28.jpg",
+      "/media/e11743eced9f273628cc.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/b0b4e8fcc817f7abdae2.png"
+    ]
+  },
+  "/blogs/stanley-1913-newsroom/concepts-and-stanley-1913-unveil-limited-edition-design-forward-collaboration-launching-october-17": {
+    "targets": [
+      "/blogs/stanley-1913-newsroom",
+      "/blogs/stanley-1913-newsroom/made-with-love-from-the-oldest-heritage-textile-studio-in-bangalore-india-to-you",
+      "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-and-devin-booker-launch-expansive-new-collection-in-brand-s-first-nba-partnership"
+    ],
+    "photos": [
+      "/media/e11743eced9f273628cc.jpg",
+      "/media/9a1bb62f8064bd5b5a41.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/4f05f4652bc80850ef28.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-newsroom/made-with-love-from-the-oldest-heritage-textile-studio-in-bangalore-india-to-you": {
+    "targets": [
+      "/blogs/stanley-1913-newsroom",
+      "/collections/stanley-1913-x-nest-collab",
+      "/blogs/stanley-1913-newsroom/the-no-regrets-gift-guide",
+      "/blogs/stanley-1913-newsroom/concepts-and-stanley-1913-unveil-limited-edition-design-forward-collaboration-launching-october-17"
+    ],
+    "photos": [
+      "/media/9a1bb62f8064bd5b5a41.jpg",
+      "/media/f4d72d99132e1d4291bd.jpg",
+      "/media/defd04e911ca63a49706.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/e11743eced9f273628cc.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-newsroom/the-no-regrets-gift-guide": {
+    "targets": [
+      "/blogs/stanley-1913-newsroom",
+      "/products/the-district-pulse-mug-20-oz",
+      "/products/vitalize-macro-method-tote-27-6-qt",
+      "/products/flowstate-spring-bottle-20-oz-fall-refresh",
+      "/products/clutch-bottle-16-oz",
+      "/collections/gifts-for-her",
+      "/products/the-wellspring-bottle-30-oz",
+      "/products/vitalize-macro-method-backpack-30-9-qt",
+      "/products/classic-easy-fill-wide-mouth-flask-8-oz",
+      "/collections/gifts-for-him",
+      "/products/stanley-lifted-spirits-steel-cooler-55-qt",
+      "/collections/gifts-for-entertainer-hostess",
+      "/products/vitalize-shaker-bottle-20-oz",
+      "/products/the-vitalize-tempo-bottle-24-oz",
+      "/collections/gifts-for-the-athlete",
+      "/products/adventure-stacking-beer-pint-16-oz",
+      "/products/quencher-protour-flipstraw-tumbler",
+      "/collections/gifts-under-50",
+      "/products/the-all-day-julienne-midi-cooler-14-8-qt",
+      "/collections/gifts-for-the-teenager",
+      "/collections/gifts-for-all",
+      "/blogs/stanley-1913-newsroom/stanley-1913-x-nest-spotlight-art-that-moves-you-and-moves-with-you",
+      "/blogs/stanley-1913-newsroom/made-with-love-from-the-oldest-heritage-textile-studio-in-bangalore-india-to-you"
+    ],
+    "photos": [
+      "/media/defd04e911ca63a49706.jpg",
+      "/media/4fab02aa4c0886aad3e4.jpg",
+      "/media/ee9bde1c30630b2eef87.jpg",
+      "/media/f6991367c7060d604e28.jpg",
+      "/media/e8aadd2e05f4ac5b771e.jpg",
+      "/media/764d6344e48bd64ded71.jpg",
+      "/media/ecf6858a73d6c0ce271d.jpg",
+      "/media/4f56c98b92032a5db8d4.jpg",
+      "/media/2536e4b3d707d5cf1e3a.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-newsroom/stanley-1913-x-nest-spotlight-art-that-moves-you-and-moves-with-you": {
+    "targets": [
+      "/blogs/stanley-1913-newsroom",
+      "/collections/stanley-1913-x-nest-collab",
+      "/collections/dia-de-muertos",
+      "/blogs/stanley-1913-newsroom/made-with-love-from-the-oldest-heritage-textile-studio-in-bangalore-india-to-you",
+      "/blogs/stanley-1913-newsroom/the-no-regrets-gift-guide"
+    ],
+    "photos": [
+      "/media/2536e4b3d707d5cf1e3a.jpg",
+      "/media/b3f982f1f122e9f0c512.jpg",
+      "/media/b48dd926471a045e7c78.jpg",
+      "/media/81391699269a320f3471.jpg",
+      "/media/47b815c2a7895852e954.jpg",
+      "/media/0ace329ff39b0c0d8abc.jpg",
+      "/media/b777d82ac9dcdcef5a33.jpg",
+      "/media/defd04e911ca63a49706.jpg",
+      "/media/6241290c143cf8a87337.png"
+    ]
+  },
+  "/blogs/stanley-1913-newsroom/stanley-1913-brand-and-paris-saint-germain-fuse-culture-lifestyle-and-performance-in-official-new-multi-year-partnership": {
+    "targets": [
+      "/blogs/stanley-1913-newsroom",
+      "/blogs/stanley-1913-newsroom/stanley-1913-extends-its-built-for-life-brand-promise-with-new-take-back-program",
+      "/blogs/stanley-1913-newsroom/stanley-1913-unites-with-chart-topping-phenomenon-jennie-to-launch-ultimate-luxe-hydration-collection"
+    ],
+    "photos": [
+      "/media/40f83cb07cd6bd22f292.jpg",
+      "/media/e173be1354a5b07ae035.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/8e797565a6bcd7fa44cf.jpg"
+    ]
+  },
+  "/pages/stanley-creators-fund": {
+    "targets": [
+      "/blogs/how-to-guides/best-gifts-for-college-students",
+      "/pages/stanley-creators-fund-program-guidelines"
+    ],
+    "photos": [
+      "/media/424957bf5d0bfbd72b2f.jpg",
+      "/media/fe83f62248cb9771154a.jpg",
+      "/media/5e548ad8d37d0d49e1ab.jpg",
+      "/media/00dc8745ca8a39ed58df.jpg",
+      "/media/317c2435c0707d32c405.jpg",
+      "/media/d76db7aaf27623079799.jpg"
+    ]
+  },
+  "/pages/stanley-creators-fund-info": {
+    "targets": [
+      "/blogs/stanley-creators-fund-2",
+      "/blogs/stanley-creators-fund-2/black-girl-environmentalist",
+      "/blogs/stanley-creators-fund-2/boyz-n-the-wood",
+      "/blogs/stanley-creators-fund-2/catalyst-for-change",
+      "/blogs/stanley-creators-fund-2/let-s-go-compost",
+      "/blogs/stanley-creators-fund-2/multicultural-refugee-coalition"
+    ],
+    "photos": [
+      "/media/adf66a8962edb140b1b4.jpg",
+      "/media/368d283471616180677c.jpg",
+      "/media/5356f83ee2970267c25d.png",
+      "/media/18f97ec6438e7907820d.jpg",
+      "/media/eacda9b7227c48d8a45a.jpg",
+      "/media/df749c136cf6b1dee990.jpg",
+      "/media/d349335c1f6fe03104d0.jpg"
+    ]
+  },
+  "/pages/stanley-club-loyalty-terms-and-conditions": {
+    "targets": [
+      "/pages/privacy-policy",
+      "/pages/contact",
+      "/pages/stanley-1913-club"
+    ],
+    "photos": []
+  },
+  "/pages/take-back-faq": {
+    "targets": [
+      "/pages/take-back-terms-and-conditions",
+      "/pages/product-warranty",
+      "/pages/take-back-program"
+    ],
+    "photos": []
+  },
+  "/pages/take-back-terms-and-conditions": {
+    "targets": [
+      "/pages/terms-of-service",
+      "/pages/privacy-policy"
+    ],
+    "photos": []
+  },
+  "/blogs/stanley-1913-newsroom/stanley-1913-takes-the-stage-with-eight-time-grammy-award-winning-superstar-kacey-musgraves-for-iconic-western-inspired-collection": {
+    "targets": [
+      "/blogs/stanley-1913-newsroom",
+      "/blogs/stanley-1913-newsroom/stanley-1913-deepens-partnership-with-charity-water",
+      "/blogs/stanley-1913-newsroom/unveiled-the-food-beverage-and-superstitions-fueling-global-football-fans"
+    ],
+    "photos": [
+      "/media/a2b1ce87cc40ec6e471a.png",
+      "/media/2a7ba09bd05b70061933.png",
+      "/media/6241290c143cf8a87337.png",
+      "/media/167a2f24df16b52043ab.jpg"
+    ]
+  },
+  "/blogs/stanley-1913-newsroom/setting-our-new-global-standard-in-2025-category-leading-sustainability-achievements-including-81-of-hard-goods-made-with-recycled-stainless-steel": {
+    "targets": [
+      "/blogs/stanley-1913-newsroom",
+      "/blogs/stanley-1913-newsroom/unveiled-the-food-beverage-and-superstitions-fueling-global-football-fans",
+      "/blogs/stanley-1913-newsroom/the-stanley-1913-brand-unveils-2026-global-football-collections-fueling-fan-culture-worldwide"
+    ],
+    "photos": [
+      "/media/c00785a6cb495b78d18e.jpg",
+      "/media/167a2f24df16b52043ab.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/06a093f4f1ca9dbd250e.png"
+    ]
+  },
+  "/pages/stanley-creators-fund-program-guidelines": {
+    "targets": [],
+    "photos": []
+  },
+  "/blogs/stanley-creators-fund-2": {
+    "targets": [
+      "/blogs/stanley-creators-fund-2/black-girl-environmentalist",
+      "/blogs/stanley-creators-fund-2/boyz-n-the-wood",
+      "/blogs/stanley-creators-fund-2/catalyst-for-change",
+      "/blogs/stanley-creators-fund-2/let-s-go-compost",
+      "/blogs/stanley-creators-fund-2/multicultural-refugee-coalition",
+      "/pages/stanley-creators-fund-program-guidelines"
+    ],
+    "photos": [
+      "/media/0638f24b6012fec4a824.jpg",
+      "/media/fe83f62248cb9771154a.jpg",
+      "/media/5e548ad8d37d0d49e1ab.jpg",
+      "/media/00dc8745ca8a39ed58df.jpg",
+      "/media/317c2435c0707d32c405.jpg",
+      "/media/d76db7aaf27623079799.jpg"
+    ]
+  },
+  "/blogs/stanley-creators-fund-2/black-girl-environmentalist": {
+    "targets": [
+      "/blogs/stanley-creators-fund-2",
+      "/blogs/stanley-creators-fund-2/boyz-n-the-wood",
+      "/blogs/stanley-creators-fund-2/multicultural-refugee-coalition"
+    ],
+    "photos": [
+      "/media/f046dea2df76df854f1f.jpg",
+      "/media/e76664d938d166706ce5.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/948a322b6c7f3bda8e4f.jpg"
+    ]
+  },
+  "/blogs/stanley-creators-fund-2/boyz-n-the-wood": {
+    "targets": [
+      "/blogs/stanley-creators-fund-2",
+      "/blogs/stanley-creators-fund-2/black-girl-environmentalist"
+    ],
+    "photos": [
+      "/media/e76664d938d166706ce5.jpg",
+      "/media/c4cd616cce8207786e38.jpg",
+      "/media/f046dea2df76df854f1f.jpg",
+      "/media/6241290c143cf8a87337.png"
+    ]
+  },
+  "/blogs/stanley-creators-fund-2/catalyst-for-change": {
+    "targets": [
+      "/blogs/stanley-creators-fund-2",
+      "/blogs/stanley-creators-fund-2/multicultural-refugee-coalition",
+      "/blogs/stanley-creators-fund-2/let-s-go-compost"
+    ],
+    "photos": [
+      "/media/bb70cd4480469c4db830.jpg",
+      "/media/f5f009fef2b0d665f2b0.jpg",
+      "/media/948a322b6c7f3bda8e4f.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/5552be8cd52e1b8f1443.jpg"
+    ]
+  },
+  "/blogs/stanley-creators-fund-2/let-s-go-compost": {
+    "targets": [
+      "/blogs/stanley-creators-fund-2",
+      "/blogs/stanley-creators-fund-2/catalyst-for-change"
+    ],
+    "photos": [
+      "/media/5552be8cd52e1b8f1443.jpg",
+      "/media/8e190d313694508646e6.jpg",
+      "/media/bb70cd4480469c4db830.jpg",
+      "/media/6241290c143cf8a87337.png"
+    ]
+  },
+  "/blogs/stanley-creators-fund-2/multicultural-refugee-coalition": {
+    "targets": [
+      "/blogs/stanley-creators-fund-2",
+      "/blogs/stanley-creators-fund-2/black-girl-environmentalist",
+      "/blogs/stanley-creators-fund-2/catalyst-for-change"
+    ],
+    "photos": [
+      "/media/948a322b6c7f3bda8e4f.jpg",
+      "/media/d865be5d6195e28e87df.jpg",
+      "/media/f046dea2df76df854f1f.jpg",
+      "/media/6241290c143cf8a87337.png",
+      "/media/bb70cd4480469c4db830.jpg"
+    ]
+  }
+}
