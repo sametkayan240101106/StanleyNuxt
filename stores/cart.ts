@@ -13,7 +13,7 @@ export const useCart = defineStore("cart", () => {
       lines.value.push({
         id: p.id,
         title: p.title,
-        price: p.price,
+        price: p.variants?.find((v) => v.color === color)?.price ?? p.price,
         image:
           p.variants?.find((v) => v.color === color)?.image || p.gallery[0],
         color,

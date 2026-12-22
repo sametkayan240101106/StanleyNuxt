@@ -1,30 +1,17 @@
 <script setup lang="ts">
+import navigation from "~/server-api/data/store-navigation.json";
 const ui = useUi(),
   auth = useAuth(),
   cart = useCart(),
   open = ref("");
 const alerts = [
   "Shop New Arrivals",
-  "Free delivery from $50",
-  "Find your holiday gift",
+  "Free Standard Shipping Over $50",
+  "Welcome to Stanley 1913 | A Brand of PMI",
 ];
 const { index, paused, move } = useRotation(alerts.length);
-const nav: Record<string, string[]> = {
-  Shop: [
-    "tumblers",
-    "water-bottles",
-    "quenchers",
-    "barware",
-    "bags-backpacks-totes",
-  ],
-  Trending: [
-    "new-arrivals",
-    "best-selling-products",
-    "holiday-collection",
-    "vitalize-collection",
-  ],
-  Customize: ["black", "blue", "assembly-collection"],
-};
+const nav = navigation.menus;
+const activeMenu = computed(() => nav.find((menu) => menu.name === open.value));
 const route = useRoute();
 watch(
   () => route.path,
@@ -47,8 +34,8 @@ const hydrated = useState("mounted", () => false);
             :to="
               [
                 '/collections/new-arrivals',
-                '/help',
-                '/pages/holiday-gift-guide',
+                '/collections/new-arrivals',
+                '/about',
               ][index]
             "
             >{{ alerts[index] }}</NuxtLink
@@ -57,27 +44,32 @@ const hydrated = useState("mounted", () => false);
       </div>
       <div class="row desktop">
         <button
-          @click="auth.profile ? navigateTo('/account') : (ui.panel = 'login')"
+          @click="navigateTo(auth.profile ? '/account' : '/pages/rewards')"
         >
           ♛
           {{
             hydrated && auth.profile ? "My account" : "Join the Club"
           }}</button
-        ><NuxtLink to="/help">Support</NuxtLink
-        ><button @click="ui.panel = 'region'">USA ﹀ 🇺🇸</button>
+        ><NuxtLink to="/pages/contact-help-support">Support</NuxtLink
+        ><button class="header-country" @click="ui.panel = 'region'">
+          USA ﹀ <img :src="navigation.flag" alt="United States" />
+        </button>
       </div>
     </div>
     <div class="nav row">
       <NuxtLink to="/"><BrandMark /></NuxtLink>
       <nav class="desktop row">
         <button
-          v-for="(_, key) in nav"
-          :key="key"
-          @mouseenter="open = key"
-          @focus="open = key"
-          @click="open = key"
+          v-for="menu in nav"
+          :key="menu.name"
+          @mouseenter="open = menu.name"
+          @focus="open = menu.name"
+          @click="open = menu.name"
         >
-          {{ key }}</button
+          {{ menu.name }}</button><NuxtLink
+          @mouseenter="open = ''"
+          to="/collections/stanley-create-custom"
+          >Customize</NuxtLink
         ><NuxtLink @mouseenter="open = ''" to="/sale">Sale</NuxtLink
         ><NuxtLink class="ribbon" to="/pages/holiday-gift-guide"
           >Holiday Gift Guide</NuxtLink
@@ -107,26 +99,32 @@ const hydrated = useState("mounted", () => false);
       ><NuxtLink to="/sale">Gifts</NuxtLink>
     </nav>
     <Transition name="drop"
-      ><div class="mega desktop" v-if="open">
-        <div>
-          <h2>{{ open }}</h2>
-          <NuxtLink
-            v-for="key in nav[open]"
-            :key="key"
-            :to="'/collections/' + key"
-            >{{ key.replaceAll("-", " ") }}</NuxtLink
-          ><NuxtLink class="link" to="/explore">View all</NuxtLink>
+      ><div class="home-mega desktop" v-if="activeMenu">
+        <div
+          class="home-mega-groups"
+          :class="{ trending: activeMenu.name === 'Trending' }"
+        >
+          <section v-for="group in activeMenu.groups" :key="group.title">
+            <h3>{{ group.title }}</h3>
+            <NuxtLink
+              v-for="link in group.links"
+              :key="link.title + link.to"
+              :to="link.to"
+              >{{ link.title }}</NuxtLink
+            >
+          </section>
         </div>
-        <NuxtLink
-          v-for="(src, i) in [
-            'fa16db2b1a16488249af',
-            '031e4754c2ad82b73638',
-            '45ab4e465d919e8b0d8c',
-          ]"
-          :key="src"
-          :to="'/collections/' + nav[open][i]"
-          ><PhotoFrame :src="'/media/' + src + '.jpg'" :alt="nav[open][i]"
-        /></NuxtLink></div
-    ></Transition>
+        <div class="home-mega-photos">
+          <NuxtLink
+            v-for="item in activeMenu.images"
+            :key="item.image"
+            :to="item.to"
+            ><img :src="item.image" :alt="item.title" /><span>{{
+              item.title || "Shop Now"
+            }}</span></NuxtLink
+          >
+        </div>
+      </div></Transition
+    >
   </header>
 </template>

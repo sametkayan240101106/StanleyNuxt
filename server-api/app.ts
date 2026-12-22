@@ -7,6 +7,7 @@ import tiles from "./data/tiles.json";
 import brands from "./data/brands.json";
 import stories from "./data/stories.json";
 import type { Result, Product } from "../types";
+import homeLayout from "./data/home-layout.json";
 import sections from "./data/sections.json";
 const blocks: Record<string, { targets: string[]; photos: string[] }> =
   sections;
@@ -114,6 +115,7 @@ for (const [key, value] of Object.entries({
   tiles,
   campaigns: categories.filter((c) => /sale|holiday/.test(c.id)),
   home: {
+    layout: homeLayout,
     gifts: products
       .filter(
         (p) =>

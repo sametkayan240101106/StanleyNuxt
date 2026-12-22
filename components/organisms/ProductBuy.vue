@@ -26,7 +26,11 @@ const hydrated = useState("mounted", () => false);
   <div class="stack">
     <NuxtLink :to="'/brands/' + item.brand">{{ item.brand }}</NuxtLink>
     <h1>{{ item.title }}</h1>
-    <MoneyText :amount="item.price" /><ColorPicker
+    <MoneyText
+      :amount="
+        item.variants?.find((v) => v.color === color)?.price ?? item.price
+      "
+    /><ColorPicker
       v-model="color"
       :colors="item.colors"
       :variants="item.variants"

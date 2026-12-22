@@ -1,0 +1,377 @@
+{
+  "menus": [
+    {
+      "name": "Shop",
+      "groups": [
+        {
+          "title": "Featured",
+          "links": [
+            {
+              "title": "New Arrivals",
+              "to": "/collections/new-arrivals"
+            },
+            {
+              "title": "Best Sellers",
+              "to": "/collections/stanley-top-sellers"
+            },
+            {
+              "title": "Quenchers",
+              "to": "/collections/adventure-quencher-travel-tumblers"
+            },
+            {
+              "title": "Leakproof",
+              "to": "/collections/leakproof-water-bottles"
+            },
+            {
+              "title": "IceFlow Collection",
+              "to": "/collections/iceflow"
+            },
+            {
+              "title": "Customize",
+              "to": "/collections/stanley-create-custom"
+            }
+          ]
+        },
+        {
+          "title": "Drinkware",
+          "links": [
+            {
+              "title": "Tumblers",
+              "to": "/collections/tumblers"
+            },
+            {
+              "title": "Water Bottles",
+              "to": "/collections/water-bottles"
+            },
+            {
+              "title": "Coffee & Tea",
+              "to": "/collections/mugs-cups"
+            },
+            {
+              "title": "Barware",
+              "to": "/collections/barware"
+            },
+            {
+              "title": "Vacuum Bottles",
+              "to": "/collections/vacuum-bottles"
+            },
+            {
+              "title": "Shop All Drinkware",
+              "to": "/collections/drinkware"
+            }
+          ]
+        },
+        {
+          "title": "Lunchboxes & Coolers",
+          "links": [
+            {
+              "title": "Lunchboxes",
+              "to": "/collections/lunch-boxes"
+            },
+            {
+              "title": "Coolers & Jugs",
+              "to": "/collections/coolers-jugs"
+            },
+            {
+              "title": "Camp Cookware",
+              "to": "/collections/camp-cookware"
+            }
+          ]
+        },
+        {
+          "title": "Shop by Color",
+          "links": [
+            {
+              "title": "Pink",
+              "to": "/collections/pink"
+            },
+            {
+              "title": "Black",
+              "to": "/collections/black"
+            },
+            {
+              "title": "Blue",
+              "to": "/collections/blue"
+            },
+            {
+              "title": "Grey",
+              "to": "/collections/grey"
+            },
+            {
+              "title": "Green",
+              "to": "/collections/green"
+            },
+            {
+              "title": "White",
+              "to": "/collections/white"
+            },
+            {
+              "title": "Red",
+              "to": "/collections/red"
+            },
+            {
+              "title": "Purple",
+              "to": "/collections/purple"
+            },
+            {
+              "title": "Yellow",
+              "to": "/collections/yellow"
+            },
+            {
+              "title": "Brown",
+              "to": "/collections/brown"
+            }
+          ]
+        },
+        {
+          "title": "Shop Popular Sizes",
+          "links": [
+            {
+              "title": "14 OZ",
+              "to": "/search?q=14%20OZ"
+            },
+            {
+              "title": "16 OZ",
+              "to": "/search?q=16%20OZ"
+            },
+            {
+              "title": "20 OZ",
+              "to": "/search?q=20%20OZ"
+            },
+            {
+              "title": "24 OZ",
+              "to": "/search?q=24%20OZ"
+            },
+            {
+              "title": "30 OZ",
+              "to": "/search?q=30%20OZ"
+            },
+            {
+              "title": "40 OZ",
+              "to": "/search?q=40%20OZ"
+            }
+          ]
+        },
+        {
+          "title": "Accessories",
+          "links": [
+            {
+              "title": "Bags, Backpacks, & Totes",
+              "to": "/collections/bags-backpacks-totes"
+            },
+            {
+              "title": "Water Bottle Holders",
+              "to": "/collections/water-bottle-holder"
+            },
+            {
+              "title": "Straws & Toppers",
+              "to": "/collections/straws-toppers"
+            },
+            {
+              "title": "Lids",
+              "to": "/collections/lids"
+            },
+            {
+              "title": "Shop All Accessories",
+              "to": "/collections/accessories"
+            }
+          ]
+        },
+        {
+          "title": "Activity",
+          "links": [
+            {
+              "title": "Soccer",
+              "to": "/collections/soccer-collection"
+            },
+            {
+              "title": "Golf",
+              "to": "/collections/golf-collection"
+            },
+            {
+              "title": "Basketball",
+              "to": "/collections/basketball"
+            },
+            {
+              "title": "Camping & Hiking",
+              "to": "/collections/outdoor-camping"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "image": "/media/1cc5b2ee6b432da602b8.jpg",
+          "to": "/collections/leakproof-water-bottles",
+          "title": ""
+        }
+      ]
+    },
+    {
+      "name": "Trending",
+      "groups": [
+        {
+          "title": "Trending",
+          "links": [
+            {
+              "title": "Vitalize Collection",
+              "to": "/collections/vitalize-collection"
+            },
+            {
+              "title": "Coffee & Tea",
+              "to": "/collections/mugs-cups"
+            },
+            {
+              "title": "Lunchboxes",
+              "to": "/collections/lunch-boxes"
+            },
+            {
+              "title": "Dark Navy",
+              "to": "/search"
+            },
+            {
+              "title": "Trending on TikTok",
+              "to": "/collections/trending-tiktok"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "image": "/media/b9f0d90bb380b6021acb.jpg",
+          "to": "/collections/last-call",
+          "title": ""
+        },
+        {
+          "image": "/media/2f9601f4c400b6390a6a.jpg",
+          "to": "/collections/stanley-1913-x-farm-rio-collab",
+          "title": ""
+        },
+        {
+          "image": "/media/10652c7b43befd1e9e6c.jpg",
+          "to": "/collections/holiday-collection",
+          "title": ""
+        },
+        {
+          "image": "/media/4891517b9ad04535f6a7.jpg",
+          "to": "/collections/stocking-stuffers",
+          "title": ""
+        }
+      ]
+    }
+  ],
+  "footer": [
+    {
+      "title": "Company",
+      "links": [
+        {
+          "title": "About Stanley 1913",
+          "to": "/pages/about-stanley"
+        },
+        {
+          "title": "Careers",
+          "to": "/blogs/careers/current-openings"
+        },
+        {
+          "title": "Newsroom",
+          "to": "/pages/newsroom"
+        },
+        {
+          "title": "Stanley 1913 Creators Fund",
+          "to": "/pages/stanley-1913-creators-fund"
+        },
+        {
+          "title": "Sustainability",
+          "to": "/pages/sustainability"
+        },
+        {
+          "title": "Take Back Program",
+          "to": "/pages/take-back-program"
+        },
+        {
+          "title": "Blogs",
+          "to": "/pages/blog"
+        },
+        {
+          "title": "Affiliate Program",
+          "to": "/pages/affiliate-program"
+        },
+        {
+          "title": "Stanley 1913 Club Loyalty Program",
+          "to": "/pages/stanley-1913-club"
+        },
+        {
+          "title": "Site Map",
+          "to": "/pages/site-map"
+        }
+      ]
+    },
+    {
+      "title": "Support",
+      "links": [
+        {
+          "title": "FAQ",
+          "to": "/pages/faq"
+        },
+        {
+          "title": "Contact Us",
+          "to": "/pages/contact"
+        },
+        {
+          "title": "Returns",
+          "to": "/returns"
+        },
+        {
+          "title": "Stainless-Steel Warranty Policy",
+          "to": "/pages/product-warranty"
+        },
+        {
+          "title": "Product Recalls",
+          "to": "https://www.cpsc.gov/Recalls/2025/Stanley-Recalls-2-6-Million-Switchback-and-Trigger-Action-Travel-Mugs-Due-to-Burn-Hazard"
+        },
+        {
+          "title": "Soft Goods Warranty Policy",
+          "to": "/pages/soft-goods-product-warranty"
+        },
+        {
+          "title": "Find a Retail Store",
+          "to": "/pages/store-locator"
+        },
+        {
+          "title": "Order Tracking",
+          "to": "/pages/order-tracking"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "title": "Terms of Sale [Updated]",
+          "to": "/pages/terms-of-sale"
+        },
+        {
+          "title": "Terms of Service [Updated]",
+          "to": "/pages/terms-of-service"
+        },
+        {
+          "title": "Privacy Policy [Updated]",
+          "to": "/pages/privacy-policy"
+        },
+        {
+          "title": "Your Privacy Choices",
+          "to": "/pages/consumer-rights-privacy-form"
+        },
+        {
+          "title": "Responsible Supply Chain Statement",
+          "to": "/pages/responsible-supply-chain-statement"
+        },
+        {
+          "title": "Patent Information",
+          "to": "/pages/ip"
+        }
+      ]
+    }
+  ],
+  "flag": "/media/ac1fa67372d797b6f0c0.jpg"
+}

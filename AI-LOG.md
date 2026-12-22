@@ -24,3 +24,6 @@ Araç olarak OpenAI Codex ile PowerShell, Node.js, Git, Vitest, Chrome, Playwrig
 Henüz öğrenci tarafından yapılmış elle değişiklik veya savunma kaydı yoktur. Sonraki kişisel değişiklikler gerçek içerikleri ve kontrol sonuçlarıyla eklenmelidir.
 ## Ana sayfa güncellemesi
 Yerel referans sayfa başlıkları ve ürün kartları incelendi. Kaydırma çubuğu yerine oklarla hareket eden ortak karusel eklendi. 301 ürünün 2042 renk/fotoğraf eşleşmesi yerel arşivden çıkarıldı. Gerçek görseli bulunmayan renkler için ürün kartında önizleme gösterilmiyor. Hediye ve destek bölümleri mevcut özgün eğitim arayüzünde geliştirildi.
+
+## Ana sayfa referans karşılaştırması
+Arşivdeki on bölüm aynı sıralamaya taşındı. 12 ürün kartı ve 159 varyant fotoğrafı, üç kampanya, iki görsel karusel, iki yaşam tarzı görseli, hizmet alanı ve hareketli duyuru bandı yeniden oluşturuldu. Teaser ve ürün karusellerinin kırılım ölçüleri ve ok ilerlemeleri arşivdeki ayarlardan alındı. Renk değiştirme ve ok hareketi localhost:3000 üzerinde denendi. Menü ve alt bilgi, arşiv bağlantılarından tamamlandı. Canlı orijinal sekmenin yeniden okunması izin denetiminin zaman aşımına uğraması nedeniyle doğrulanamadı.

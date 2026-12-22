@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import navigation from "~/server-api/data/store-navigation.json";
 const auth = useAuth(),
   ui = useUi(),
   catalog = useCatalog(),
@@ -47,9 +48,20 @@ watch(
           <p>USD · English · Demo store</p>
         </div>
         <nav v-else class="stack">
-          <BrandMark /><NuxtLink to="/search">Shop all</NuxtLink
-          ><NuxtLink to="/collections/new-arrivals">Trending</NuxtLink
-          ><NuxtLink to="/collections/black">Customize</NuxtLink
+          <BrandMark />
+          <details v-for="menu in navigation.menus" :key="menu.name">
+            <summary>{{ menu.name }}</summary>
+            <details v-for="group in menu.groups" :key="group.title">
+              <summary>{{ group.title }}</summary>
+              <NuxtLink
+                v-for="link in group.links"
+                :key="link.title + link.to"
+                :to="link.to"
+                >{{ link.title }}</NuxtLink
+              >
+            </details>
+          </details>
+          <NuxtLink to="/collections/stanley-create-custom">Customize</NuxtLink
           ><NuxtLink to="/sale">Sale</NuxtLink
           ><NuxtLink to="/pages/holiday-gift-guide">Holiday Gift Guide</NuxtLink
           ><NuxtLink to="/explore">Collections & stories</NuxtLink

@@ -1,77 +1,75 @@
 <script setup lang="ts">
-import type { Home } from "~/types";
+import type { Home, HomeLayout } from "~/types";
+import fallbackLayout from "~/server-api/data/home-layout.json";
 useMeta(() => "Drinkware & outdoor gear");
-const { data, error, status, refresh } = await useFetch<Home>("/home", {
-  baseURL: useMarket(),
-});
-const sections = ["tumblers", "quenchers", "water-bottles"];
+const { data } = await useFetch<Home>("/home", { baseURL: useMarket() });
+const layout = computed<HomeLayout>(() => data.value?.layout ?? fallbackLayout);
 </script>
 <template>
-  <LoadState
-    :failed="!!error"
-    :pending="status === 'pending'"
-    :empty="!data?.banners.length"
-    @retry="refresh()"
-    ><div v-if="data">
-      <HeroBanner
-        first
-        :banner="data.banners[0]"
-        title="Gifts for the road"
-        copy="A little more time together.&#10;Find a travel companion for the holidays."
-        to="/pages/holiday-gift-guide"
-      />
-      <StoreCarousel class="holiday-carousel" title="Holiday favorites">
-        <NuxtLink
-          v-for="(src, i) in data.tiles"
-          :key="src"
-          :to="'/collections/' + sections[i]"
-        >
-          <PhotoFrame :src="src" :alt="sections[i]" />{{
-            sections[i].replace("-", " ")
-          }}
-        </NuxtLink>
-      </StoreCarousel>
-      <HeroBanner
-        :banner="data.banners[1]"
-        title="Winter essentials"
-        copy="Take your pick for a day outdoors."
-        to="/collections/new-arrivals"
-      /><ProductGrid
-        class="wrap"
-        rail
-        title="Explore colors"
-        :items="data.picks"
-      /><HeroBanner
-        :banner="data.banners[2]"
-        title="Gifts to share"
-        copy="Make a shared adventure even more memorable."
-        to="/sale"
-      />
-      <ProductGrid
-        v-if="data.gifts?.length"
-        class="wrap"
-        rail
-        title="Gifts under $50"
-        :items="data.gifts"
-      />
-      <section class="wrap home-services" aria-label="Shopping help">
-        <NuxtLink to="/pages/holiday-gift-guide"
-          ><h3>Find a gift</h3>
-          <p>Browse gift ideas</p></NuxtLink
-        >
-        <NuxtLink to="/help"
-          ><h3>Delivery options</h3>
-          <p>See shipping information</p></NuxtLink
-        >
-        <NuxtLink to="/returns"
-          ><h3>Returns</h3>
-          <p>Review the return policy</p></NuxtLink
-        >
-        <NuxtLink to="/contact"
-          ><h3>Customer support</h3>
-          <p>Get help with your order</p></NuxtLink
-        >
-      </section>
-    </div></LoadState
-  >
+  <div class="stanley-home">
+    <nav class="home-promo-nav" aria-label="Gift categories">
+      <NuxtLink v-for="link in layout.promos" :key="link.to" :to="link.to">{{
+        link.title
+      }}</NuxtLink>
+    </nav>
+    <HomeCampaign :banner="layout.heroes[0]" first />
+    <HomeCarousel
+      :title="layout.teasers[0].title"
+      mode="teaser"
+      :count="layout.teasers[0].items.length"
+    >
+      <NuxtLink
+        v-for="(item, i) in layout.teasers[0].items"
+        :key="i"
+        :to="item.to"
+        class="home-teaser-image"
+        ><img :src="item.image" :alt="item.title" loading="lazy"
+      /></NuxtLink>
+    </HomeCarousel>
+    <HomeCampaign :banner="layout.heroes[1]" />
+    <HomeCarousel
+      :title="layout.teasers[1].title"
+      mode="teaser"
+      :count="layout.teasers[1].items.length"
+    >
+      <NuxtLink
+        v-for="(item, i) in layout.teasers[1].items"
+        :key="i"
+        :to="item.to"
+        class="home-teaser-image"
+        ><img :src="item.image" :alt="item.title" loading="lazy"
+      /></NuxtLink>
+    </HomeCarousel>
+    <section class="home-lifestyle" aria-label="Holiday gift guides">
+      <NuxtLink v-for="item in layout.lifestyle" :key="item.to" :to="item.to">
+        <img :src="item.image" :alt="item.title" loading="lazy" />
+        <div>
+          <small>Holiday Gift Guides</small>
+          <h2>{{ item.title }}</h2>
+        </div>
+      </NuxtLink>
+    </section>
+    <HomeCampaign :banner="layout.heroes[2]" />
+    <HomeCarousel
+      title="Gifts under $50"
+      mode="products"
+      shop-all="/collections/gifts-under-50"
+      :count="layout.cards.length"
+    >
+      <HomeGiftCard v-for="(card, i) in layout.cards" :key="i" :card="card" />
+    </HomeCarousel>
+    <section class="home-easy-gifting" aria-label="Easy Gifting">
+      <h2>Easy Gifting</h2>
+      <div class="home-easy-grid">
+        <article v-for="item in layout.services" :key="item.title">
+          <img :src="item.image" alt="" loading="lazy" />
+          <div>
+            <h3>{{ item.title }}</h3>
+            <p>{{ item.copy }}</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <HomeTicker :image="layout.ticker" />
+  </div>
 </template>

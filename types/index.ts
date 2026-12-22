@@ -5,7 +5,7 @@ export interface Product {
   brand: string;
   gallery: string[];
   colors: string[];
-  variants?: { color: string; image: string }[];
+  variants?: HomeColor[];
 }
 export interface Category {
   id: string;
@@ -67,6 +67,7 @@ export interface Home {
   tiles: string[];
   picks: Product[];
   gifts: Product[];
+  layout?: HomeLayout;
 }
 export interface Detail {
   product: Product;
@@ -90,3 +91,39 @@ export type Panel =
   | "search"
   | "region"
   | "";
+export interface HomeImageLink {
+  image: string;
+  to: string;
+  title: string;
+}
+export interface HomeHero extends Banner {
+  title: string;
+  copy: string;
+  to: string;
+  logo: string;
+  align: string;
+}
+export interface HomeColor {
+  color: string;
+  image: string;
+  price?: number;
+  compareAt?: number;
+}
+export interface HomeGiftCard {
+  id: string;
+  title: string;
+  size: string;
+  color: string;
+  price: number;
+  compareAt?: number;
+  swatches: HomeColor[];
+}
+export interface HomeLayout {
+  teasers: { title: string; items: HomeImageLink[] }[];
+  heroes: HomeHero[];
+  lifestyle: HomeImageLink[];
+  cards: HomeGiftCard[];
+  services: { image: string; title: string; copy: string }[];
+  ticker: string;
+  promos: { title: string; to: string }[];
+}

@@ -1,0 +1,1075 @@
+{
+  "teasers": [
+    {
+      "title": "Holiday favorites",
+      "items": [
+        {
+          "image": "/media/fa16db2b1a16488249af.jpg",
+          "to": "/products/cafe-to-go-travel-mug-20-oz?color=Beetroot%20Shimmer",
+          "title": "Trail Mug 20 OZ"
+        },
+        {
+          "image": "/media/031e4754c2ad82b73638.jpg",
+          "to": "/products/the-transit-flip-top-mug-20-oz-1?color=Black%20Geode",
+          "title": "Transit Mug 20 OZ"
+        },
+        {
+          "image": "/media/45ab4e465d919e8b0d8c.jpg",
+          "to": "/products/the-wellspring-bottle-24-oz?color=Dried%20Pine%20Gloss",
+          "title": "Trail Bottle 24 OZ"
+        }
+      ]
+    },
+    {
+      "title": "Grab stocking stuffers",
+      "items": [
+        {
+          "image": "/media/47d271a36259913bbbaa.jpg",
+          "to": "/products/the-flowstate-mini-bottle-7-oz?color=Rose%20Quartz%20Gloss",
+          "title": "Trail Bottle 7 OZ"
+        },
+        {
+          "image": "/media/1a89de0238a7944a84b8.jpg",
+          "to": "/products/the-mesa-rose-reserved-wine-tumbler?color=Black%20Geode",
+          "title": "Trail Tumbler #328"
+        },
+        {
+          "image": "/media/d9418d97db5f65ac37b4.jpg",
+          "to": "/products/cafe-to-go-travel-mug-20-oz?color=Salt%20Shimmer",
+          "title": "Trail Mug 20 OZ"
+        },
+        {
+          "image": "/media/cfaf9fb0b8310c3733d7.jpg",
+          "to": "/products/the-stay-hot-stacking-cup-10-oz?color=Rose%20Quartz",
+          "title": "Trail Cup 10 OZ"
+        }
+      ]
+    }
+  ],
+  "heroes": [
+    {
+      "wide": "/media/f84ea8a936d77c7e56fa.jpg",
+      "small": "/media/d063d35fa90f5d136420.jpg",
+      "title": "Wrap up the gifts",
+      "copy": "Last minute still counts.\nOrder with expedited shipping to get yours in time.",
+      "to": "/pages/holiday-gift-guide",
+      "logo": "",
+      "align": "bottom-right"
+    },
+    {
+      "wide": "/media/716dc8f27272e851d743.jpg",
+      "small": "/media/88a3f65b99b99d128248.jpg",
+      "title": "Warm wishes,\nfrom Rio.",
+      "copy": "",
+      "to": "/collections/stanley-1913-x-farm-rio-collab",
+      "logo": "/media/f40713901a8e3014b2ae.png",
+      "align": "top-left"
+    },
+    {
+      "wide": "/media/35a755a50d718cd9b902.jpg",
+      "small": "/media/e96c6f642317b404c138.jpg",
+      "title": "Two of a kind",
+      "copy": "25% off matching gifts for people and pets.",
+      "to": "/collections/sale",
+      "logo": "",
+      "align": "bottom-left"
+    }
+  ],
+  "lifestyle": [
+    {
+      "image": "/media/15893928e579f07df88a.jpg",
+      "to": "/collections/gifts-for-her",
+      "title": "Gifts for her"
+    },
+    {
+      "image": "/media/14c013cc9ec987fd8fd8.jpg",
+      "to": "/collections/gifts-for-him",
+      "title": "Gifts for him"
+    }
+  ],
+  "cards": [
+    {
+      "id": "the-quencher-protour-flip-straw-tumbler-30-oz",
+      "title": "The Quencher® ProTour Flip Straw Tumbler",
+      "color": "Shadow Green Night Sky",
+      "size": "30 OZ",
+      "swatches": [
+        {
+          "color": "Shadow Green Night Sky",
+          "image": "/media/bfc543171f56891117e3.png",
+          "price": 27,
+          "compareAt": 45
+        },
+        {
+          "color": "Soft Pink Night Sky",
+          "image": "/media/95f0f8165f9c5cd9ab51.png",
+          "price": 27,
+          "compareAt": 45
+        },
+        {
+          "color": "Popsicle Plaid",
+          "image": "/media/a9feb527c0d078a4edb0.png",
+          "price": 27,
+          "compareAt": 45
+        },
+        {
+          "color": "Rouge Holiday Stripe",
+          "image": "/media/6d6fdef2956269c59128.png",
+          "price": 27,
+          "compareAt": 45
+        }
+      ],
+      "price": 27,
+      "compareAt": 45
+    },
+    {
+      "id": "quencher-protour-flip-straw-tumbler-30-oz-fall-refresh",
+      "title": "The Quencher® ProTour Flip Straw Tumbler",
+      "color": "Fig Pinstripe",
+      "size": "30 OZ",
+      "swatches": [
+        {
+          "color": "Fig Pinstripe",
+          "image": "/media/6b39eea436ecf4d04ae8.png",
+          "price": 27,
+          "compareAt": 45
+        },
+        {
+          "color": "Blossom Gloss",
+          "image": "/media/9687aa86a8d255f852f4.png",
+          "price": 27,
+          "compareAt": 45
+        },
+        {
+          "color": "Bedrock Gloss",
+          "image": "/media/9f40f7fd34e0b5c206b8.png",
+          "price": 27,
+          "compareAt": 45
+        },
+        {
+          "color": "Fig Gloss",
+          "image": "/media/d266046059d3e1d1a264.png",
+          "price": 27,
+          "compareAt": 45
+        },
+        {
+          "color": "Blossom Plaid",
+          "image": "/media/9bba463d94146b15564a.png",
+          "price": 27,
+          "compareAt": 45
+        },
+        {
+          "color": "Moab Pinstripe",
+          "image": "/media/811b2263843376d035e7.png",
+          "price": 27,
+          "compareAt": 45
+        },
+        {
+          "color": "Peat Moss Plaid",
+          "image": "/media/4fcaeb5ae068de77de2a.png",
+          "price": 27,
+          "compareAt": 45
+        }
+      ],
+      "price": 27,
+      "compareAt": 45
+    },
+    {
+      "id": "the-quencher-h2-0-flowstate-tumbler-30-oz",
+      "title": "The Quencher® H2.0 Flowstate™ Tumbler",
+      "color": "Salt Ribbon",
+      "size": "30 OZ",
+      "swatches": [
+        {
+          "color": "Salt Ribbon",
+          "image": "/media/497ef185fe348d59523e.png",
+          "price": 27,
+          "compareAt": 45
+        },
+        {
+          "color": "Shadow Green Ribbon",
+          "image": "/media/893602ce566250d13085.png",
+          "price": 30,
+          "compareAt": 50
+        },
+        {
+          "color": "Soft Pink Ribbon",
+          "image": "/media/70ec653bba4e3a028520.png",
+          "price": 30,
+          "compareAt": 50
+        },
+        {
+          "color": "Shadow Green Plaid",
+          "image": "/media/a49873125b4b5af2b97d.png",
+          "price": 27,
+          "compareAt": 45
+        },
+        {
+          "color": "Shadow Green Bows",
+          "image": "/media/0cf4950a201eae87a319.png",
+          "price": 27,
+          "compareAt": 45
+        }
+      ],
+      "price": 27,
+      "compareAt": 45
+    },
+    {
+      "id": "the-quick-flip-go-bottle-24-oz",
+      "title": "The Quick Flip Go Bottle",
+      "color": "Daffodil",
+      "size": "24 OZ",
+      "swatches": [
+        {
+          "color": "Daffodil",
+          "image": "/media/0cb466d6e8d7cb94cbbe.png",
+          "price": 25
+        },
+        {
+          "color": "Spring Green",
+          "image": "/media/ba894e765c74a08e19d8.png",
+          "price": 25
+        },
+        {
+          "color": "Soft Orchid",
+          "image": "/media/9d0bffafab1e3bc2f61f.png",
+          "price": 25
+        },
+        {
+          "color": "Black 2.0",
+          "image": "/media/72080aaa9100b689f967.png",
+          "price": 25
+        },
+        {
+          "color": "Rose Quartz",
+          "image": "/media/b83fcd3184a3858cfaa3.png",
+          "price": 25
+        },
+        {
+          "color": "Frost",
+          "image": "/media/20c01552776d3c206044.png",
+          "price": 25
+        },
+        {
+          "color": "Blue Sky",
+          "image": "/media/25d4dbe244e928685848.png",
+          "price": 25
+        }
+      ],
+      "price": 25
+    },
+    {
+      "id": "the-quencher-h2-o-flowstate-tumbler-with-handle-20-oz",
+      "title": "The Quencher® H2.O FlowState™ Tumbler",
+      "color": "Salt Shimmer",
+      "size": "20 OZ",
+      "swatches": [
+        {
+          "color": "Salt Shimmer",
+          "image": "/media/d35d9ea7d04806ec87e6.png",
+          "price": 40
+        },
+        {
+          "color": "Beetroot Shimmer",
+          "image": "/media/681c5be0ab3a1d92adb3.png",
+          "price": 40
+        },
+        {
+          "color": "Soft orchid",
+          "image": "/media/d60a07b54030d351ac0c.png",
+          "price": 17.5,
+          "compareAt": 35
+        },
+        {
+          "color": "Purple Dust",
+          "image": "/media/64fa7ff98c42e8e7b1ea.png",
+          "price": 14,
+          "compareAt": 35
+        },
+        {
+          "color": "Coastal Teal",
+          "image": "/media/646fb85464bf380d145f.png",
+          "price": 35
+        },
+        {
+          "color": "Peach Rose",
+          "image": "/media/a047cbd673fea9f4e7a4.png",
+          "price": 35
+        },
+        {
+          "color": "Blue Sky",
+          "image": "/media/3ea3b7db66bd107e209f.png",
+          "price": 17.5,
+          "compareAt": 35
+        },
+        {
+          "color": "Daffodil",
+          "image": "/media/ef207fb22ea2092772fa.png",
+          "price": 17.5,
+          "compareAt": 35
+        },
+        {
+          "color": "Spring Green",
+          "image": "/media/74b4db6936e7ffffad3a.png",
+          "price": 17.5,
+          "compareAt": 35
+        },
+        {
+          "color": "Cream 2.0",
+          "image": "/media/5d1b4c48a1c12b4658bf.png",
+          "price": 17.5,
+          "compareAt": 35
+        },
+        {
+          "color": "Black 2.0",
+          "image": "/media/3f74055a31963b2e145c.png",
+          "price": 17.5,
+          "compareAt": 35
+        },
+        {
+          "color": "Rose Quartz 2.0",
+          "image": "/media/9f5e377ac33441878f76.png",
+          "price": 17.5,
+          "compareAt": 35
+        },
+        {
+          "color": "Ash",
+          "image": "/media/ce2e1626f75d16c03ad6.png",
+          "price": 35
+        },
+        {
+          "color": "Frost",
+          "image": "/media/9f39acb279e5ed0e14cd.png",
+          "price": 17.5,
+          "compareAt": 35
+        },
+        {
+          "color": "Pink Starry Stripes",
+          "image": "/media/bc6d28fbdf6af5deb56b.png",
+          "price": 16,
+          "compareAt": 40
+        }
+      ],
+      "price": 40
+    },
+    {
+      "id": "classic-easy-fill-wide-mouth-flask-8-oz",
+      "title": "Classic Easy Fill Wide Mouth Flask",
+      "color": "Black 2.0",
+      "size": "8 OZ",
+      "swatches": [
+        {
+          "color": "Black 2.0",
+          "image": "/media/be3973ea00addb21b3b8.png",
+          "price": 26
+        },
+        {
+          "color": "Hammertone Frost",
+          "image": "/media/6222eb6be6c71751f65e.png",
+          "price": 26
+        },
+        {
+          "color": "Hammertone Black",
+          "image": "/media/ef2aecfef97b7caa7a54.png",
+          "price": 26
+        },
+        {
+          "color": "Dried Pine",
+          "image": "/media/ad71c3e86785e6a9d1e3.png",
+          "price": 26
+        }
+      ],
+      "price": 26
+    },
+    {
+      "id": "the-all-day-slim-bottle-20-oz",
+      "title": "All Day Slim Bottle",
+      "color": "Black Geode",
+      "size": "20 OZ",
+      "swatches": [
+        {
+          "color": "Black Geode",
+          "image": "/media/df218d544a6c9d376e26.png",
+          "price": 40
+        },
+        {
+          "color": "Twilight Gloss",
+          "image": "/media/6367f78e610072407069.png",
+          "price": 30
+        },
+        {
+          "color": "Daffodil Gloss",
+          "image": "/media/941419a0d56fabb20263.png",
+          "price": 30
+        },
+        {
+          "color": "Spring Green Gloss",
+          "image": "/media/532107c04f85993ee9a0.png",
+          "price": 30
+        },
+        {
+          "color": "Soft Orchid Gloss",
+          "image": "/media/bbe448e1e8e112ec2fd4.png",
+          "price": 30
+        },
+        {
+          "color": "Blue Sky Gloss",
+          "image": "/media/78cce218dcb4a3bccf08.png",
+          "price": 30
+        },
+        {
+          "color": "Dried Pine",
+          "image": "/media/0cf5bc652e3a8beb135c.png",
+          "price": 30
+        },
+        {
+          "color": "Toast",
+          "image": "/media/9a41d66747071ed0b7c3.png",
+          "price": 30
+        },
+        {
+          "color": "Black Gloss",
+          "image": "/media/2000626efbcb9a31ae7b.png",
+          "price": 30
+        },
+        {
+          "color": "Cream",
+          "image": "/media/2cbfa75265765de6473e.png",
+          "price": 30
+        },
+        {
+          "color": "Ash",
+          "image": "/media/39f32878775cc7b2dade.png",
+          "price": 30
+        },
+        {
+          "color": "Rose Quartz",
+          "image": "/media/8789abdb72e8d20a5098.png",
+          "price": 30
+        },
+        {
+          "color": "Blue Dream Gloss",
+          "image": "/media/7ce206e80f1491316c66.png",
+          "price": 22.5,
+          "compareAt": 30
+        },
+        {
+          "color": "Champagne Gloss",
+          "image": "/media/4bac52556222eb1e69bf.png",
+          "price": 22.5,
+          "compareAt": 30
+        }
+      ],
+      "price": 40
+    },
+    {
+      "id": "the-all-day-slim-bottle-34-oz",
+      "title": "All Day Slim Bottle",
+      "color": "Rose Quartz Gloss",
+      "size": "34 OZ",
+      "swatches": [
+        {
+          "color": "Rose Quartz Gloss",
+          "image": "/media/6b7addc691dc7f943c79.png",
+          "price": 40
+        },
+        {
+          "color": "Twilight Gloss",
+          "image": "/media/a00f1584dd1dbb89991d.png",
+          "price": 40
+        },
+        {
+          "color": "Black Gloss",
+          "image": "/media/28ff24a377b55c01d4fe.png",
+          "price": 40
+        },
+        {
+          "color": "Cream Gloss",
+          "image": "/media/848f85b2697bd08fcc60.png",
+          "price": 40
+        },
+        {
+          "color": "Ash",
+          "image": "/media/a5413a299bf9bf65f2aa.png",
+          "price": 40
+        },
+        {
+          "color": "Mist",
+          "image": "/media/3f6410257c34654f0c08.png",
+          "price": 40
+        }
+      ],
+      "price": 40
+    },
+    {
+      "id": "quencher-protour-flipstraw-tumbler",
+      "title": "The Quencher® ProTour Flip Straw Tumbler",
+      "color": "Carbon Ripple",
+      "size": "40 OZ",
+      "swatches": [
+        {
+          "color": "Carbon Ripple",
+          "image": "/media/5d772c254cf3dc0211fc.png",
+          "price": 45
+        },
+        {
+          "color": "Pink Salt Ripple",
+          "image": "/media/1f701521a4ef21dc93ae.png",
+          "price": 45
+        },
+        {
+          "color": "Pale Earth Ripple",
+          "image": "/media/6c43330b974703c82b7b.png",
+          "price": 45
+        },
+        {
+          "color": "Rose Quartz",
+          "image": "/media/3210151f87455e56d3a4.png",
+          "price": 45
+        },
+        {
+          "color": "Blue Sky",
+          "image": "/media/5c6dfb1ce574bde06e95.png",
+          "price": 45
+        },
+        {
+          "color": "Chili Black",
+          "image": "/media/502f968d01b066d94f92.png",
+          "price": 45
+        },
+        {
+          "color": "Toast",
+          "image": "/media/84708a33f90fbbbf75e8.png",
+          "price": 45
+        },
+        {
+          "color": "Orange Sherbet",
+          "image": "/media/a5d8c3b847bdcea2a242.png",
+          "price": 45
+        },
+        {
+          "color": "Sahara",
+          "image": "/media/867cb1e015e5bd5f7934.png",
+          "price": 45
+        },
+        {
+          "color": "Cobalt",
+          "image": "/media/e418c61e82baa729da43.png",
+          "price": 45
+        },
+        {
+          "color": "Daffodil",
+          "image": "/media/2d1e002d02f63df73c9a.png",
+          "price": 45
+        },
+        {
+          "color": "Spring Green",
+          "image": "/media/110089fda3e965c3ef7a.png",
+          "price": 45
+        },
+        {
+          "color": "Soft Orchid",
+          "image": "/media/32b9c49c522020f79384.png",
+          "price": 45
+        },
+        {
+          "color": "Purple Dust",
+          "image": "/media/c8ba20083c3f206736b4.png",
+          "price": 45
+        },
+        {
+          "color": "Peach Rose",
+          "image": "/media/2da4b12848c2ac8ed1a1.png",
+          "price": 45
+        },
+        {
+          "color": "Chartreuse",
+          "image": "/media/c0c94ca874b84e2990b9.png",
+          "price": 45
+        },
+        {
+          "color": "Juniper",
+          "image": "/media/83c0104e7fbbd6dd22ef.png",
+          "price": 45
+        },
+        {
+          "color": "Dried Pine",
+          "image": "/media/4f68549f85725bef26b8.png",
+          "price": 45
+        },
+        {
+          "color": "Twilight",
+          "image": "/media/37c44d65b3658569e0d9.png",
+          "price": 45
+        },
+        {
+          "color": "Chalk",
+          "image": "/media/30602ebfc2ef96c35aae.png",
+          "price": 45
+        },
+        {
+          "color": "Cream",
+          "image": "/media/6a3a804750893ebb6079.png",
+          "price": 45
+        },
+        {
+          "color": "Frost",
+          "image": "/media/fe7d42b2b6c3542002de.png",
+          "price": 45
+        },
+        {
+          "color": "Black 2.0",
+          "image": "/media/18726abc65ec4e73f5ea.png",
+          "price": 45
+        },
+        {
+          "color": "Mocha Latte",
+          "image": "/media/87c2de3a48dbca20bb77.png",
+          "price": 45
+        },
+        {
+          "color": "Sunrise Spiral",
+          "image": "/media/dbbf1437e106451fb55d.png",
+          "price": 45
+        },
+        {
+          "color": "Dark Blossom",
+          "image": "/media/926b39cfeb3c75e343c3.png",
+          "price": 45
+        },
+        {
+          "color": "Coastal Teal",
+          "image": "/media/a7f6b255ed6d8d147c50.png",
+          "price": 45
+        },
+        {
+          "color": "Hot Pink",
+          "image": "/media/43d102db9944b35902ae.png",
+          "price": 45
+        },
+        {
+          "color": "Sage Grey",
+          "image": "/media/03fa012492ebcca10999.png",
+          "price": 18,
+          "compareAt": 45
+        },
+        {
+          "color": "Stainless Steel Ash",
+          "image": "/media/fc49de79c8e24d0e3478.png",
+          "price": 45
+        },
+        {
+          "color": "Dark Navy",
+          "image": "/media/0a96031a91d834ebe72f.png",
+          "price": 50
+        },
+        {
+          "color": "Ash",
+          "image": "/media/9e54e84c20a101cf6896.png",
+          "price": 45
+        },
+        {
+          "color": "Black Galactic",
+          "image": "/media/69d56cb92cbb67cf6588.png",
+          "price": 37.5,
+          "compareAt": 50
+        },
+        {
+          "color": "Sweet Cherry Love Bomb",
+          "image": "/media/9ee131ce9240b0b35e38.png",
+          "price": 45
+        },
+        {
+          "color": "Tart Berry Love Bomb",
+          "image": "/media/bcf06e6a9794d2739f2e.png",
+          "price": 45
+        }
+      ],
+      "price": 45
+    },
+    {
+      "id": "the-quencher-protour-flip-straw-tumbler-30-oz-83",
+      "title": "The Quencher® ProTour Flip Straw Tumbler",
+      "color": "Dried Pine",
+      "size": "30 OZ",
+      "swatches": [
+        {
+          "color": "Dried Pine",
+          "image": "/media/bfc7217135b4b6ab7d47.png",
+          "price": 40
+        },
+        {
+          "color": "Sea Glass Plume",
+          "image": "/media/15bc1f76cad693b49507.png",
+          "price": 40
+        },
+        {
+          "color": "Spring Green",
+          "image": "/media/89d85ecd960a97b62cf9.png",
+          "price": 40
+        },
+        {
+          "color": "Dark Blossom",
+          "image": "/media/f4d8eeb225f7b267c4ec.png",
+          "price": 40
+        },
+        {
+          "color": "Daffodil",
+          "image": "/media/377d6a33a50c90253ce7.jpg",
+          "price": 40
+        },
+        {
+          "color": "Sahara",
+          "image": "/media/c3cd536e2a07fda264a6.png",
+          "price": 40
+        },
+        {
+          "color": "Chili Black",
+          "image": "/media/5315bad9d82f115346b3.png",
+          "price": 40
+        },
+        {
+          "color": "Soft Orchid",
+          "image": "/media/2632fbe94b9726d3b6ce.png",
+          "price": 40
+        },
+        {
+          "color": "Peach Rose",
+          "image": "/media/7141c0a8e2baf46fbbcc.png",
+          "price": 40
+        },
+        {
+          "color": "Mocha Latte",
+          "image": "/media/a836c8fde05079b37fe1.png",
+          "price": 40
+        },
+        {
+          "color": "Twilight",
+          "image": "/media/3d5ecf0911f68c1f52d8.png",
+          "price": 40
+        },
+        {
+          "color": "Toast",
+          "image": "/media/bddf20f622dde32472d0.png",
+          "price": 40
+        },
+        {
+          "color": "Chalk",
+          "image": "/media/ac4ec21737fa68f7d158.png",
+          "price": 40
+        },
+        {
+          "color": "Cream",
+          "image": "/media/ea1841320d5bc9520cfc.png",
+          "price": 40
+        },
+        {
+          "color": "Frost",
+          "image": "/media/99255cc446511206eb3e.png",
+          "price": 40
+        },
+        {
+          "color": "Black 2.0",
+          "image": "/media/51f1192b19ff36237671.png",
+          "price": 40
+        },
+        {
+          "color": "Rose Quartz",
+          "image": "/media/6b1c114e4d986ab9413c.png",
+          "price": 40
+        },
+        {
+          "color": "Chartreuse",
+          "image": "/media/6f42ef8318b4dd299e88.png",
+          "price": 40
+        },
+        {
+          "color": "Cobalt",
+          "image": "/media/48069eb9f4e059817d01.png",
+          "price": 40
+        },
+        {
+          "color": "Sunrise Spiral",
+          "image": "/media/c2b440c9f1dbdb2d092a.png",
+          "price": 40
+        },
+        {
+          "color": "Orange Sherbet",
+          "image": "/media/c465b133bed522df5900.png",
+          "price": 40
+        },
+        {
+          "color": "Coastal Teal",
+          "image": "/media/04775006d2a2f62ba8e2.png",
+          "price": 40
+        },
+        {
+          "color": "Cashmere",
+          "image": "/media/ac9d8ee38a7a14c2182e.png",
+          "price": 40
+        },
+        {
+          "color": "Ash",
+          "image": "/media/5fd2306ff53879fe1f29.png",
+          "price": 40
+        },
+        {
+          "color": "Champagne",
+          "image": "/media/9f8c1283246089145aae.png",
+          "price": 30,
+          "compareAt": 40
+        },
+        {
+          "color": "Blue Dream",
+          "image": "/media/c74770670ca7b86a34bb.png",
+          "price": 30,
+          "compareAt": 40
+        },
+        {
+          "color": "Hot Pink",
+          "image": "/media/f5a0ec40e283eb825521.png",
+          "price": 40
+        },
+        {
+          "color": "Stainless Steel Ash",
+          "image": "/media/d6cd978feaac40dc68a4.png",
+          "price": 40
+        },
+        {
+          "color": "Dark Navy",
+          "image": "/media/15a10bbd5c0e7a322a3f.png",
+          "price": 40
+        },
+        {
+          "color": "Black Galactic",
+          "image": "/media/ca8e0a762644f1939f5b.png",
+          "price": 33.75,
+          "compareAt": 45
+        }
+      ],
+      "price": 40
+    },
+    {
+      "id": "the-quencher-protour-flip-straw-tumbler-20-oz-82",
+      "title": "The Quencher® ProTour Flip Straw Tumbler",
+      "color": "Sea Glass Aura",
+      "size": "20 OZ",
+      "swatches": [
+        {
+          "color": "Sea Glass Aura",
+          "image": "/media/98a52d069c9926b48917.png",
+          "price": 35
+        },
+        {
+          "color": "Cobalt",
+          "image": "/media/96c56a9b710e1cdf6d61.png",
+          "price": 35
+        },
+        {
+          "color": "Daffodil",
+          "image": "/media/bf60f39f5ce999b7633a.png",
+          "price": 35
+        },
+        {
+          "color": "Spring Green",
+          "image": "/media/97fc5629beca6db5efad.png",
+          "price": 35
+        },
+        {
+          "color": "Soft Orchid",
+          "image": "/media/97cfe83ce975cde856b7.png",
+          "price": 35
+        },
+        {
+          "color": "Peach Rose",
+          "image": "/media/103363702263a157d45e.png",
+          "price": 14,
+          "compareAt": 35
+        },
+        {
+          "color": "Dark Blossom",
+          "image": "/media/fcafdbbec3767ec5bd75.png",
+          "price": 35
+        },
+        {
+          "color": "Frost Fade",
+          "image": "/media/547c4dad6e3ad19bf19a.png",
+          "price": 30
+        },
+        {
+          "color": "Sunrise Spiral",
+          "image": "/media/460937d494bd70813cfb.png",
+          "price": 35
+        },
+        {
+          "color": "Blue Sky",
+          "image": "/media/80bdaf0a400845407fef.png",
+          "price": 35
+        },
+        {
+          "color": "Chartreuse",
+          "image": "/media/3d7f4ff506bcf11c8c43.png",
+          "price": 35
+        },
+        {
+          "color": "Dried Pine",
+          "image": "/media/b4cabb34646eedab426b.png",
+          "price": 35
+        },
+        {
+          "color": "Cream",
+          "image": "/media/ff708067bf08639622fe.png",
+          "price": 35
+        },
+        {
+          "color": "Frost",
+          "image": "/media/409ba676d05b69f3aca9.png",
+          "price": 35
+        },
+        {
+          "color": "Rose Quartz",
+          "image": "/media/2f36dc83850e7f533b65.png",
+          "price": 35
+        },
+        {
+          "color": "Black 2.0",
+          "image": "/media/de603212fa29ef917e3b.png",
+          "price": 35
+        },
+        {
+          "color": "Blue Dream",
+          "image": "/media/eb8bba216797f7b3aae5.png",
+          "price": 26.25,
+          "compareAt": 35
+        },
+        {
+          "color": "Champagne",
+          "image": "/media/e6bda6f92db76ab6531b.png",
+          "price": 26.25,
+          "compareAt": 35
+        },
+        {
+          "color": "Dark Navy",
+          "image": "/media/7780df7957d680172cf2.png",
+          "price": 35
+        },
+        {
+          "color": "Hot Pink",
+          "image": "/media/b5bb48b1a4c307a31f70.png",
+          "price": 26.25,
+          "compareAt": 35
+        },
+        {
+          "color": "Chili Black",
+          "image": "/media/d6db38bb4207b261fddb.png",
+          "price": 35
+        }
+      ],
+      "price": 35
+    },
+    {
+      "id": "the-quencher-protour-flip-straw-tumbler-14-oz",
+      "title": "The Quencher® ProTour Flip Straw Tumbler",
+      "color": "Chartreuse",
+      "size": "14 OZ",
+      "swatches": [
+        {
+          "color": "Chartreuse",
+          "image": "/media/48e4da1ee8e0c527c604.png",
+          "price": 25
+        },
+        {
+          "color": "Blue Sky",
+          "image": "/media/a4dc769c4e0213cb94c0.png",
+          "price": 25
+        },
+        {
+          "color": "Black 2.0",
+          "image": "/media/ecdc61f9f172183104eb.png",
+          "price": 25
+        },
+        {
+          "color": "Rose Quartz",
+          "image": "/media/1320669eec1e17791e0e.png",
+          "price": 25
+        },
+        {
+          "color": "Chalk",
+          "image": "/media/d2a51f2b827f294402ea.png",
+          "price": 25
+        },
+        {
+          "color": "Cobalt",
+          "image": "/media/9e7d18d16577ff7fa524.png",
+          "price": 25
+        },
+        {
+          "color": "Daffodil",
+          "image": "/media/e7764a68134835b8a5f7.png",
+          "price": 25
+        },
+        {
+          "color": "Spring Green",
+          "image": "/media/1d20c3845557cf6dd497.png",
+          "price": 25
+        },
+        {
+          "color": "Soft Orchid",
+          "image": "/media/7f18a96808b38b64140e.png",
+          "price": 25
+        },
+        {
+          "color": "Peach Rose",
+          "image": "/media/e1e507c92a0b1350a1cc.png",
+          "price": 25
+        },
+        {
+          "color": "Dark Blossom",
+          "image": "/media/da2d465028f28dcb66b0.png",
+          "price": 25
+        }
+      ],
+      "price": 25
+    }
+  ],
+  "services": [
+    {
+      "image": "/media/5cb1445cdd3ec8dff966.png",
+      "title": "Expedited Shipping",
+      "copy": "Order with expedited shipping by 12/21 to get gifts in time."
+    },
+    {
+      "image": "/media/47468711959f49bcbefd.png",
+      "title": "Easy Returns",
+      "copy": "Hassle-free returns. We’ll provide the label."
+    },
+    {
+      "image": "/media/d73817e27fc610a8c458.png",
+      "title": "Free Shipping",
+      "copy": "Free standard shipping on all orders over $50."
+    }
+  ],
+  "ticker": "/media/d81defbe5b76a64f185f.png",
+  "promos": [
+    {
+      "title": "Holiday Collection",
+      "to": "/collections/holiday-collection"
+    },
+    {
+      "title": "Buy with Prime",
+      "to": "/collections/buy-with-prime"
+    },
+    {
+      "title": "Gifts for Her",
+      "to": "/collections/gifts-for-her"
+    },
+    {
+      "title": "Gifts for Him",
+      "to": "/collections/gifts-for-him"
+    },
+    {
+      "title": "New Arrivals",
+      "to": "/collections/new-arrivals"
+    }
+  ]
+}
