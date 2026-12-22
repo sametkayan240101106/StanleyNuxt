@@ -27,7 +27,7 @@ onMounted(() => {
           @load="loaded = true"
           :src="banner.small"
           alt=""
-          :loading="first ? 'eager' : 'lazy'"
+          loading="eager"
       /></picture>
     </NuxtLink>
     <div class="homepage-hero-copy">

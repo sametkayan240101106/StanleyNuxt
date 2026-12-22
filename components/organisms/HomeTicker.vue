@@ -16,9 +16,9 @@ const paused = ref(false);
           class="home-ticker-copy"
           :aria-hidden="n !== 1"
         >
-          <span>Now Available: Expedited Shipping</span
-          ><img :src="image" alt="Stanley" /><span>Gifts for All</span
-          ><img :src="image" alt="" />
+          <span class="ticker-small">Now Available: Expedited Shipping</span>
+          <span class="ticker-large">Gifts for All</span>
+          <img :src="image" alt="Stanley" />
         </div>
       </div>
     </div>
@@ -27,7 +27,7 @@ const paused = ref(false);
       :aria-label="paused ? 'Play Announcement' : 'Pause Announcement'"
       @click="paused = !paused"
     >
-      {{ paused ? "▶" : "Ⅱ" }}
+      <StoreIcon :name="paused ? 'play' : 'pause'" />
     </button>
   </section>
 </template>

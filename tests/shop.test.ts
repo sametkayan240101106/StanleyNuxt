@@ -81,3 +81,48 @@ test("form validation", () => {
   expect(v.payment(false, "approve")).toBeTruthy();
   expect(v.payment(true, "approve")).toBe("");
 });
+test("home campaigns and variant previews refer to local files and catalog products", async () => {
+  const response = await fetch(base + "/home");
+  const home: import("../types").Home = await response.json();
+  const layout = home.layout;
+  expect(layout).toBeDefined();
+  if (!layout) throw Error("Home layout missing");
+  expect(layout.heroes).toHaveLength(3);
+  expect(layout.teasers.map((t) => t.items.length)).toEqual([3, 4]);
+  expect(layout.lifestyle).toHaveLength(2);
+  expect(layout.cards).toHaveLength(12);
+  expect(layout.services).toHaveLength(3);
+  const photos = [
+    ...layout.heroes.flatMap((h) => [h.wide, h.small, h.logo].filter(Boolean)),
+    ...layout.teasers.flatMap((t) => t.items.map((i) => i.image)),
+    ...layout.lifestyle.map((i) => i.image),
+    ...layout.services.map((i) => i.image),
+    layout.ticker,
+    ...layout.cards.flatMap((card) =>
+      card.swatches.flatMap((v) => [
+        v.image,
+        ...(v.swatchImage ? [v.swatchImage] : []),
+      ]),
+    ),
+  ];
+  expect(photos.every((path) => existsSync("public" + path))).toBe(true);
+  expect(layout.cards.reduce((n, card) => n + card.swatches.length, 0)).toBe(
+    159,
+  );
+  for (const card of layout.cards) {
+    const p: Product | undefined = products.find(
+      (product) => product.id === card.id,
+    );
+    expect(p).toBeDefined();
+    expect(
+      card.swatches.every((v) =>
+        p?.variants?.some(
+          (color) => color.color === v.color && color.image === v.image,
+        ),
+      ),
+    ).toBe(true);
+    expect(new Set(card.swatches.map((v) => v.color)).size).toBe(
+      card.swatches.length,
+    );
+  }
+});

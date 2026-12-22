@@ -29,6 +29,11 @@
             {
               "title": "Customize",
               "to": "/collections/stanley-create-custom"
+            },
+            {
+              "title": "Buy with Prime",
+              "to": "/collections/buy-with-prime",
+              "icon": "/media/21a75d716bfa85919abd.svg"
             }
           ]
         },
@@ -83,43 +88,53 @@
           "links": [
             {
               "title": "Pink",
-              "to": "/collections/pink"
+              "to": "/collections/pink",
+              "color": "#f5c2cb"
             },
             {
               "title": "Black",
-              "to": "/collections/black"
+              "to": "/collections/black",
+              "color": "#000000"
             },
             {
               "title": "Blue",
-              "to": "/collections/blue"
+              "to": "/collections/blue",
+              "color": "#255acc"
             },
             {
               "title": "Grey",
-              "to": "/collections/grey"
+              "to": "/collections/grey",
+              "color": "#808080"
             },
             {
               "title": "Green",
-              "to": "/collections/green"
+              "to": "/collections/green",
+              "color": "#4ca74c"
             },
             {
               "title": "White",
-              "to": "/collections/white"
+              "to": "/collections/white",
+              "color": "#ffffff"
             },
             {
               "title": "Red",
-              "to": "/collections/red"
+              "to": "/collections/red",
+              "color": "#e23b30"
             },
             {
               "title": "Purple",
-              "to": "/collections/purple"
+              "to": "/collections/purple",
+              "color": "#9a52c8"
             },
             {
               "title": "Yellow",
-              "to": "/collections/yellow"
+              "to": "/collections/yellow",
+              "color": "#ffe500"
             },
             {
               "title": "Brown",
-              "to": "/collections/brown"
+              "to": "/collections/brown",
+              "color": "#9a5631"
             }
           ]
         },
@@ -203,7 +218,8 @@
         {
           "image": "/media/1cc5b2ee6b432da602b8.jpg",
           "to": "/collections/leakproof-water-bottles",
-          "title": ""
+          "title": "Fill, toss, go",
+          "copy": "Leakproof tumblers and bottles. No spills. No kidding."
         }
       ]
     },
@@ -227,7 +243,7 @@
             },
             {
               "title": "Dark Navy",
-              "to": "/search"
+              "to": "/search?q=Dark%20Navy"
             },
             {
               "title": "Trending on TikTok",
@@ -240,22 +256,26 @@
         {
           "image": "/media/b9f0d90bb380b6021acb.jpg",
           "to": "/collections/last-call",
-          "title": ""
+          "title": "Save up to 60% off select products",
+          "copy": "While supplies last."
         },
         {
           "image": "/media/2f9601f4c400b6390a6a.jpg",
           "to": "/collections/stanley-1913-x-farm-rio-collab",
-          "title": ""
+          "title": "Warm wishes, from Rio",
+          "copy": "The new Stanley 1913 | FARM Rio collection is here."
         },
         {
           "image": "/media/10652c7b43befd1e9e6c.jpg",
           "to": "/collections/holiday-collection",
-          "title": ""
+          "title": "New colors. Instant cheer.",
+          "copy": "The Holiday Collection"
         },
         {
           "image": "/media/4891517b9ad04535f6a7.jpg",
           "to": "/collections/stocking-stuffers",
-          "title": ""
+          "title": "Small gifts. Big Reactions.",
+          "copy": "Up your stocking stuffer game."
         }
       ]
     }

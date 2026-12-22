@@ -6,16 +6,28 @@ const props = defineProps<{
   count: number;
 }>();
 const track = ref<HTMLElement>();
-const active = ref(0);
-const last = ref(0);
+const active = ref(0),
+  last = ref(0),
+  pending = ref<number | null>(null);
+const dragging = ref(false);
 let resize: ResizeObserver | undefined;
+let settleTimer: ReturnType<typeof setTimeout> | undefined;
+let startX = 0,
+  startScroll = 0,
+  pointer: number | null = null,
+  preventClick = false;
+const dotIndices = computed(() => {
+  const first = Math.max(0, Math.min(active.value - 2, last.value - 4));
+  return Array.from(
+    { length: Math.min(5, last.value + 1) },
+    (_, i) => first + i,
+  );
+});
 function positions() {
   const element = track.value;
-  if (!element) return [];
-  const max = element.scrollWidth - element.clientWidth;
-  const first = element.firstElementChild;
-  if (!first) return [];
-  const origin = (first as HTMLElement).offsetLeft;
+  if (!element || !element.firstElementChild) return [];
+  const max = Math.max(0, element.scrollWidth - element.clientWidth);
+  const origin = (element.firstElementChild as HTMLElement).offsetLeft;
   const all = [
     ...new Set(
       Array.from(element.children).map((child) =>
@@ -43,53 +55,106 @@ function positions() {
     ]),
   ];
 }
-function update() {
-  const element = track.value;
-  if (!element) return;
-  const stops = positions();
-  last.value = Math.max(0, stops.length - 1);
-  active.value = stops.reduce(
+function nearest(stops: number[], scrollLeft: number) {
+  return stops.reduce(
     (closest, position, index) =>
-      Math.abs(position - element.scrollLeft) <
-      Math.abs(stops[closest] - element.scrollLeft)
+      Math.abs(position - scrollLeft) < Math.abs(stops[closest] - scrollLeft)
         ? index
         : closest,
     0,
   );
 }
+function update() {
+  const el = track.value;
+  if (!el) return;
+  const stops = positions();
+  last.value = Math.max(0, stops.length - 1);
+  if (pending.value === null) active.value = nearest(stops, el.scrollLeft);
+}
+function settled() {
+  pending.value = null;
+  update();
+}
+function onScroll() {
+  update();
+  clearTimeout(settleTimer);
+  settleTimer = setTimeout(settled, 140);
+}
 function go(index: number) {
-  const element = track.value,
+  const el = track.value,
     stops = positions();
-  if (!element || !stops.length) return;
+  if (!el || !stops.length) return;
   const target = Math.min(stops.length - 1, Math.max(0, index));
+  pending.value = target;
   active.value = target;
-  element.scrollTo({
+  el.scrollTo({
     left: stops[target],
     behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
       ? "instant"
       : "smooth",
   });
+  clearTimeout(settleTimer);
+  settleTimer = setTimeout(settled, 500);
 }
 function step(direction: number) {
-  const element = track.value,
-    stops = positions();
-  if (!element || !stops.length) return;
-  const nearest = stops.reduce(
-    (closest, p, i) =>
-      Math.abs(p - element.scrollLeft) <
-      Math.abs(stops[closest] - element.scrollLeft)
-        ? i
-        : closest,
-    0,
-  );
-  go(nearest + direction);
+  go((pending.value ?? active.value) + direction);
+}
+function startDrag(event: PointerEvent) {
+  const el = track.value;
+  if (!dragging.value) preventClick = false;
+  if (
+    !el ||
+    event.pointerType !== "mouse" ||
+    event.button !== 0 ||
+    (event.target as HTMLElement).closest("button,.gift-color-track")
+  )
+    return;
+  pointer = event.pointerId;
+  startX = event.clientX;
+  startScroll = el.scrollLeft;
+}
+function moveDrag(event: PointerEvent) {
+  const el = track.value;
+  if (pointer !== event.pointerId || !el) return;
+  const delta = event.clientX - startX;
+  if (!dragging.value && Math.abs(delta) < 7) return;
+  if (!dragging.value) {
+    dragging.value = true;
+    pending.value = null;
+    el.setPointerCapture(event.pointerId);
+  }
+  event.preventDefault();
+  el.scrollLeft = startScroll - delta;
+}
+function stopDrag(event: PointerEvent) {
+  if (pointer !== event.pointerId) return;
+  pointer = null;
+  if (!dragging.value) return;
+  const el = track.value;
+  dragging.value = false;
+  preventClick = true;
+  if (el?.hasPointerCapture(event.pointerId))
+    el.releasePointerCapture(event.pointerId);
+  if (el) go(nearest(positions(), el.scrollLeft));
+}
+function blockDraggedClick(event: MouseEvent) {
+  if (!preventClick) return;
+  preventClick = false;
+  event.preventDefault();
+  event.stopPropagation();
 }
 onMounted(() => {
   update();
-  resize = new ResizeObserver(update);
+  resize = new ResizeObserver(() => {
+    pending.value = null;
+    update();
+  });
   if (track.value) resize.observe(track.value);
 });
-onBeforeUnmount(() => resize?.disconnect());
+onBeforeUnmount(() => {
+  resize?.disconnect();
+  clearTimeout(settleTimer);
+});
 </script>
 <template>
   <section
@@ -109,7 +174,7 @@ onBeforeUnmount(() => resize?.disconnect());
           :disabled="active === 0"
           @click="step(-1)"
         >
-          ←
+          <StoreIcon name="arrow-left" />
         </button>
         <button
           type="button"
@@ -117,7 +182,7 @@ onBeforeUnmount(() => resize?.disconnect());
           :disabled="active === last"
           @click="step(1)"
         >
-          →
+          <StoreIcon name="arrow-right" />
         </button>
       </div>
     </div>
@@ -125,10 +190,19 @@ onBeforeUnmount(() => resize?.disconnect());
       <div
         ref="track"
         class="hc-track"
+        :class="{ dragging }"
         tabindex="0"
-        @scroll.passive="update"
+        @scroll.passive="onScroll"
+        @scrollend="settled"
         @keydown.left.self.prevent="step(-1)"
         @keydown.right.self.prevent="step(1)"
+        @pointerdown="startDrag"
+        @pointermove="moveDrag"
+        @pointerup="stopDrag"
+        @pointercancel="stopDrag"
+        @pointerleave="!dragging && (pointer = null)"
+        @dragstart.prevent
+        @click.capture="blockDraggedClick"
       >
         <slot />
       </div>
@@ -143,13 +217,13 @@ onBeforeUnmount(() => resize?.disconnect());
           aria-label="Carousel pages"
         >
           <button
-            v-for="n in last + 1"
+            v-for="n in dotIndices"
             :key="n"
             type="button"
-            :class="{ active: active === n - 1 }"
-            :aria-label="'Go to slide ' + n"
-            :aria-current="active === n - 1 ? 'true' : undefined"
-            @click="go(n - 1)"
+            :class="{ active: active === n, near: Math.abs(active - n) === 1 }"
+            :aria-label="'Go to slide ' + (n + 1)"
+            :aria-current="active === n ? 'true' : undefined"
+            @click="go(n)"
           />
         </div>
         <div class="hc-controls">
@@ -159,7 +233,7 @@ onBeforeUnmount(() => resize?.disconnect());
             :disabled="active === 0"
             @click="step(-1)"
           >
-            ←
+            <StoreIcon name="arrow-left" />
           </button>
           <button
             type="button"
@@ -167,7 +241,7 @@ onBeforeUnmount(() => resize?.disconnect());
             :disabled="active === last"
             @click="step(1)"
           >
-            →
+            <StoreIcon name="arrow-right" />
           </button>
         </div>
       </div>

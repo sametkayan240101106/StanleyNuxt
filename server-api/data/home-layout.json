@@ -98,25 +98,30 @@
           "color": "Shadow Green Night Sky",
           "image": "/media/bfc543171f56891117e3.png",
           "price": 27,
-          "compareAt": 45
+          "compareAt": 45,
+          "available": true,
+          "badge": "Limited Edition"
         },
         {
           "color": "Soft Pink Night Sky",
           "image": "/media/95f0f8165f9c5cd9ab51.png",
           "price": 27,
-          "compareAt": 45
+          "compareAt": 45,
+          "available": true
         },
         {
           "color": "Popsicle Plaid",
           "image": "/media/a9feb527c0d078a4edb0.png",
           "price": 27,
-          "compareAt": 45
+          "compareAt": 45,
+          "available": true
         },
         {
           "color": "Rouge Holiday Stripe",
           "image": "/media/6d6fdef2956269c59128.png",
           "price": 27,
-          "compareAt": 45
+          "compareAt": 45,
+          "available": true
         }
       ],
       "price": 27,
@@ -132,43 +137,50 @@
           "color": "Fig Pinstripe",
           "image": "/media/6b39eea436ecf4d04ae8.png",
           "price": 27,
-          "compareAt": 45
+          "compareAt": 45,
+          "available": true
         },
         {
           "color": "Blossom Gloss",
           "image": "/media/9687aa86a8d255f852f4.png",
           "price": 27,
-          "compareAt": 45
+          "compareAt": 45,
+          "available": false
         },
         {
           "color": "Bedrock Gloss",
           "image": "/media/9f40f7fd34e0b5c206b8.png",
           "price": 27,
-          "compareAt": 45
+          "compareAt": 45,
+          "available": false
         },
         {
           "color": "Fig Gloss",
           "image": "/media/d266046059d3e1d1a264.png",
           "price": 27,
-          "compareAt": 45
+          "compareAt": 45,
+          "available": false
         },
         {
           "color": "Blossom Plaid",
           "image": "/media/9bba463d94146b15564a.png",
           "price": 27,
-          "compareAt": 45
+          "compareAt": 45,
+          "available": false
         },
         {
           "color": "Moab Pinstripe",
           "image": "/media/811b2263843376d035e7.png",
           "price": 27,
-          "compareAt": 45
+          "compareAt": 45,
+          "available": true
         },
         {
           "color": "Peat Moss Plaid",
           "image": "/media/4fcaeb5ae068de77de2a.png",
           "price": 27,
-          "compareAt": 45
+          "compareAt": 45,
+          "available": false
         }
       ],
       "price": 27,
@@ -184,31 +196,37 @@
           "color": "Salt Ribbon",
           "image": "/media/497ef185fe348d59523e.png",
           "price": 27,
-          "compareAt": 45
+          "compareAt": 45,
+          "available": true,
+          "badge": "Limited Edition"
         },
         {
           "color": "Shadow Green Ribbon",
           "image": "/media/893602ce566250d13085.png",
           "price": 30,
-          "compareAt": 50
+          "compareAt": 50,
+          "available": true
         },
         {
           "color": "Soft Pink Ribbon",
           "image": "/media/70ec653bba4e3a028520.png",
           "price": 30,
-          "compareAt": 50
+          "compareAt": 50,
+          "available": true
         },
         {
           "color": "Shadow Green Plaid",
           "image": "/media/a49873125b4b5af2b97d.png",
           "price": 27,
-          "compareAt": 45
+          "compareAt": 45,
+          "available": true
         },
         {
           "color": "Shadow Green Bows",
           "image": "/media/0cf4950a201eae87a319.png",
           "price": 27,
-          "compareAt": 45
+          "compareAt": 45,
+          "available": true
         }
       ],
       "price": 27,
@@ -223,37 +241,45 @@
         {
           "color": "Daffodil",
           "image": "/media/0cb466d6e8d7cb94cbbe.png",
-          "price": 25
+          "price": 25,
+          "available": true
         },
         {
           "color": "Spring Green",
           "image": "/media/ba894e765c74a08e19d8.png",
-          "price": 25
+          "price": 25,
+          "available": false
         },
         {
           "color": "Soft Orchid",
           "image": "/media/9d0bffafab1e3bc2f61f.png",
-          "price": 25
+          "price": 25,
+          "swatchColor": "#ecc8ea",
+          "available": true
         },
         {
           "color": "Black 2.0",
           "image": "/media/72080aaa9100b689f967.png",
-          "price": 25
+          "price": 25,
+          "available": false
         },
         {
           "color": "Rose Quartz",
           "image": "/media/b83fcd3184a3858cfaa3.png",
-          "price": 25
+          "price": 25,
+          "available": false
         },
         {
           "color": "Frost",
           "image": "/media/20c01552776d3c206044.png",
-          "price": 25
+          "price": 25,
+          "available": false
         },
         {
           "color": "Blue Sky",
           "image": "/media/25d4dbe244e928685848.png",
-          "price": 25
+          "price": 25,
+          "available": false
         }
       ],
       "price": 25
@@ -267,18 +293,22 @@
         {
           "color": "Salt Shimmer",
           "image": "/media/d35d9ea7d04806ec87e6.png",
-          "price": 40
+          "price": 40,
+          "available": true,
+          "badge": "New"
         },
         {
           "color": "Beetroot Shimmer",
           "image": "/media/681c5be0ab3a1d92adb3.png",
-          "price": 40
+          "price": 40,
+          "available": true
         },
         {
           "color": "Soft orchid",
           "image": "/media/d60a07b54030d351ac0c.png",
           "price": 17.5,
-          "compareAt": 35
+          "compareAt": 35,
+          "available": false
         },
         {
           "color": "Purple Dust",
@@ -289,65 +319,78 @@
         {
           "color": "Coastal Teal",
           "image": "/media/646fb85464bf380d145f.png",
-          "price": 35
+          "price": 35,
+          "available": true
         },
         {
           "color": "Peach Rose",
           "image": "/media/a047cbd673fea9f4e7a4.png",
-          "price": 35
+          "price": 35,
+          "swatchColor": "#efbeb9",
+          "available": true
         },
         {
           "color": "Blue Sky",
           "image": "/media/3ea3b7db66bd107e209f.png",
           "price": 17.5,
-          "compareAt": 35
+          "compareAt": 35,
+          "available": false
         },
         {
           "color": "Daffodil",
           "image": "/media/ef207fb22ea2092772fa.png",
           "price": 17.5,
-          "compareAt": 35
+          "compareAt": 35,
+          "available": true
         },
         {
           "color": "Spring Green",
           "image": "/media/74b4db6936e7ffffad3a.png",
           "price": 17.5,
-          "compareAt": 35
+          "compareAt": 35,
+          "available": true
         },
         {
           "color": "Cream 2.0",
           "image": "/media/5d1b4c48a1c12b4658bf.png",
           "price": 17.5,
-          "compareAt": 35
+          "compareAt": 35,
+          "swatchColor": "#EEEADB",
+          "available": false
         },
         {
           "color": "Black 2.0",
           "image": "/media/3f74055a31963b2e145c.png",
           "price": 17.5,
-          "compareAt": 35
+          "compareAt": 35,
+          "available": true
         },
         {
           "color": "Rose Quartz 2.0",
           "image": "/media/9f5e377ac33441878f76.png",
           "price": 17.5,
-          "compareAt": 35
+          "compareAt": 35,
+          "available": false
         },
         {
           "color": "Ash",
           "image": "/media/ce2e1626f75d16c03ad6.png",
-          "price": 35
+          "price": 35,
+          "available": true
         },
         {
           "color": "Frost",
           "image": "/media/9f39acb279e5ed0e14cd.png",
           "price": 17.5,
-          "compareAt": 35
+          "compareAt": 35,
+          "available": true
         },
         {
           "color": "Pink Starry Stripes",
           "image": "/media/bc6d28fbdf6af5deb56b.png",
           "price": 16,
-          "compareAt": 40
+          "compareAt": 40,
+          "available": false
         }
       ],
       "price": 40
@@ -361,22 +404,27 @@
         {
           "color": "Black 2.0",
           "image": "/media/be3973ea00addb21b3b8.png",
-          "price": 26
+          "price": 26,
+          "available": true
         },
         {
           "color": "Hammertone Frost",
           "image": "/media/6222eb6be6c71751f65e.png",
-          "price": 26
+          "price": 26,
+          "available": true
         },
         {
           "color": "Hammertone Black",
           "image": "/media/ef2aecfef97b7caa7a54.png",
-          "price": 26
+          "price": 26,
+          "swatchColor": "#1b1917",
+          "available": false
         },
         {
           "color": "Dried Pine",
           "image": "/media/ad71c3e86785e6a9d1e3.png",
-          "price": 26
+          "price": 26,
+          "available": false
         }
       ],
       "price": 26
@@ -390,74 +438,93 @@
         {
           "color": "Black Geode",
           "image": "/media/df218d544a6c9d376e26.png",
-          "price": 40
+          "price": 40,
+          "available": true,
+          "badge": "New"
         },
         {
           "color": "Twilight Gloss",
           "image": "/media/6367f78e610072407069.png",
-          "price": 30
+          "price": 30,
+          "swatchColor": "#4A4F59",
+          "available": false
         },
         {
           "color": "Daffodil Gloss",
           "image": "/media/941419a0d56fabb20263.png",
-          "price": 30
+          "price": 30,
+          "available": true
         },
         {
           "color": "Spring Green Gloss",
           "image": "/media/532107c04f85993ee9a0.png",
-          "price": 30
+          "price": 30,
+          "available": true
         },
         {
           "color": "Soft Orchid Gloss",
           "image": "/media/bbe448e1e8e112ec2fd4.png",
-          "price": 30
+          "price": 30,
+          "available": true
         },
         {
           "color": "Blue Sky Gloss",
           "image": "/media/78cce218dcb4a3bccf08.png",
-          "price": 30
+          "price": 30,
+          "available": true
         },
         {
           "color": "Dried Pine",
           "image": "/media/0cf5bc652e3a8beb135c.png",
-          "price": 30
+          "price": 30,
+          "swatchColor": "#5B624C",
+          "available": false
         },
         {
           "color": "Toast",
           "image": "/media/9a41d66747071ed0b7c3.png",
-          "price": 30
+          "price": 30,
+          "swatchColor": "#A87452",
+          "available": false
         },
         {
           "color": "Black Gloss",
           "image": "/media/2000626efbcb9a31ae7b.png",
-          "price": 30
+          "price": 30,
+          "swatchColor": "#040202",
+          "available": true
         },
         {
           "color": "Cream",
           "image": "/media/2cbfa75265765de6473e.png",
-          "price": 30
+          "price": 30,
+          "available": true
         },
         {
           "color": "Ash",
           "image": "/media/39f32878775cc7b2dade.png",
-          "price": 30
+          "price": 30,
+          "available": true
         },
         {
           "color": "Rose Quartz",
           "image": "/media/8789abdb72e8d20a5098.png",
-          "price": 30
+          "price": 30,
+          "available": true
         },
         {
           "color": "Blue Dream Gloss",
           "image": "/media/7ce206e80f1491316c66.png",
           "price": 22.5,
-          "compareAt": 30
+          "compareAt": 30,
+          "available": false
         },
         {
           "color": "Champagne Gloss",
           "image": "/media/4bac52556222eb1e69bf.png",
           "price": 22.5,
-          "compareAt": 30
+          "compareAt": 30,
+          "available": true
         }
       ],
       "price": 40
@@ -471,27 +538,34 @@
         {
           "color": "Rose Quartz Gloss",
           "image": "/media/6b7addc691dc7f943c79.png",
-          "price": 40
+          "price": 40,
+          "available": true
         },
         {
           "color": "Twilight Gloss",
           "image": "/media/a00f1584dd1dbb89991d.png",
-          "price": 40
+          "price": 40,
+          "swatchColor": "#4A4F59",
+          "available": true
         },
         {
           "color": "Black Gloss",
           "image": "/media/28ff24a377b55c01d4fe.png",
-          "price": 40
+          "price": 40,
+          "swatchColor": "#040202",
+          "available": true
         },
         {
           "color": "Cream Gloss",
           "image": "/media/848f85b2697bd08fcc60.png",
-          "price": 40
+          "price": 40,
+          "available": true
         },
         {
           "color": "Ash",
           "image": "/media/a5413a299bf9bf65f2aa.png",
-          "price": 40
+          "price": 40,
+          "available": true
         },
         {
           "color": "Mist",
@@ -510,67 +584,83 @@
         {
           "color": "Carbon Ripple",
           "image": "/media/5d772c254cf3dc0211fc.png",
-          "price": 45
+          "price": 45,
+          "available": true,
+          "badge": "New"
         },
         {
           "color": "Pink Salt Ripple",
           "image": "/media/1f701521a4ef21dc93ae.png",
-          "price": 45
+          "price": 45,
+          "available": true
         },
         {
           "color": "Pale Earth Ripple",
           "image": "/media/6c43330b974703c82b7b.png",
-          "price": 45
+          "price": 45,
+          "available": true
         },
         {
           "color": "Rose Quartz",
           "image": "/media/3210151f87455e56d3a4.png",
-          "price": 45
+          "price": 45,
+          "available": true
         },
         {
           "color": "Blue Sky",
           "image": "/media/5c6dfb1ce574bde06e95.png",
-          "price": 45
+          "price": 45,
+          "available": true
         },
         {
           "color": "Chili Black",
           "image": "/media/502f968d01b066d94f92.png",
-          "price": 45
+          "price": 45,
+          "available": true
         },
         {
           "color": "Toast",
           "image": "/media/84708a33f90fbbbf75e8.png",
-          "price": 45
+          "price": 45,
+          "swatchColor": "#A87452",
+          "available": true
         },
         {
           "color": "Orange Sherbet",
           "image": "/media/a5d8c3b847bdcea2a242.png",
-          "price": 45
+          "price": 45,
+          "available": true
         },
         {
           "color": "Sahara",
           "image": "/media/867cb1e015e5bd5f7934.png",
-          "price": 45
+          "price": 45,
+          "available": true
         },
         {
           "color": "Cobalt",
           "image": "/media/e418c61e82baa729da43.png",
-          "price": 45
+          "price": 45,
+          "available": false
         },
         {
           "color": "Daffodil",
           "image": "/media/2d1e002d02f63df73c9a.png",
-          "price": 45
+          "price": 45,
+          "available": true
         },
         {
           "color": "Spring Green",
           "image": "/media/110089fda3e965c3ef7a.png",
-          "price": 45
+          "price": 45,
+          "available": false
         },
         {
           "color": "Soft Orchid",
           "image": "/media/32b9c49c522020f79384.png",
-          "price": 45
+          "price": 45,
+          "swatchColor": "#ecc8ea",
+          "available": true
         },
         {
           "color": "Purple Dust",
@@ -580,62 +670,81 @@
         {
           "color": "Peach Rose",
           "image": "/media/2da4b12848c2ac8ed1a1.png",
-          "price": 45
+          "price": 45,
+          "swatchColor": "#efbeb9",
+          "available": true
         },
         {
           "color": "Chartreuse",
           "image": "/media/c0c94ca874b84e2990b9.png",
-          "price": 45
+          "price": 45,
+          "available": true
         },
         {
           "color": "Juniper",
           "image": "/media/83c0104e7fbbd6dd22ef.png",
-          "price": 45
+          "price": 45,
+          "swatchColor": "#b4ba9e",
+          "available": false
         },
         {
           "color": "Dried Pine",
           "image": "/media/4f68549f85725bef26b8.png",
-          "price": 45
+          "price": 45,
+          "swatchColor": "#5B624C",
+          "available": true
         },
         {
           "color": "Twilight",
           "image": "/media/37c44d65b3658569e0d9.png",
-          "price": 45
+          "price": 45,
+          "swatchColor": "#4A4F59",
+          "available": true
         },
         {
           "color": "Chalk",
           "image": "/media/30602ebfc2ef96c35aae.png",
-          "price": 45
+          "price": 45,
+          "available": true
         },
         {
           "color": "Cream",
           "image": "/media/6a3a804750893ebb6079.png",
-          "price": 45
+          "price": 45,
+          "swatchColor": "#EEEADB",
+          "available": true
         },
         {
           "color": "Frost",
           "image": "/media/fe7d42b2b6c3542002de.png",
-          "price": 45
+          "price": 45,
+          "available": true
         },
         {
           "color": "Black 2.0",
           "image": "/media/18726abc65ec4e73f5ea.png",
-          "price": 45
+          "price": 45,
+          "available": true
         },
         {
           "color": "Mocha Latte",
           "image": "/media/87c2de3a48dbca20bb77.png",
-          "price": 45
+          "price": 45,
+          "swatchColor": "#a47864",
+          "available": true
         },
         {
           "color": "Sunrise Spiral",
           "image": "/media/dbbf1437e106451fb55d.png",
-          "price": 45
+          "price": 45,
+          "available": true
         },
         {
           "color": "Dark Blossom",
           "image": "/media/926b39cfeb3c75e343c3.png",
-          "price": 45
+          "price": 45,
+          "swatchColor": "#d37cb7",
+          "available": true
         },
         {
           "color": "Coastal Teal",
@@ -645,44 +754,53 @@
         {
           "color": "Hot Pink",
           "image": "/media/43d102db9944b35902ae.png",
-          "price": 45
+          "price": 45,
+          "available": true
         },
         {
           "color": "Sage Grey",
           "image": "/media/03fa012492ebcca10999.png",
           "price": 18,
-          "compareAt": 45
+          "compareAt": 45,
+          "swatchColor": "#8D8E84",
+          "available": false
         },
         {
           "color": "Stainless Steel Ash",
           "image": "/media/fc49de79c8e24d0e3478.png",
-          "price": 45
+          "price": 45,
+          "available": true
         },
         {
           "color": "Dark Navy",
           "image": "/media/0a96031a91d834ebe72f.png",
-          "price": 50
+          "price": 50,
+          "available": true
         },
         {
           "color": "Ash",
           "image": "/media/9e54e84c20a101cf6896.png",
-          "price": 45
+          "price": 45,
+          "available": true
         },
         {
           "color": "Black Galactic",
           "image": "/media/69d56cb92cbb67cf6588.png",
           "price": 37.5,
-          "compareAt": 50
+          "compareAt": 50,
+          "available": false
         },
         {
           "color": "Sweet Cherry Love Bomb",
           "image": "/media/9ee131ce9240b0b35e38.png",
-          "price": 45
+          "price": 45,
+          "available": false
         },
         {
           "color": "Tart Berry Love Bomb",
           "image": "/media/bcf06e6a9794d2739f2e.png",
-          "price": 45
+          "price": 45,
+          "available": false
         }
       ],
       "price": 45
@@ -696,107 +814,136 @@
         {
           "color": "Dried Pine",
           "image": "/media/bfc7217135b4b6ab7d47.png",
-          "price": 40
+          "price": 40,
+          "swatchColor": "#5B624C",
+          "available": true
         },
         {
           "color": "Sea Glass Plume",
           "image": "/media/15bc1f76cad693b49507.png",
-          "price": 40
+          "price": 40,
+          "available": true
         },
         {
           "color": "Spring Green",
           "image": "/media/89d85ecd960a97b62cf9.png",
-          "price": 40
+          "price": 40,
+          "available": true
         },
         {
           "color": "Dark Blossom",
           "image": "/media/f4d8eeb225f7b267c4ec.png",
-          "price": 40
+          "price": 40,
+          "swatchColor": "#de64bb",
+          "available": true
         },
         {
           "color": "Daffodil",
           "image": "/media/377d6a33a50c90253ce7.jpg",
-          "price": 40
+          "price": 40,
+          "available": true
         },
         {
           "color": "Sahara",
           "image": "/media/c3cd536e2a07fda264a6.png",
-          "price": 40
+          "price": 40,
+          "available": true
         },
         {
           "color": "Chili Black",
           "image": "/media/5315bad9d82f115346b3.png",
-          "price": 40
+          "price": 40,
+          "available": true
         },
         {
           "color": "Soft Orchid",
           "image": "/media/2632fbe94b9726d3b6ce.png",
-          "price": 40
+          "price": 40,
+          "swatchColor": "#ecc8ea",
+          "available": true
         },
         {
           "color": "Peach Rose",
           "image": "/media/7141c0a8e2baf46fbbcc.png",
-          "price": 40
+          "price": 40,
+          "swatchColor": "#efbeb9",
+          "available": true
         },
         {
           "color": "Mocha Latte",
           "image": "/media/a836c8fde05079b37fe1.png",
-          "price": 40
+          "price": 40,
+          "swatchColor": "#a47864",
+          "available": true
         },
         {
           "color": "Twilight",
           "image": "/media/3d5ecf0911f68c1f52d8.png",
-          "price": 40
+          "price": 40,
+          "swatchColor": "#4A4F59",
+          "available": true
         },
         {
           "color": "Toast",
           "image": "/media/bddf20f622dde32472d0.png",
-          "price": 40
+          "price": 40,
+          "swatchColor": "#A87452",
+          "available": true
         },
         {
           "color": "Chalk",
           "image": "/media/ac4ec21737fa68f7d158.png",
-          "price": 40
+          "price": 40,
+          "available": true
         },
         {
           "color": "Cream",
           "image": "/media/ea1841320d5bc9520cfc.png",
-          "price": 40
+          "price": 40,
+          "swatchColor": "#EEEADB",
+          "available": true
         },
         {
           "color": "Frost",
           "image": "/media/99255cc446511206eb3e.png",
-          "price": 40
+          "price": 40,
+          "available": true
         },
         {
           "color": "Black 2.0",
           "image": "/media/51f1192b19ff36237671.png",
-          "price": 40
+          "price": 40,
+          "available": true
         },
         {
           "color": "Rose Quartz",
           "image": "/media/6b1c114e4d986ab9413c.png",
-          "price": 40
+          "price": 40,
+          "available": true
         },
         {
           "color": "Chartreuse",
           "image": "/media/6f42ef8318b4dd299e88.png",
-          "price": 40
+          "price": 40,
+          "available": true
         },
         {
           "color": "Cobalt",
           "image": "/media/48069eb9f4e059817d01.png",
-          "price": 40
+          "price": 40,
+          "available": true
         },
         {
           "color": "Sunrise Spiral",
           "image": "/media/c2b440c9f1dbdb2d092a.png",
-          "price": 40
+          "price": 40,
+          "available": true
         },
         {
           "color": "Orange Sherbet",
           "image": "/media/c465b133bed522df5900.png",
-          "price": 40
+          "price": 40,
+          "available": true
         },
         {
           "color": "Coastal Teal",
@@ -806,45 +953,54 @@
         {
           "color": "Cashmere",
           "image": "/media/ac9d8ee38a7a14c2182e.png",
-          "price": 40
+          "price": 40,
+          "swatchColor": "#A27D85",
+          "available": true
         },
         {
           "color": "Ash",
           "image": "/media/5fd2306ff53879fe1f29.png",
-          "price": 40
+          "price": 40,
+          "available": false
         },
         {
           "color": "Champagne",
           "image": "/media/9f8c1283246089145aae.png",
           "price": 30,
-          "compareAt": 40
+          "compareAt": 40,
+          "available": true
         },
         {
           "color": "Blue Dream",
           "image": "/media/c74770670ca7b86a34bb.png",
           "price": 30,
-          "compareAt": 40
+          "compareAt": 40,
+          "available": true
         },
         {
           "color": "Hot Pink",
           "image": "/media/f5a0ec40e283eb825521.png",
-          "price": 40
+          "price": 40,
+          "available": true
         },
         {
           "color": "Stainless Steel Ash",
           "image": "/media/d6cd978feaac40dc68a4.png",
-          "price": 40
+          "price": 40,
+          "available": true
         },
         {
           "color": "Dark Navy",
           "image": "/media/15a10bbd5c0e7a322a3f.png",
-          "price": 40
+          "price": 40,
+          "available": true
         },
         {
           "color": "Black Galactic",
           "image": "/media/ca8e0a762644f1939f5b.png",
           "price": 33.75,
-          "compareAt": 45
+          "compareAt": 45,
+          "available": true
         }
       ],
       "price": 40
@@ -858,27 +1014,33 @@
         {
           "color": "Sea Glass Aura",
           "image": "/media/98a52d069c9926b48917.png",
-          "price": 35
+          "price": 35,
+          "available": true
         },
         {
           "color": "Cobalt",
           "image": "/media/96c56a9b710e1cdf6d61.png",
-          "price": 35
+          "price": 35,
+          "available": true
         },
         {
           "color": "Daffodil",
           "image": "/media/bf60f39f5ce999b7633a.png",
-          "price": 35
+          "price": 35,
+          "available": true
         },
         {
           "color": "Spring Green",
           "image": "/media/97fc5629beca6db5efad.png",
-          "price": 35
+          "price": 35,
+          "available": true
         },
         {
           "color": "Soft Orchid",
           "image": "/media/97cfe83ce975cde856b7.png",
-          "price": 35
+          "price": 35,
+          "swatchColor": "#ecc8ea",
+          "available": true
         },
         {
           "color": "Peach Rose",
@@ -889,80 +1051,96 @@
         {
           "color": "Dark Blossom",
           "image": "/media/fcafdbbec3767ec5bd75.png",
-          "price": 35
+          "price": 35,
+          "swatchColor": "#de64bb",
+          "available": true
         },
         {
           "color": "Frost Fade",
           "image": "/media/547c4dad6e3ad19bf19a.png",
-          "price": 30
+          "price": 30,
+          "available": true
         },
         {
           "color": "Sunrise Spiral",
           "image": "/media/460937d494bd70813cfb.png",
-          "price": 35
+          "price": 35,
+          "available": true
         },
         {
           "color": "Blue Sky",
           "image": "/media/80bdaf0a400845407fef.png",
-          "price": 35
+          "price": 35,
+          "available": true
         },
         {
           "color": "Chartreuse",
           "image": "/media/3d7f4ff506bcf11c8c43.png",
-          "price": 35
+          "price": 35,
+          "available": true
         },
         {
           "color": "Dried Pine",
           "image": "/media/b4cabb34646eedab426b.png",
-          "price": 35
+          "price": 35,
+          "available": true
         },
         {
           "color": "Cream",
           "image": "/media/ff708067bf08639622fe.png",
-          "price": 35
+          "price": 35,
+          "available": true
         },
         {
           "color": "Frost",
           "image": "/media/409ba676d05b69f3aca9.png",
-          "price": 35
+          "price": 35,
+          "available": true
         },
         {
           "color": "Rose Quartz",
           "image": "/media/2f36dc83850e7f533b65.png",
-          "price": 35
+          "price": 35,
+          "available": true
         },
         {
           "color": "Black 2.0",
           "image": "/media/de603212fa29ef917e3b.png",
-          "price": 35
+          "price": 35,
+          "available": true
         },
         {
           "color": "Blue Dream",
           "image": "/media/eb8bba216797f7b3aae5.png",
           "price": 26.25,
-          "compareAt": 35
+          "compareAt": 35,
+          "available": true
         },
         {
           "color": "Champagne",
           "image": "/media/e6bda6f92db76ab6531b.png",
           "price": 26.25,
-          "compareAt": 35
+          "compareAt": 35,
+          "available": true
         },
         {
           "color": "Dark Navy",
           "image": "/media/7780df7957d680172cf2.png",
-          "price": 35
+          "price": 35,
+          "available": true
         },
         {
           "color": "Hot Pink",
           "image": "/media/b5bb48b1a4c307a31f70.png",
           "price": 26.25,
-          "compareAt": 35
+          "compareAt": 35,
+          "available": true
         },
         {
           "color": "Chili Black",
           "image": "/media/d6db38bb4207b261fddb.png",
-          "price": 35
+          "price": 35,
+          "available": true
         }
       ],
       "price": 35
@@ -976,47 +1154,58 @@
         {
           "color": "Chartreuse",
           "image": "/media/48e4da1ee8e0c527c604.png",
-          "price": 25
+          "price": 25,
+          "swatchColor": "#afd540",
+          "available": true
         },
         {
           "color": "Blue Sky",
           "image": "/media/a4dc769c4e0213cb94c0.png",
-          "price": 25
+          "price": 25,
+          "available": true
         },
         {
           "color": "Black 2.0",
           "image": "/media/ecdc61f9f172183104eb.png",
-          "price": 25
+          "price": 25,
+          "available": true
         },
         {
           "color": "Rose Quartz",
           "image": "/media/1320669eec1e17791e0e.png",
-          "price": 25
+          "price": 25,
+          "available": true
         },
         {
           "color": "Chalk",
           "image": "/media/d2a51f2b827f294402ea.png",
-          "price": 25
+          "price": 25,
+          "available": true
         },
         {
           "color": "Cobalt",
           "image": "/media/9e7d18d16577ff7fa524.png",
-          "price": 25
+          "price": 25,
+          "available": true
         },
         {
           "color": "Daffodil",
           "image": "/media/e7764a68134835b8a5f7.png",
-          "price": 25
+          "price": 25,
+          "available": true
         },
         {
           "color": "Spring Green",
           "image": "/media/1d20c3845557cf6dd497.png",
-          "price": 25
+          "price": 25,
+          "available": true
         },
         {
           "color": "Soft Orchid",
           "image": "/media/7f18a96808b38b64140e.png",
-          "price": 25
+          "price": 25,
+          "swatchColor": "#ecc8ea",
+          "available": true
         },
         {
           "color": "Peach Rose",
@@ -1026,7 +1215,9 @@
         {
           "color": "Dark Blossom",
           "image": "/media/da2d465028f28dcb66b0.png",
-          "price": 25
+          "price": 25,
+          "swatchColor": "#de64bb",
+          "available": true
         }
       ],
       "price": 25

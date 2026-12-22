@@ -23,7 +23,7 @@ const layout = computed<HomeLayout>(() => data.value?.layout ?? fallbackLayout);
         :key="i"
         :to="item.to"
         class="home-teaser-image"
-        ><img :src="item.image" :alt="item.title" loading="lazy"
+        ><img :src="item.image" :alt="item.title" loading="eager"
       /></NuxtLink>
     </HomeCarousel>
     <HomeCampaign :banner="layout.heroes[1]" />
@@ -37,13 +37,15 @@ const layout = computed<HomeLayout>(() => data.value?.layout ?? fallbackLayout);
         :key="i"
         :to="item.to"
         class="home-teaser-image"
-        ><img :src="item.image" :alt="item.title" loading="lazy"
+        ><img :src="item.image" :alt="item.title" loading="eager"
       /></NuxtLink>
     </HomeCarousel>
     <section class="home-lifestyle" aria-label="Holiday gift guides">
       <NuxtLink v-for="item in layout.lifestyle" :key="item.to" :to="item.to">
-        <img :src="item.image" :alt="item.title" loading="lazy" />
-        <div>
+        <div class="home-lifestyle-media">
+          <img :src="item.image" :alt="item.title" loading="eager" />
+        </div>
+        <div class="home-lifestyle-copy">
           <small>Holiday Gift Guides</small>
           <h2>{{ item.title }}</h2>
         </div>

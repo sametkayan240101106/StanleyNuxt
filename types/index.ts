@@ -104,6 +104,10 @@ export interface HomeHero extends Banner {
   align: string;
 }
 export interface HomeColor {
+  swatchColor?: string;
+  swatchImage?: string;
+  available?: boolean;
+  badge?: string;
   color: string;
   image: string;
   price?: number;

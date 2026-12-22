@@ -1,6 +1,7 @@
 export function useRotation(count: number) {
   const index = ref(0),
-    paused = ref(false);
+    paused = ref(false),
+    hovering = ref(false);
   function move(n: number) {
     index.value = (index.value + n + count) % count;
   }
@@ -8,9 +9,9 @@ export function useRotation(count: number) {
   onMounted(() => {
     paused.value = matchMedia("(prefers-reduced-motion: reduce)").matches;
     timer = setInterval(() => {
-      if (!paused.value) move(1);
-    }, 5000);
+      if (!paused.value && !hovering.value) move(1);
+    }, 3000);
   });
   onUnmounted(() => clearInterval(timer));
-  return { paused, index, move };
+  return { paused, index, move, hovering };
 }

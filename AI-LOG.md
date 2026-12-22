@@ -27,3 +27,6 @@ Yerel referans sayfa başlıkları ve ürün kartları incelendi. Kaydırma çub
 
 ## Ana sayfa referans karşılaştırması
 Arşivdeki on bölüm aynı sıralamaya taşındı. 12 ürün kartı ve 159 varyant fotoğrafı, üç kampanya, iki görsel karusel, iki yaşam tarzı görseli, hizmet alanı ve hareketli duyuru bandı yeniden oluşturuldu. Teaser ve ürün karusellerinin kırılım ölçüleri ve ok ilerlemeleri arşivdeki ayarlardan alındı. Renk değiştirme ve ok hareketi localhost:3000 üzerinde denendi. Menü ve alt bilgi, arşiv bağlantılarından tamamlandı. Canlı orijinal sekmenin yeniden okunması izin denetiminin zaman aşımına uğraması nedeniyle doğrulanamadı.
+
+## Ana sayfa ayrıntı ve hareket kontrolü
+Özgün arşivdeki CSS ve SVG sembollerinden gezinme ikonları, duyuru süresi (3 saniye), masaüstü ürün karuseli üst kontrol yerleşimi, kategori grupları, köşeli renk çipleri ve stok işaretleri incelendi ve uygulandı. Ürün kartlarının 159 renk seçeneği ile yerel fotoğraf ve katalog bağları test edildi. Özgün renk çipi görseli yerelde bulunmayan 125 seçenek ürün görselinin yakın planıyla gösteriliyor. Canlı orijinal ve son yerel sayfanın tarayıcıdan yeniden okunması, otomatik izin denetiminin zaman aşımına uğraması nedeniyle tamamlanamadı.
