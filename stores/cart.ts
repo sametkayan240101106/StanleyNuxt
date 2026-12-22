@@ -14,7 +14,8 @@ export const useCart = defineStore("cart", () => {
         id: p.id,
         title: p.title,
         price: p.price,
-        image: p.gallery[0],
+        image:
+          p.variants?.find((v) => v.color === color)?.image || p.gallery[0],
         color,
         quantity,
       });

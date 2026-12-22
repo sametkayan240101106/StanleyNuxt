@@ -103,9 +103,12 @@ watch(
         <h1>{{ data.title }}</h1>
         <p>{{ summary }}</p></template
       >
-      <ProductGrid v-if="data.picks?.length" rail :items="data.picks"
-        >Featured pieces</ProductGrid
-      >
+      <ProductGrid
+        v-if="data.picks?.length"
+        rail
+        title="Featured pieces"
+        :items="data.picks"
+      />
       <div v-if="data.images.length" class="storyImages">
         <NuxtLink
           v-for="(src, i) in data.images"

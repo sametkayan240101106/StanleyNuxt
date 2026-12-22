@@ -4,8 +4,22 @@ const props = defineProps<{ item: Product; mini?: boolean }>();
 const { buy } = useBuy(),
   fav = useFavorites(),
   n = ref(1),
-  color = ref(props.item.colors[0]);
-defineEmits<{ select: [index: number] }>();
+  color = ref(
+    props.item.colors.includes(String(useRoute().query.color))
+      ? String(useRoute().query.color)
+      : props.item.colors[0],
+  );
+const emit = defineEmits<{ select: [index: number] }>();
+function selectColor(value: string | undefined) {
+  const image = props.item.variants?.find((v) => v.color === value)?.image;
+  emit(
+    "select",
+    image
+      ? Math.max(0, props.item.gallery.indexOf(image))
+      : Math.max(0, props.item.colors.indexOf(value || "")) %
+          props.item.gallery.length,
+  );
+}
 const hydrated = useState("mounted", () => false);
 </script>
 <template>
@@ -15,7 +29,8 @@ const hydrated = useState("mounted", () => false);
     <MoneyText :amount="item.price" /><ColorPicker
       v-model="color"
       :colors="item.colors"
-      @update:model-value="$emit('select', item.colors.indexOf($event || ''))"
+      :variants="item.variants"
+      @update:model-value="selectColor"
     /><QuantityPicker :n="n" :min="1" @change="n = $event" /><ActionButton
       @click="buy(item, color, n)"
       >Add to bag</ActionButton

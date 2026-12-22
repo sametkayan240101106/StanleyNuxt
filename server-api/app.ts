@@ -114,9 +114,24 @@ for (const [key, value] of Object.entries({
   tiles,
   campaigns: categories.filter((c) => /sale|holiday/.test(c.id)),
   home: {
+    gifts: products
+      .filter(
+        (p) =>
+          p.price < 50 &&
+          "variants" in p &&
+          !/straws|boot|cover|lid/.test(p.id),
+      )
+      .slice(0, 16),
     banners,
     tiles,
-    picks: products.filter((p) => p.id.includes("tumbler")).slice(0, 10),
+    picks: products
+      .filter(
+        (p) =>
+          p.id.includes("tumbler") &&
+          "variants" in p &&
+          !/straws|boot|cover|lid/.test(p.id),
+      )
+      .slice(0, 16),
   },
 }))
   app.get("/" + key, (_, res) => res.json(value));

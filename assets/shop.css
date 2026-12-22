@@ -782,3 +782,134 @@ body:has(dialog[open]) {
     width: 45px;
   }
 }
+.carousel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.carousel-arrows {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.carousel-arrows button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.carousel-track {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  overscroll-behavior-inline: contain;
+  margin: 24px 0 0;
+  padding: 3px 0 16px;
+  scroll-padding-inline: 0;
+}
+.carousel-track::-webkit-scrollbar,
+.tile-colors::-webkit-scrollbar {
+  display: none;
+}
+.carousel-track:focus-visible {
+  outline: 2px solid #485e52;
+  outline-offset: 4px;
+}
+.tile-image {
+  display: block;
+  overflow: hidden;
+}
+.tile-color-selection {
+  margin-top: 12px;
+  display: grid;
+  gap: 5px;
+}
+.tile-colors {
+  display: flex;
+  gap: 7px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 3px;
+}
+.tile-colors button {
+  flex: 0 0 37px;
+  border: 1px solid transparent;
+  padding: 2px;
+  border-radius: 4px;
+}
+.tile-colors button[aria-pressed="true"] {
+  border-color: #111;
+}
+.tile-colors img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: contain;
+  transform: none !important;
+}
+.holiday-carousel {
+  padding: 2vw var(--pad) 4vw;
+}
+.holiday-carousel .carousel-track > a {
+  width: calc(38% - 12px);
+  text-transform: capitalize;
+  font-size: 20px;
+}
+.holiday-carousel img {
+  margin-bottom: 12px;
+}
+@media (max-width: 740px) {
+  .holiday-carousel .carousel-track > a {
+    width: 66%;
+  }
+  .carousel-heading h2 {
+    font-size: 23px;
+  }
+  .carousel-arrows .circle {
+    width: 34px;
+    height: 34px;
+    font-size: 18px;
+  }
+}
+.detail-colors {
+  flex-wrap: wrap;
+  overflow: visible;
+}
+.detail-colors button {
+  flex-basis: 55px;
+}
+.tile-colors.expanded {
+  flex-wrap: wrap;
+  overflow: visible;
+}
+.tile-colors .more-colors {
+  font-size: 12px;
+  border: 1px solid #ddd;
+  flex-basis: 37px;
+}
+.home-services {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  padding-top: 28px;
+  border-top: 1px solid #ddd;
+}
+.home-services a {
+  padding: 20px 16px;
+  background: #f5f5f2;
+  transition: background 0.2s;
+}
+.home-services a:hover {
+  background: #eaece7;
+}
+.home-services h3 {
+  margin: 0 0 8px;
+  font-size: 17px;
+}
+.home-services p {
+  font-size: 14px;
+  text-decoration: underline;
+}
+@media (max-width: 740px) {
+  .home-services {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

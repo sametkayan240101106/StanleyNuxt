@@ -12,7 +12,12 @@ useMeta(() => data.value?.product.title || "Product");
 watch(
   data,
   (v) => {
-    slide.value = 0;
+    const color = String(route.query.color || "");
+    const image = v?.product.variants?.find(
+      (variant) => variant.color === color,
+    )?.image;
+    slide.value =
+      image && v ? Math.max(0, v.product.gallery.indexOf(image)) : 0;
     if (v) catalog.visit(v.product);
   },
   { immediate: true },
@@ -31,12 +36,12 @@ watch(
           :images="data.product.gallery"
           :title="data.product.title"
           v-model="slide"
-        /><ProductBuy
-          :item="data.product"
-          @select="slide = $event % data!.product.gallery.length"
-        />
+        /><ProductBuy :item="data.product" @select="slide = $event" />
       </div>
-      <ProductGrid rail :items="data.related">Similar products</ProductGrid
-      ><ClientOnly><ReviewPanel :item="data.product" /></ClientOnly></div
+      <ProductGrid
+        rail
+        title="Similar products"
+        :items="data.related"
+      /><ClientOnly><ReviewPanel :item="data.product" /></ClientOnly></div
   ></LoadState>
 </template>

@@ -22,3 +22,5 @@ Araç olarak OpenAI Codex ile PowerShell, Node.js, Git, Vitest, Chrome, Playwrig
 ## Öğrencinin incelemesi
 
 Henüz öğrenci tarafından yapılmış elle değişiklik veya savunma kaydı yoktur. Sonraki kişisel değişiklikler gerçek içerikleri ve kontrol sonuçlarıyla eklenmelidir.
+## Ana sayfa güncellemesi
+Yerel referans sayfa başlıkları ve ürün kartları incelendi. Kaydırma çubuğu yerine oklarla hareket eden ortak karusel eklendi. 301 ürünün 2042 renk/fotoğraf eşleşmesi yerel arşivden çıkarıldı. Gerçek görseli bulunmayan renkler için ürün kartında önizleme gösterilmiyor. Hediye ve destek bölümleri mevcut özgün eğitim arayüzünde geliştirildi.

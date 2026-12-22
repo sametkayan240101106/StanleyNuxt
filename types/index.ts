@@ -5,6 +5,7 @@ export interface Product {
   brand: string;
   gallery: string[];
   colors: string[];
+  variants?: { color: string; image: string }[];
 }
 export interface Category {
   id: string;
@@ -65,6 +66,7 @@ export interface Home {
   banners: Banner[];
   tiles: string[];
   picks: Product[];
+  gifts: Product[];
 }
 export interface Detail {
   product: Product;
