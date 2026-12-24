@@ -29,6 +29,12 @@ watch(
   () => (open.value = ""),
 );
 const hydrated = useState("mounted", () => false);
+const member = computed(() => (hydrated.value ? auth.profile : null));
+const initial = computed(() =>
+  (member.value?.name.trim() || member.value?.email || "K")
+    .charAt(0)
+    .toUpperCase(),
+);
 const headerHidden = ref(false);
 let previousScroll = 0;
 function handleScroll() {
@@ -79,12 +85,21 @@ onBeforeUnmount(() => window.removeEventListener("scroll", handleScroll));
         <StoreIcon name="chevron-right" />
       </button>
     </div>
-    <div class="row desktop">
-      <button @click="navigateTo(auth.profile ? '/account' : '/pages/rewards')">
-        <StoreIcon name="crown" />
-        {{ hydrated && auth.profile ? "My account" : "Join the Club" }}</button
-      ><NuxtLink to="/pages/contact-help-support">Support</NuxtLink
-      ><button class="header-country" @click="ui.panel = 'region'">
+    <div class="row desktop notice-links">
+      <NuxtLink to="/pages/rewards" class="club-link">
+        <StoreIcon name="crown" /> Stanley 1913 Club
+      </NuxtLink>
+      <button
+        class="account-initial"
+        type="button"
+        aria-haspopup="dialog"
+        :aria-label="member ? 'My account' : 'Sign in'"
+        @click="member ? (ui.panel = 'account') : navigateTo('/login')"
+      >
+        {{ initial }}
+      </button>
+      <NuxtLink to="/pages/contact-help-support">Support</NuxtLink>
+      <button class="header-country" @click="ui.panel = 'region'">
         USA <StoreIcon name="chevron-down" />
         <img :src="navigation.flag" alt="United States" />
       </button>
@@ -107,7 +122,7 @@ onBeforeUnmount(() => window.removeEventListener("scroll", handleScroll));
         >
           {{ menu.name }}</button><NuxtLink
           @mouseenter="open = ''"
-          to="/collections/stanley-create-custom"
+          to="/customize/adventure-quencher-travel-tumbler-30-oz?color=Rose+Quartz+2.0"
           >Customize</NuxtLink
         ><NuxtLink @mouseenter="open = ''" to="/sale">Sale</NuxtLink
         ><NuxtLink class="ribbon" to="/pages/holiday-gift-guide"
@@ -122,12 +137,13 @@ onBeforeUnmount(() => window.removeEventListener("scroll", handleScroll));
         "
         aria-label="Search"
       >
-        <span class="desktop">Search</span
+        <span class="desktop search-prompt"
+          ><StoreIcon name="search" :size="16" />What are you looking for?</span
         ><span class="mobile"
           ><StoreIcon name="search" :size="24"
         /></span></button
       ><button class="bag" aria-label="Shopping bag" @click="ui.panel = 'cart'">
-        <BagIcon /><sup v-if="hydrated && cart.count">{{
+        <StoreIcon name="bag" :size="24" /><sup v-if="hydrated && cart.count">{{
           cart.count
         }}</sup></button
       ><button class="mobile" aria-label="Menu" @click="ui.panel = 'menu'">

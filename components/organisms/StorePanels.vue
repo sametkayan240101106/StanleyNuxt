@@ -22,7 +22,16 @@ watch(
   <div>
     <dialog
       ref="modal"
+      :aria-label="
+        ui.panel === 'account'
+          ? 'Account'
+          : ui.panel === 'cart'
+            ? 'Your Cart'
+            : undefined
+      "
       :class="{
+        'cart-popup': ui.panel === 'cart',
+        'account-popup': ui.panel === 'account',
         centered: ['preview', 'address', 'login', 'region'].includes(ui.panel),
       }"
       @cancel="ui.panel = ''"
@@ -31,7 +40,11 @@ watch(
       <div v-if="ui.panel" class="drawer" :key="ui.panel">
         <RoundButton class="close" aria-label="Close" @click="ui.panel = ''"
           >×</RoundButton
-        ><BagContents v-if="ui.panel === 'cart'" mini /><IdentityForm
+        ><template v-if="ui.panel === 'account'">
+          <h2>Account</h2>
+          <p>{{ auth.profile?.contactEmail || auth.profile?.email }}</p>
+          <AccountMenu compact /> </template
+        ><BagContents v-else-if="ui.panel === 'cart'" mini /><IdentityForm
           v-else-if="ui.panel === 'login'"
           mode="login"
         /><AddressEditor v-else-if="ui.panel === 'address'" /><SearchPanel
@@ -61,7 +74,9 @@ watch(
               >
             </details>
           </details>
-          <NuxtLink to="/collections/stanley-create-custom">Customize</NuxtLink
+          <NuxtLink
+            to="/customize/adventure-quencher-travel-tumbler-30-oz?color=Rose+Quartz+2.0"
+            >Customize</NuxtLink
           ><NuxtLink to="/sale">Sale</NuxtLink
           ><NuxtLink to="/pages/holiday-gift-guide">Holiday Gift Guide</NuxtLink
           ><NuxtLink to="/explore">Collections & stories</NuxtLink
