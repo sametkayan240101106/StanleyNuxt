@@ -1,0 +1,1001 @@
+[
+  {
+    "name": "Pink",
+    "hex": "#f5c2cb",
+    "items": [
+      {
+        "id": "the-district-pulse-mug-16-oz",
+        "title": "The District Pulse Mug | 16 OZ",
+        "color": "Hammertone Rose Quartz",
+        "image": "/media/adacbf08a139cf444065.png",
+        "price": 30
+      },
+      {
+        "id": "the-vitalize-tempo-bottle-24-oz",
+        "title": "The Vitalize™ Tempo Bottle | 24 OZ",
+        "color": "Rose Quartz",
+        "image": "/media/049553f94fb74994298e.png",
+        "price": 40
+      },
+      {
+        "id": "vitalize-macro-method-backpack-30-9-qt",
+        "title": "The Vitalize™ Backpack | 30.9 QT",
+        "color": "Rose Quartz",
+        "image": "/media/1b55c451678585b2dc07.png",
+        "price": 110
+      },
+      {
+        "id": "the-reserve-wine-tumbler-11-oz",
+        "title": "The Reserve Wine Tumbler | 11 OZ",
+        "color": "Popsicle Plaid",
+        "image": "/media/0394b6b80b8123ef601a.png",
+        "price": 18
+      },
+      {
+        "id": "the-flowstate-tote-21-1-qt",
+        "title": "The Flowstate™ Tote | 21.1 QT | 20 L",
+        "color": "Rose Quartz",
+        "image": "/media/22f61fd4caedc6d416f5.png",
+        "price": 70
+      },
+      {
+        "id": "the-flowstate-mini-bottle-7-oz",
+        "title": "The Flowstate™ Mini Bottle | 7 OZ",
+        "color": "Rose Quartz Gloss",
+        "image": "/media/d857097f4ee50cf5da22.png",
+        "price": 22
+      },
+      {
+        "id": "the-quencher-protour-flip-straw-tumbler-40-oz",
+        "title": "The Quencher® ProTour Flip Straw Tumbler | 40 OZ",
+        "color": "Popsicle Plaid",
+        "image": "/media/2a4673162c77c7efd7aa.png",
+        "price": 30
+      },
+      {
+        "id": "classic-legendary-useful-box-2-0-qt",
+        "title": "Classic Legendary Useful Box | 2.11 QT",
+        "color": "Rose Quartz",
+        "image": "/media/3ab14f833f8c8592451d.png",
+        "price": 40
+      },
+      {
+        "id": "the-vitalize-tempo-bottle-24-oz",
+        "title": "The Vitalize™ Tempo Bottle | 24 OZ",
+        "color": "Soft Orchid",
+        "image": "/media/a685f5a1cfae9faf7f6e.png",
+        "price": 40
+      },
+      {
+        "id": "the-quencher-protour-flip-straw-tumbler-40-oz",
+        "title": "The Quencher® ProTour Flip Straw Tumbler | 40 OZ",
+        "color": "Soft Pink Night Sky",
+        "image": "/media/b2902d22371b11ec6c79.png",
+        "price": 30
+      },
+      {
+        "id": "the-vitalize-tempo-bottle-24-oz",
+        "title": "The Vitalize™ Tempo Bottle | 24 OZ",
+        "color": "Hot Pink",
+        "image": "/media/7ef98be10081686b507b.png",
+        "price": 40
+      },
+      {
+        "id": "vitalize-shaker-bottle-20-oz",
+        "title": "The Vitalize™ Shaker Bottle | 20 OZ",
+        "color": "Dark Blossom",
+        "image": "/media/f4cdcea072bbfa82b90d.png",
+        "price": 40
+      },
+      {
+        "id": "the-quencher-protour-flip-straw-tumbler-40-oz-fall-refresh",
+        "title": "The Quencher® ProTour Flip Straw Tumbler | 40 OZ",
+        "color": "Moab Pinstripe",
+        "image": "/media/f1403bc8b328a7826870.png",
+        "price": 30
+      },
+      {
+        "id": "vitalize-shaker-bottle-20-oz",
+        "title": "The Vitalize™ Shaker Bottle | 20 OZ",
+        "color": "Hot Pink",
+        "image": "/media/3921ca6cf1ecb9011bba.png",
+        "price": 40
+      },
+      {
+        "id": "flowstate-spring-bottle-20-oz",
+        "title": "The Flowstate™ Spring Bottle | 20 OZ",
+        "color": "Pink Salt Ripple",
+        "image": "/media/47af14280ae6116968b3.png",
+        "price": 30
+      }
+    ]
+  },
+  {
+    "name": "Green",
+    "hex": "#4ca74c",
+    "items": [
+      {
+        "id": "vitalize-shaker-bottle-20-oz",
+        "title": "The Vitalize™ Shaker Bottle | 20 OZ",
+        "color": "Dried Pine",
+        "image": "/media/c4dda27e50a159db9175.png",
+        "price": 40
+      },
+      {
+        "id": "vitalize-macro-method-backpack-30-9-qt",
+        "title": "The Vitalize™ Backpack | 30.9 QT",
+        "color": "Dried Pine Blur",
+        "image": "/media/2470312bfa1e24aae603.png",
+        "price": 69
+      },
+      {
+        "id": "the-wellspring-bottle-24-oz",
+        "title": "The Wellspring Bottle | 24 OZ",
+        "color": "Dried Pine Gloss",
+        "image": "/media/8409ab2d2955565353dc.png",
+        "price": 40
+      },
+      {
+        "id": "classic-lunch-box",
+        "title": "Classic Lunch Box | 10 QT",
+        "color": "Hammertone Green",
+        "image": "/media/f0d741332f6fac9dfc24.png",
+        "price": 55
+      },
+      {
+        "id": "the-vitalize-tempo-bottle-24-oz",
+        "title": "The Vitalize™ Tempo Bottle | 24 OZ",
+        "color": "Dried Pine",
+        "image": "/media/6e52756c93748ee69567.png",
+        "price": 40
+      },
+      {
+        "id": "the-all-day-slim-bottle-20-oz",
+        "title": "All Day Slim Bottle | 20 OZ",
+        "color": "Dried Pine",
+        "image": "/media/0cf5bc652e3a8beb135c.png",
+        "price": 30
+      },
+      {
+        "id": "the-district-pulse-mug-16-oz",
+        "title": "The District Pulse Mug | 16 OZ",
+        "color": "Hammertone Green",
+        "image": "/media/4386390bc1ccab72dd80.png",
+        "price": 30
+      },
+      {
+        "id": "classic-legendary-useful-box-2-0-qt",
+        "title": "Classic Legendary Useful Box | 2.11 QT",
+        "color": "Hammertone Green",
+        "image": "/media/f69c4eecf4a71d786a7b.png",
+        "price": 40
+      },
+      {
+        "id": "standby-tote-21-8-qt",
+        "title": "The Standby Tote | 21.8 QT",
+        "color": "Dried Pine",
+        "image": "/media/d7e28ffa4f2cc976ddb1.png",
+        "price": 170
+      },
+      {
+        "id": "the-district-pulse-mug-16-oz",
+        "title": "The District Pulse Mug | 16 OZ",
+        "color": "Dried Pine Gloss",
+        "image": "/media/b6a5cd3e72b3e613c431.png",
+        "price": 30
+      },
+      {
+        "id": "vitalize-shaker-bottle-20-oz",
+        "title": "The Vitalize™ Shaker Bottle | 20 OZ",
+        "color": "Meadow",
+        "image": "/media/38905c7b9b50c95adf19.png",
+        "price": 40
+      },
+      {
+        "id": "the-quencher-protour-flip-straw-tumbler-40-oz-fall-refresh",
+        "title": "The Quencher® ProTour Flip Straw Tumbler | 40 OZ",
+        "color": "Peat Moss Plaid",
+        "image": "/media/70d800faa14f3f96dc0d.png",
+        "price": 30
+      },
+      {
+        "id": "the-wellspring-bottle-24-oz",
+        "title": "The Wellspring Bottle | 24 OZ",
+        "color": "Hammertone Green",
+        "image": "/media/4634e2dc92ea44439e76.png",
+        "price": 40
+      },
+      {
+        "id": "the-iceflow-flip-straw-jug-40-oz",
+        "title": "The IceFlow® Flip Straw Jug | 40 OZ",
+        "color": "Dried Pine",
+        "image": "/media/0f32e0aa6648e68928e2.png",
+        "price": 45
+      },
+      {
+        "id": "the-reserve-wine-tumbler-11-oz",
+        "title": "The Reserve Wine Tumbler | 11 OZ",
+        "color": "Shadow Green Night Sky",
+        "image": "/media/6c0fc91775c85f75f5b5.png",
+        "price": 18
+      }
+    ]
+  },
+  {
+    "name": "Blue",
+    "hex": "#255acc",
+    "items": [
+      {
+        "id": "the-all-day-slim-bottle-20-oz",
+        "title": "All Day Slim Bottle | 20 OZ",
+        "color": "Twilight Gloss",
+        "image": "/media/6367f78e610072407069.png",
+        "price": 30
+      },
+      {
+        "id": "the-vitalize-tempo-bottle-24-oz",
+        "title": "The Vitalize™ Tempo Bottle | 24 OZ",
+        "color": "Dark Navy",
+        "image": "/media/900136324169e952482b.png",
+        "price": 40
+      },
+      {
+        "id": "assembly-lunch-box-3-7-qt-3-5-l",
+        "title": "The Assembly Lunch Box | 3.7 QT | 3.5 L",
+        "color": "Cobalt",
+        "image": "/media/16fffb743e4fc4f791d9.png",
+        "price": 25
+      },
+      {
+        "id": "the-district-pulse-mug-16-oz",
+        "title": "The District Pulse Mug | 16 OZ",
+        "color": "Slate Blue Gloss",
+        "image": "/media/94ca2aadbf330d637ed3.png",
+        "price": 30
+      },
+      {
+        "id": "vitalize-macro-method-backpack-30-9-qt",
+        "title": "The Vitalize™ Backpack | 30.9 QT",
+        "color": "Twilight",
+        "image": "/media/eb0347d734cbd715b7d6.png",
+        "price": 110
+      },
+      {
+        "id": "the-wellspring-bottle-24-oz",
+        "title": "The Wellspring Bottle | 24 OZ",
+        "color": "Twilight Gloss",
+        "image": "/media/9fd5c84e29573dfc8f33.png",
+        "price": 40
+      },
+      {
+        "id": "the-everyday-tumbler-16-oz",
+        "title": "The Everyday Tumbler | 16 OZ",
+        "color": "Cobalt",
+        "image": "/media/01ccb63d4fd55734262e.png",
+        "price": 30
+      },
+      {
+        "id": "standby-backpack-22-l",
+        "title": "The Standby Backpack | 22.2 QT",
+        "color": "Slate Blue",
+        "image": "/media/cb5ac8133229e6c6b10c.png",
+        "price": 170
+      },
+      {
+        "id": "cafe-to-go-travel-mug-16-oz",
+        "title": "The Café-To-Go Travel Mug | 16 OZ",
+        "color": "Cobalt",
+        "image": "/media/7014cb803256d59305c3.png",
+        "price": 25
+      },
+      {
+        "id": "the-everyday-tumbler-16-oz",
+        "title": "The Everyday Tumbler | 16 OZ",
+        "color": "Blue Dream Stone",
+        "image": "/media/d4295def2687770c2d08.png",
+        "price": 22.5
+      },
+      {
+        "id": "the-wellspring-bottle-24-oz",
+        "title": "The Wellspring Bottle | 24 OZ",
+        "color": "Slate Blue Gloss",
+        "image": "/media/c7edea9dc3322d274dce.png",
+        "price": 40
+      },
+      {
+        "id": "classic-legendary-bottle-1-5-qt",
+        "title": "Classic Legendary Bottle | 1.5 QT",
+        "color": "Dark Navy",
+        "image": "/media/9e5dcae40fd6920cd191.png",
+        "price": 45
+      },
+      {
+        "id": "the-all-day-slim-bottle-20-oz",
+        "title": "All Day Slim Bottle | 20 OZ",
+        "color": "Blue Sky Gloss",
+        "image": "/media/78cce218dcb4a3bccf08.png",
+        "price": 30
+      },
+      {
+        "id": "vitalize-shaker-bottle-20-oz",
+        "title": "The Vitalize™ Shaker Bottle | 20 OZ",
+        "color": "Cobalt Chartreuse",
+        "image": "/media/c535844d5fea7b4b488d.png",
+        "price": 40
+      },
+      {
+        "id": "vitalize-shaker-bottle-20-oz",
+        "title": "The Vitalize™ Shaker Bottle | 20 OZ",
+        "color": "Coastal Teal",
+        "image": "/media/948aeab0c299cab2716f.png",
+        "price": 24
+      }
+    ]
+  },
+  {
+    "name": "Purple",
+    "hex": "#9a52c8",
+    "items": [
+      {
+        "id": "the-district-pulse-mug-20-oz",
+        "title": "The District Pulse Mug | 20 OZ",
+        "color": "Purple Smoke Gloss",
+        "image": "/media/7099cf4535f3ed4a3556.png",
+        "price": 35
+      },
+      {
+        "id": "the-quencher-protour-flip-straw-tumbler-40-oz-fall-refresh",
+        "title": "The Quencher® ProTour Flip Straw Tumbler | 40 OZ",
+        "color": "Fig Gloss",
+        "image": "/media/97c0dd811be6d54181c3.png",
+        "price": 30
+      },
+      {
+        "id": "flowstate-spring-bottle-20-oz",
+        "title": "The Flowstate™ Spring Bottle | 20 OZ",
+        "color": "Purple Dust",
+        "image": "/media/b6ca4e6abc5f7dfcf83c.png",
+        "price": 30
+      },
+      {
+        "id": "quencher-h2-0-fluted-tumbler-30-oz",
+        "title": "The Quencher® H2.0 Fluted Tumbler | 30 OZ",
+        "color": "Mulberry Shine",
+        "image": "/media/14ec5caa9f1f665f572b.png",
+        "price": 22.5
+      },
+      {
+        "id": "the-wellspring-bottle-24-oz",
+        "title": "The Wellspring Bottle | 24 OZ",
+        "color": "Purple Smoke Gloss",
+        "image": "/media/3dddd7a568673e70c337.png",
+        "price": 40
+      },
+      {
+        "id": "the-quencher-protour-flip-straw-tumbler-40-oz-fall-refresh",
+        "title": "The Quencher® ProTour Flip Straw Tumbler | 40 OZ",
+        "color": "Fig Pinstripe",
+        "image": "/media/0dac9142ea4f7a517340.png",
+        "price": 30
+      },
+      {
+        "id": "the-all-day-midi-mini-lunch-boxes-6-qt",
+        "title": "All Day Midi Lunch Box | 6.3 QT",
+        "color": "Purple Dust",
+        "image": "/media/b9165d94aefa3c4adedd.png",
+        "price": 60
+      },
+      {
+        "id": "vitalize-shaker-bottle-20-oz",
+        "title": "The Vitalize™ Shaker Bottle | 20 OZ",
+        "color": "Purple Umbra",
+        "image": "/media/f2d57b0410bbe3d3d9da.png",
+        "price": 30
+      },
+      {
+        "id": "adventure-to-go-bottle-25-oz-fall-refresh",
+        "title": "Adventure To-Go Bottle | 25 OZ",
+        "color": "Fig Gloss",
+        "image": "/media/4a97739cd11d21bbba9f.png",
+        "price": 19.8
+      },
+      {
+        "id": "the-everyday-tumbler-16-oz",
+        "title": "The Everyday Tumbler | 16 OZ",
+        "color": "Purple Dust",
+        "image": "/media/e4f8c340a92fa1492e39.png",
+        "price": 30
+      },
+      {
+        "id": "flowstate-spring-bottle-20-oz-fall-refresh",
+        "title": "The Flowstate™ Spring Water Bottle | 20 OZ",
+        "color": "Fig Pinstripe",
+        "image": "/media/e1b587e1bd71775a5b16.png",
+        "price": 21
+      },
+      {
+        "id": "cafe-to-go-travel-mug-20-oz",
+        "title": "The Café-To-Go Travel Mug | 20 OZ",
+        "color": "Beetroot Shimmer",
+        "image": "/media/97f7702e488150bec6f4.png",
+        "price": 39
+      },
+      {
+        "id": "the-vitalize-tempo-bottle-24-oz",
+        "title": "The Vitalize™ Tempo Bottle | 24 OZ",
+        "color": "Purple Umbra",
+        "image": "/media/84d80e8a871f2b159347.png",
+        "price": 40
+      },
+      {
+        "id": "the-iceflow-flip-straw-tumbler-30-oz",
+        "title": "The IceFlow® Flip Straw Tumbler | 30 OZ",
+        "color": "Dark Blossom",
+        "image": "/media/650d207bec3641f3630c.png",
+        "price": 35
+      },
+      {
+        "id": "everyday-camp-cup-12-oz-fall-refresh",
+        "title": "Everyday Camp Cup 12 OZ",
+        "color": "Fig Gloss",
+        "image": "/media/9c3451aec0d51b73d1c6.png",
+        "price": 18
+      }
+    ]
+  },
+  {
+    "name": "White",
+    "hex": "#ffffff",
+    "items": [
+      {
+        "id": "the-everyday-suburban-mug-24-oz-0-71-l",
+        "title": "The Stay-Hot Camp Mug | 24 OZ",
+        "color": "Salt Gingerbread",
+        "image": "/media/ebce430747da05f8cf87.png",
+        "price": 21
+      },
+      {
+        "id": "the-wellspring-bottle-24-oz",
+        "title": "The Wellspring Bottle | 24 OZ",
+        "color": "Hammertone Frost",
+        "image": "/media/1db6644948f12b340240.png",
+        "price": 40
+      },
+      {
+        "id": "vitalize-macro-method-backpack-30-9-qt",
+        "title": "The Vitalize™ Backpack | 30.9 QT",
+        "color": "Frost Blur",
+        "image": "/media/952d50ef1567331abd1f.png",
+        "price": 69
+      },
+      {
+        "id": "stanley-lifted-spirits-steel-cooler-55-qt",
+        "title": "The Lifted Spirits™ Steel Cooler | 55 QT",
+        "color": "Cream Gloss",
+        "image": "/media/a227332ef214c39d879e.png",
+        "price": 550
+      },
+      {
+        "id": "the-vitalize-tempo-bottle-24-oz",
+        "title": "The Vitalize™ Tempo Bottle | 24 OZ",
+        "color": "Chalk",
+        "image": "/media/a59d6cb1a2576032fca5.png",
+        "price": 40
+      },
+      {
+        "id": "the-all-day-slim-bottle-20-oz",
+        "title": "All Day Slim Bottle | 20 OZ",
+        "color": "Cream",
+        "image": "/media/2cbfa75265765de6473e.png",
+        "price": 30
+      },
+      {
+        "id": "the-district-pulse-mug-20-oz",
+        "title": "The District Pulse Mug | 20 OZ",
+        "color": "Hammertone Frost",
+        "image": "/media/0685e052f830f45dae63.png",
+        "price": 35
+      },
+      {
+        "id": "the-cafe-to-go-travel-mug-12-oz",
+        "title": "The Café-To-Go Travel Mug | 12 OZ",
+        "color": "Salt Gingerbread",
+        "image": "/media/3da6bed0e37799f92420.png",
+        "price": 15
+      },
+      {
+        "id": "classic-legendary-useful-box-1-25-qt",
+        "title": "Classic Legendary Useful Box | 4.3 QT",
+        "color": "Cream",
+        "image": "/media/4aa436cc97ab822d90c9.png",
+        "price": 45
+      },
+      {
+        "id": "cafe-to-go-travel-mug-20-oz",
+        "title": "The Café-To-Go Travel Mug | 20 OZ",
+        "color": "Salt Shimmer",
+        "image": "/media/447c9e9a8701692e609c.png",
+        "price": 39
+      },
+      {
+        "id": "classic-legendary-camp-mug-12oz",
+        "title": "Classic Legendary Camp Mug | 12 OZ",
+        "color": "Hammertone Frost",
+        "image": "/media/e46b15a72500cc2871d3.png",
+        "price": 25
+      },
+      {
+        "id": "adventure-to-go-bottle-1-4-qt",
+        "title": "Adventure To-Go Bottle | 1.4 QT",
+        "color": "Frost",
+        "image": "/media/af24bdf5c7433b585914.png",
+        "price": 35
+      },
+      {
+        "id": "the-iceflow-flip-straw-tumbler-30-oz",
+        "title": "The IceFlow® Flip Straw Tumbler | 30 OZ",
+        "color": "Frost",
+        "image": "/media/c0fb1354cab1bd3b1afa.png",
+        "price": 35
+      },
+      {
+        "id": "clutch-bottle-16-oz",
+        "title": "The Stanley Clutch Bottle | 16 OZ",
+        "color": "Cream Gloss",
+        "image": "/media/d98f110156d42e430335.png",
+        "price": 55
+      },
+      {
+        "id": "the-steadfast-admiral-mug-20-oz",
+        "title": "The Steadfast Admiral Mug | 20 OZ",
+        "color": "Hammertone Frost",
+        "image": "/media/78b727ddf326b6903b4c.png",
+        "price": 30
+      }
+    ]
+  },
+  {
+    "name": "Grey",
+    "hex": "#808080",
+    "items": [
+      {
+        "id": "the-stay-hot-camp-mug-24-oz",
+        "title": "The Stay-Hot Camp Mug | 24 OZ",
+        "color": "Ash",
+        "image": "/media/8a8a626c72e614b5af86.png",
+        "price": 30
+      },
+      {
+        "id": "vitalize-shaker-bottle-20-oz",
+        "title": "The Vitalize™ Shaker Bottle | 20 OZ",
+        "color": "Sage Grey",
+        "image": "/media/bdfe8d59e1c0f441a3ce.png",
+        "price": 40
+      },
+      {
+        "id": "standby-tote-21-8-qt",
+        "title": "The Standby Tote | 21.8 QT",
+        "color": "Ash",
+        "image": "/media/4917024c13051f9ccefc.png",
+        "price": 170
+      },
+      {
+        "id": "quencher-protour-flipstraw-tumbler",
+        "title": "The Quencher® ProTour Flip Straw Tumbler | 40 OZ",
+        "color": "Sage Grey",
+        "image": "/media/03fa012492ebcca10999.png",
+        "price": 18
+      },
+      {
+        "id": "the-all-day-slim-bottle-20-oz",
+        "title": "All Day Slim Bottle | 20 OZ",
+        "color": "Ash",
+        "image": "/media/39f32878775cc7b2dade.png",
+        "price": 30
+      },
+      {
+        "id": "the-vitalize-tempo-bottle-24-oz",
+        "title": "The Vitalize™ Tempo Bottle | 24 OZ",
+        "color": "Stainless Steel Ash",
+        "image": "/media/773cd969d59d1d153f0a.png",
+        "price": 40
+      },
+      {
+        "id": "the-flowstate-spring-bottle-12-oz",
+        "title": "The FlowState™ Spring Bottle | 12 OZ",
+        "color": "Ash",
+        "image": "/media/e9d18d54f6587a0f19fe.png",
+        "price": 26
+      },
+      {
+        "id": "quencher-protour-flipstraw-tumbler",
+        "title": "The Quencher® ProTour Flip Straw Tumbler | 40 OZ",
+        "color": "Ash",
+        "image": "/media/9e54e84c20a101cf6896.png",
+        "price": 45
+      },
+      {
+        "id": "the-everyday-tumbler-16-oz",
+        "title": "The Everyday Tumbler | 16 OZ",
+        "color": "Stainless Steel Ash",
+        "image": "/media/a168eceba35caa9b0c13.png",
+        "price": 30
+      },
+      {
+        "id": "everyday-camp-cup-12-oz",
+        "title": "Everyday Camp Cup | 12 OZ",
+        "color": "Ash",
+        "image": "/media/9c528e0d41ac6d9222e1.png",
+        "price": 25
+      },
+      {
+        "id": "classic-legendary-bottle-1-5-qt",
+        "title": "Classic Legendary Bottle | 1.5 QT",
+        "color": "Hammertone Ash",
+        "image": "/media/b8ca85bb5d1a9f062313.png",
+        "price": 45
+      },
+      {
+        "id": "the-iceflow-flip-straw-tumbler-30-oz",
+        "title": "The IceFlow® Flip Straw Tumbler | 30 OZ",
+        "color": "Ash",
+        "image": "/media/aa3cfe0c39b41b6ce466.png",
+        "price": 35
+      },
+      {
+        "id": "quencher-protour-flipstraw-tumbler",
+        "title": "The Quencher® ProTour Flip Straw Tumbler | 40 OZ",
+        "color": "Stainless Steel Ash",
+        "image": "/media/fc49de79c8e24d0e3478.png",
+        "price": 45
+      },
+      {
+        "id": "the-textured-everyday-tumbler-16-oz",
+        "title": "The Textured Everyday Tumbler | 16 OZ",
+        "color": "Ash",
+        "image": "/media/2391871ed54b8e95c8cb.png",
+        "price": 33
+      },
+      {
+        "id": "the-textured-everyday-tumbler-20-oz",
+        "title": "The Textured Everyday Tumbler | 20 OZ",
+        "color": "Ash",
+        "image": "/media/d99885c566c9569aa872.png",
+        "price": 38
+      }
+    ]
+  },
+  {
+    "name": "Black",
+    "hex": "#000000",
+    "items": [
+      {
+        "id": "classic-easy-pour-growler-64-oz-last-call-1",
+        "title": "Classic Easy-Pour Growler | 64 OZ",
+        "color": "Hammertone Black",
+        "image": "/media/1051b6dd3179155eb8f9.png",
+        "price": 24
+      },
+      {
+        "id": "vitalize-macro-method-backpack-30-9-qt",
+        "title": "The Vitalize™ Backpack | 30.9 QT",
+        "color": "Black",
+        "image": "/media/6e552df894bbb077775d.png",
+        "price": 110
+      },
+      {
+        "id": "the-vitalize-tempo-bottle-24-oz",
+        "title": "The Vitalize™ Tempo Bottle | 24 OZ",
+        "color": "Black 2.0",
+        "image": "/media/b6e58621e06561cdb788.png",
+        "price": 40
+      },
+      {
+        "id": "stanley-lifted-spirits-steel-cooler-55-qt",
+        "title": "The Lifted Spirits™ Steel Cooler | 55 QT",
+        "color": "Black",
+        "image": "/media/4b1147653625637ea7c7.png",
+        "price": 550
+      },
+      {
+        "id": "vitalize-shaker-bottle-20-oz",
+        "title": "The Vitalize™ Shaker Bottle | 20 OZ",
+        "color": "Black 2.0",
+        "image": "/media/cb0fa84acc58f060fd17.png",
+        "price": 40
+      },
+      {
+        "id": "standby-backpack-22-l",
+        "title": "The Standby Backpack | 22.2 QT",
+        "color": "Black",
+        "image": "/media/2ac55fb3235b8a212b46.png",
+        "price": 170
+      },
+      {
+        "id": "the-all-day-slim-bottle-20-oz",
+        "title": "All Day Slim Bottle | 20 OZ",
+        "color": "Black Gloss",
+        "image": "/media/2000626efbcb9a31ae7b.png",
+        "price": 30
+      },
+      {
+        "id": "the-district-pulse-mug-16-oz",
+        "title": "The District Pulse Mug | 16 OZ",
+        "color": "Hammertone Black",
+        "image": "/media/43736e4643d1481ba5e1.png",
+        "price": 30
+      },
+      {
+        "id": "classic-legendary-camp-mug-12oz",
+        "title": "Classic Legendary Camp Mug | 12 OZ",
+        "color": "Black 2.0",
+        "image": "/media/338e48987f87180fa030.png",
+        "price": 25
+      },
+      {
+        "id": "quencher-protour-flipstraw-tumbler",
+        "title": "The Quencher® ProTour Flip Straw Tumbler | 40 OZ",
+        "color": "Carbon Ripple",
+        "image": "/media/5d772c254cf3dc0211fc.png",
+        "price": 45
+      },
+      {
+        "id": "the-flowstate-tote-21-1-qt",
+        "title": "The Flowstate™ Tote | 21.1 QT | 20 L",
+        "color": "Black",
+        "image": "/media/34f7405a7b12d1e1fab5.png",
+        "price": 70
+      },
+      {
+        "id": "the-wellspring-bottle-30-oz",
+        "title": "The Wellspring Bottle | 32 OZ",
+        "color": "Hammertone Black",
+        "image": "/media/816ed76a0b8570631376.png",
+        "price": 45
+      },
+      {
+        "id": "adventure-quencher-travel-tumbler-40-oz",
+        "title": "The Quencher® H2.0 Flowstate™ Tumbler | 40 OZ",
+        "color": "Black Geode",
+        "image": "/media/493e116910d705949538.png",
+        "price": 55
+      },
+      {
+        "id": "the-easy-carry-outdoor-cooler-strap-24-qt",
+        "title": "The Easy Carry Outdoor Cooler + Strap | 24 QT",
+        "color": "Black",
+        "image": "/media/7b8cb3695cef6ff63355.png",
+        "price": 130
+      },
+      {
+        "id": "adventure-fast-flow-water-jug-2g",
+        "title": "Adventure Fast Flow Water Jug 2G",
+        "color": "Black 2.0",
+        "image": "/media/d77393a7b02daf8dcfb1.png",
+        "price": 55
+      }
+    ]
+  },
+  {
+    "name": "Red",
+    "hex": "#e23b30",
+    "items": [
+      {
+        "id": "the-flowstate-mini-bottle-7-oz",
+        "title": "The Flowstate™ Mini Bottle | 7 OZ",
+        "color": "Red Brick Rose",
+        "image": "/media/2f88c5b00a50f667de54.png",
+        "price": 22
+      },
+      {
+        "id": "the-everyday-suburban-mug-24-oz-0-71-l",
+        "title": "The Stay-Hot Camp Mug | 24 OZ",
+        "color": "Rouge Bows",
+        "image": "/media/9ae46f79c73ff62e04fb.png",
+        "price": 21
+      },
+      {
+        "id": "the-vitalize-tempo-bottle-24-oz",
+        "title": "The Vitalize™ Tempo Bottle | 24 OZ",
+        "color": "Chili Black",
+        "image": "/media/74cac24c34c481f1c48d.png",
+        "price": 40
+      },
+      {
+        "id": "classic-legendary-camp-mug-12oz",
+        "title": "Classic Legendary Camp Mug | 12 OZ",
+        "color": "Red Brick",
+        "image": "/media/cdbd47fcfa9e89cc1c55.png",
+        "price": 18.75
+      },
+      {
+        "id": "adventure-to-go-bottle-1-4-qt",
+        "title": "Adventure To-Go Bottle | 1.4 QT",
+        "color": "Chili Red",
+        "image": "/media/7f6a69b64086c53a40ed.png",
+        "price": 35
+      },
+      {
+        "id": "adventure-fast-flow-water-jug-2g",
+        "title": "Adventure Fast Flow Water Jug 2G",
+        "color": "Chili Black",
+        "image": "/media/f4c645cae144848b88c6.png",
+        "price": 55
+      },
+      {
+        "id": "vitalize-shaker-bottle-20-oz",
+        "title": "The Vitalize™ Shaker Bottle | 20 OZ",
+        "color": "Chili Black",
+        "image": "/media/cac3f4bcba00dbcc84e5.png",
+        "price": 40
+      },
+      {
+        "id": "the-quencher-protour-flip-straw-tumbler-30-oz",
+        "title": "The Quencher® ProTour Flip Straw Tumbler | 30 OZ",
+        "color": "Rouge Holiday Stripe",
+        "image": "/media/6d6fdef2956269c59128.png",
+        "price": 27
+      },
+      {
+        "id": "the-stanley-pet-bowl-6-cups-1-4-l",
+        "title": "The Stanley Pet Bowl | 6-cups | 48 OZ",
+        "color": "Rouge Bows",
+        "image": "/media/1d2f055219bdd18691f2.png",
+        "price": 27
+      },
+      {
+        "id": "quencher-protour-flipstraw-tumbler",
+        "title": "The Quencher® ProTour Flip Straw Tumbler | 40 OZ",
+        "color": "Chili Black",
+        "image": "/media/502f968d01b066d94f92.png",
+        "price": 45
+      },
+      {
+        "id": "the-everyday-tumbler-16-oz-1",
+        "title": "Stanley 1913 x FARM Rio Everyday Tumbler | 16 OZ",
+        "color": "Farm Rio Painted Farm Red",
+        "image": "/media/f2ef777ada5801c9749e.png",
+        "price": 40
+      },
+      {
+        "id": "country-collection-iceflow-aerolight-flip-straw-bottle-24-oz",
+        "title": "The Country Collection IceFlow® Aerolight™ Flip Straw Bottle | 24 OZ",
+        "color": "Team Red Dark Blue",
+        "image": "/media/64fa0f8347ed3bf848a3.png",
+        "price": 24
+      },
+      {
+        "id": "country-collection-iceflow-aerolight-flip-straw-bottle-24-oz",
+        "title": "The Country Collection IceFlow® Aerolight™ Flip Straw Bottle | 24 OZ",
+        "color": "Team Red White",
+        "image": "/media/cc175bb0276ba8b1149f.png",
+        "price": 24
+      },
+      {
+        "id": "assembly-lunch-box-3-7-qt-3-5-l",
+        "title": "The Assembly Lunch Box | 3.7 QT | 3.5 L",
+        "color": "Chili",
+        "image": "/media/611b16b94e3a22028861.png",
+        "price": 25
+      },
+      {
+        "id": "vitalize-shaker-bottle-20-oz",
+        "title": "The Vitalize™ Shaker Bottle | 20 OZ",
+        "color": "Chili Red",
+        "image": "/media/fbec0b9d1af22507b48e.png",
+        "price": 40
+      }
+    ]
+  },
+  {
+    "name": "Yellow",
+    "hex": "#ffe403",
+    "items": [
+      {
+        "id": "flowstate-spring-bottle-20-oz",
+        "title": "The Flowstate™ Spring Bottle | 20 OZ",
+        "color": "Daffodil",
+        "image": "/media/ed321ff3e4f3a1baf333.png",
+        "price": 30
+      },
+      {
+        "id": "the-wellspring-bottle-24-oz",
+        "title": "The Wellspring Bottle | 24 OZ",
+        "color": "Dijon Gloss",
+        "image": "/media/a5ae069272801922653a.png",
+        "price": 40
+      },
+      {
+        "id": "iceflow-flip-straw-tumbler-30-oz",
+        "title": "The IceFlow® Flip Straw Tumbler | 30 OZ",
+        "color": "Atomic Gradient",
+        "image": "/media/565cb3b5fc365c65e26a.png",
+        "price": 21
+      },
+      {
+        "id": "adventure-cooler-16-qt",
+        "title": "The Easy Carry Outdoor Cooler | 16 QT",
+        "color": "Daffodil",
+        "image": "/media/a746f2f65353009986b4.png",
+        "price": 80
+      },
+      {
+        "id": "quencher-protour-flipstraw-tumbler",
+        "title": "The Quencher® ProTour Flip Straw Tumbler | 40 OZ",
+        "color": "Daffodil",
+        "image": "/media/2d1e002d02f63df73c9a.png",
+        "price": 45
+      },
+      {
+        "id": "iceflow-flip-straw-tumbler-30-oz",
+        "title": "The IceFlow® Flip Straw Tumbler | 30 OZ",
+        "color": "Daffodil Emerald",
+        "image": "/media/0f0595307a067ac349be.png",
+        "price": 26.25
+      },
+      {
+        "id": "midi-mini-lunch-boxes-4-qt",
+        "title": "All Day Mini Lunch Box | 4.2 QT",
+        "color": "Daffodil",
+        "image": "/media/c602a536983df2af1ed5.png",
+        "price": 45
+      },
+      {
+        "id": "country-collection-iceflow-tumbler-30-oz",
+        "title": "The Country Collection IceFlow® Tumbler | 30 OZ",
+        "color": "Team Yellow Green",
+        "image": "/media/130ddcb2c97d3ffbdecc.png",
+        "price": 24
+      },
+      {
+        "id": "the-all-day-slim-bottle-20-oz",
+        "title": "All Day Slim Bottle | 20 OZ",
+        "color": "Daffodil Gloss",
+        "image": "/media/941419a0d56fabb20263.png",
+        "price": 30
+      },
+      {
+        "id": "classic-legendary-bottle-1-5-qt",
+        "title": "Classic Legendary Bottle | 1.5 QT",
+        "color": "Dijon",
+        "image": "/media/cf6580c688d9b96d5f68.png",
+        "price": 45
+      },
+      {
+        "id": "the-quick-flip-go-bottle-24-oz",
+        "title": "The Quick Flip Go Bottle | 24 OZ",
+        "color": "Daffodil",
+        "image": "/media/0cb466d6e8d7cb94cbbe.png",
+        "price": 25
+      },
+      {
+        "id": "adventure-fast-flow-water-jug-2g",
+        "title": "Adventure Fast Flow Water Jug 2G",
+        "color": "Daffodil",
+        "image": "/media/8cabf7820a0c1585087b.png",
+        "price": 55
+      },
+      {
+        "id": "the-everyday-tumbler-16-oz",
+        "title": "The Everyday Tumbler | 16 OZ",
+        "color": "Daffodil",
+        "image": "/media/655360b35be836df87d9.png",
+        "price": 30
+      },
+      {
+        "id": "the-iceflow-flip-straw-tumbler-30-oz",
+        "title": "The IceFlow® Flip Straw Tumbler | 30 OZ",
+        "color": "Daffodil",
+        "image": "/media/91f556a8a4df55c452e4.png",
+        "price": 35
+      },
+      {
+        "id": "the-iceflow-flip-straw-tumbler-20-oz",
+        "title": "The IceFlow® Flip Straw Tumbler | 20 OZ",
+        "color": "Daffodil",
+        "image": "/media/e177a80792271f1c9a23.png",
+        "price": 30
+      }
+    ]
+  }
+]

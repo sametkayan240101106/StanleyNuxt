@@ -53,9 +53,10 @@ onBeforeUnmount(() => resize?.disconnect());
       <img
         :src="current.image"
         :alt="card.title + ' ' + current.color"
-        loading="eager"
+        loading="lazy"
       />
     </NuxtLink>
+    <slot />
     <div
       v-if="card.swatches.length > 1"
       class="gift-swatches"
@@ -125,7 +126,11 @@ onBeforeUnmount(() => resize?.disconnect());
       </button>
     </div>
     <p class="gift-variant" aria-live="polite">
-      {{ card.size }} | {{ current.color }}
+      {{
+        [card.size, current.color === "Default" ? "" : current.color]
+          .filter(Boolean)
+          .join(" | ")
+      }}
     </p>
     <div
       class="gift-badges"
@@ -135,7 +140,14 @@ onBeforeUnmount(() => resize?.disconnect());
         (compareAt && compareAt > price)
       "
     >
-      <span v-if="current.badge">{{ current.badge }}</span>
+      <span
+        v-if="current.badge"
+        :class="{
+          'gift-new':
+            current.badge === 'New Arrival' || current.badge === 'New',
+        }"
+        >{{ current.badge === "New" ? "New Arrival" : current.badge }}</span
+      >
       <span v-if="current.available === false">Sold Out</span>
       <span v-else-if="compareAt && compareAt > price" class="gift-sale-badge"
         >Sale</span
@@ -150,5 +162,32 @@ onBeforeUnmount(() => resize?.disconnect());
         ><MoneyText :amount="compareAt"
       /></del>
     </div>
+    <NuxtLink
+      class="gift-rating"
+      :to="{ ...to, hash: '#reviews' }"
+      :aria-label="
+        (card.rating || 0) +
+        ' out of 5, ' +
+        (card.reviewCount || 0) +
+        ' reviews'
+      "
+    >
+      <span class="gift-stars" aria-hidden="true">
+        <svg
+          v-for="n in 5"
+          :key="n"
+          viewBox="0 0 24 24"
+          :fill="n <= Math.round(card.rating || 0) ? 'currentColor' : 'none'"
+        >
+          <path
+            d="M12 1.5 15.2 8.5 23 9.6 17.3 15 18.8 22.6 12 18.9 5.2 22.6 6.7 15 1 9.6 8.8 8.5Z"
+            stroke="currentColor"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </span>
+      {{ card.reviewCount || 0 }}
+      {{ card.reviewCount === 1 ? "Review" : "Reviews" }}
+    </NuxtLink>
   </article>
 </template>
