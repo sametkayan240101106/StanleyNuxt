@@ -1,4 +1,15 @@
-export interface Product {
+export interface CompanyPage {
+  title: string;
+  intro: string;
+  hero?: boolean;
+  feed?: string;
+  sections: [string, string, string?, string?][];
+}
+export interface ProductRating {
+  rating?: number;
+  reviewCount?: number;
+}
+export interface Product extends ProductRating {
   id: string;
   title: string;
   price: number;
@@ -8,6 +19,12 @@ export interface Product {
   variants?: HomeColor[];
 }
 export interface Category {
+  showcase?: {
+    colors: Record<string, string | undefined>;
+    image?: string;
+    note?: string;
+    similar: boolean;
+  };
   id: string;
   title: string;
   items: string[];
@@ -25,7 +42,16 @@ export interface Feature extends Story {
   picks: Product[];
   links: { title: string; path: string }[];
 }
+export interface Personalization {
+  text: string;
+  font: "Classic" | "Bold" | "Serif" | "Script";
+  ink: "Graphite" | "Silver" | "Gold" | "White" | "Berry";
+  vertical: boolean;
+  x: number;
+  y: number;
+}
 export interface Line {
+  design?: Personalization;
   id: string;
   title: string;
   price: number;
@@ -34,12 +60,18 @@ export interface Line {
   quantity: number;
 }
 export interface Address {
+  state?: string;
+  company?: string;
+  apt?: string;
   name: string;
   street: string;
   city: string;
   zip: string;
 }
 export interface Order {
+  placedAt?: string;
+  discount?: number;
+  fee?: number;
   id: string;
   date: string;
   items: Line[];
@@ -54,9 +86,22 @@ export interface Review {
   body: string;
 }
 export interface Profile {
+  contactEmail?: string;
+  demoPayment?: boolean;
   uid: string;
   email: string;
   name: string;
+}
+export type FilterKey = "kind" | "size" | "color" | "priceRange";
+export type CatalogFilters = Record<FilterKey, string[]>;
+export interface CatalogResult extends Result<Product> {
+  collection?: {
+    title: string;
+    image?: string;
+    note?: string;
+    similar: boolean;
+  };
+  facets: CatalogFilters[];
 }
 export interface Result<T> {
   data: T[];
@@ -69,7 +114,26 @@ export interface Home {
   gifts: Product[];
   layout?: HomeLayout;
 }
+export interface ProductInfo {
+  crumbs: { id: string; title: string }[];
+  sizes: { id: string; title: string }[];
+  copy: string[];
+  features: string[];
+  specs: { title: string; value: string }[];
+  options: {
+    color: string;
+    group: string;
+    sku: string;
+    variant: string;
+    custom: boolean;
+    stock: boolean;
+    photos?: string[];
+  }[];
+  gallery: string[];
+}
 export interface Detail {
+  info: ProductInfo;
+  stars: Product[];
   product: Product;
   related: Product[];
 }
@@ -82,6 +146,7 @@ export interface Filters {
   max: number;
 }
 export type Panel =
+  | "account"
   | "cart"
   | "menu"
   | "login"
@@ -113,7 +178,7 @@ export interface HomeColor {
   price?: number;
   compareAt?: number;
 }
-export interface HomeGiftCard {
+export interface HomeGiftCard extends ProductRating {
   id: string;
   title: string;
   size: string;

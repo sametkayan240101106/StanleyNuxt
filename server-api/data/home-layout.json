@@ -125,7 +125,9 @@
         }
       ],
       "price": 27,
-      "compareAt": 45
+      "compareAt": 45,
+      "rating": 4.6,
+      "reviewCount": 3596
     },
     {
       "id": "quencher-protour-flip-straw-tumbler-30-oz-fall-refresh",
@@ -184,7 +186,9 @@
         }
       ],
       "price": 27,
-      "compareAt": 45
+      "compareAt": 45,
+      "rating": 4.7,
+      "reviewCount": 47
     },
     {
       "id": "the-quencher-h2-0-flowstate-tumbler-30-oz",
@@ -230,7 +234,9 @@
         }
       ],
       "price": 27,
-      "compareAt": 45
+      "compareAt": 45,
+      "rating": 4.4,
+      "reviewCount": 6952
     },
     {
       "id": "the-quick-flip-go-bottle-24-oz",
@@ -282,7 +288,9 @@
           "available": false
         }
       ],
-      "price": 25
+      "price": 25,
+      "rating": 4,
+      "reviewCount": 841
     },
     {
       "id": "the-quencher-h2-o-flowstate-tumbler-with-handle-20-oz",
@@ -393,7 +401,9 @@
           "available": false
         }
       ],
-      "price": 40
+      "price": 40,
+      "rating": 4.5,
+      "reviewCount": 933
     },
     {
       "id": "classic-easy-fill-wide-mouth-flask-8-oz",
@@ -427,7 +437,9 @@
           "available": false
         }
       ],
-      "price": 26
+      "price": 26,
+      "rating": 4.3,
+      "reviewCount": 110
     },
     {
       "id": "the-all-day-slim-bottle-20-oz",
@@ -527,7 +539,9 @@
           "available": true
         }
       ],
-      "price": 40
+      "price": 40,
+      "rating": 4.4,
+      "reviewCount": 462
     },
     {
       "id": "the-all-day-slim-bottle-34-oz",
@@ -573,7 +587,9 @@
           "price": 40
         }
       ],
-      "price": 40
+      "price": 40,
+      "rating": 4.1,
+      "reviewCount": 434
     },
     {
       "id": "quencher-protour-flipstraw-tumbler",
@@ -803,7 +819,9 @@
           "available": false
         }
       ],
-      "price": 45
+      "price": 45,
+      "rating": 4.5,
+      "reviewCount": 8763
     },
     {
       "id": "the-quencher-protour-flip-straw-tumbler-30-oz-83",
@@ -1003,7 +1021,9 @@
           "available": true
         }
       ],
-      "price": 40
+      "price": 40,
+      "rating": 4.6,
+      "reviewCount": 3596
     },
     {
       "id": "the-quencher-protour-flip-straw-tumbler-20-oz-82",
@@ -1143,7 +1163,9 @@
           "available": true
         }
       ],
-      "price": 35
+      "price": 35,
+      "rating": 4.5,
+      "reviewCount": 710
     },
     {
       "id": "the-quencher-protour-flip-straw-tumbler-14-oz",
@@ -1220,7 +1242,9 @@
           "available": true
         }
       ],
-      "price": 25
+      "price": 25,
+      "rating": 4.5,
+      "reviewCount": 991
     }
   ],
   "services": [
