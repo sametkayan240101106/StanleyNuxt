@@ -32,6 +32,7 @@ const address = {
   name: "Demo Student",
   street: "1 Example Lane",
   city: "Seattle",
+  state: "WA",
   zip: "98101",
 };
 const p = await (
@@ -66,13 +67,16 @@ for (const [key, value] of Object.entries({
 })) {
   const target = doc(db, key, uid);
   if (!(await getDoc(target)).exists()) await setDoc(target, { value });
+  const record = (await getDoc(target)).data()?.value;
+  if (key === "users" ? record?.uid !== uid : !Array.isArray(record))
+    throw new Error("Unexpected record in " + key);
+  try {
+    await getDoc(doc(db, key, "another-account"));
+    throw new Error("Access not restricted for " + key);
+  } catch (e) {
+    if (e.code !== "permission-denied") throw e;
+  }
 }
-try {
-  await getDoc(doc(db, "orders", "another-account"));
-  throw new Error("Access not restricted");
-} catch (e) {
-  if (e.code !== "permission-denied") throw e;
-}
-console.log("Demo account, example order and access rule verified");
+console.log("Demo account and six owner-only collections verified");
 await terminate(db);
 process.exit(0);

@@ -1,3 +1,4 @@
+import { mergeGuest, readGuest } from "~/lib/guest";
 import { initializeApp, getApps } from "firebase/app";
 import {
   getAuth,
@@ -14,10 +15,18 @@ import {
   doc,
   getDoc,
   setDoc,
+  writeBatch,
 } from "firebase/firestore";
 import type { Order, Line, Product, Review, Address } from "~/types";
 export default defineNuxtPlugin(async () => {
   const c = useRuntimeConfig().public;
+  if (
+    String(c.emulate) !== "true" &&
+    (c.firebaseProject.startsWith("demo-") ||
+      c.firebaseKey === "demo-key" ||
+      c.firebaseApp === "demo-app")
+  )
+    throw new Error("Configure Firebase before disabling the local emulators.");
   const fresh = !getApps().length;
   const app =
     getApps()[0] ||
@@ -42,8 +51,8 @@ export default defineNuxtPlugin(async () => {
   let active = "",
     version = 0;
   const guest = () => {
-    cart.lines = JSON.parse(localStorage.getItem("guestCart") || "[]");
-    fav.items = JSON.parse(localStorage.getItem("guestLikes") || "[]");
+    cart.lines = readGuest<Line>(localStorage.getItem("guestCart"));
+    fav.items = readGuest<Product>(localStorage.getItem("guestLikes"));
   };
   const sources = {
     users: () => user.profile,
@@ -57,7 +66,7 @@ export default defineNuxtPlugin(async () => {
     watch(
       () => JSON.stringify(read()),
       (s) => {
-        if (active) {
+        if (active && active === auth.currentUser?.uid) {
           setDoc(doc(db, key, active), { value: JSON.parse(s) }).catch(() =>
             ui.notify("Save failed. Check Firebase."),
           );
@@ -79,6 +88,8 @@ export default defineNuxtPlugin(async () => {
       guest();
       return;
     }
+    cart.lines = [];
+    fav.items = [];
     const read = async <T>(key: string, initial: T): Promise<T> => {
       const ref = doc(db, key, u.uid),
         snap = await getDoc(ref);
@@ -95,13 +106,25 @@ export default defineNuxtPlugin(async () => {
           email: u.email || "",
           name: u.email?.split("@")[0] || "Member",
         }),
-        read<Line[]>("carts", cart.lines),
-        read<Product[]>("favorites", fav.items),
+        read<Line[]>("carts", []),
+        read<Product[]>("favorites", []),
         read<Address[]>("addresses", []),
         read<Review[]>("reviews", []),
         read<Order[]>("orders", []),
       ]);
     if (n !== version) return;
+    const guestLines = readGuest<Line>(localStorage.getItem("guestCart"));
+    const guestLikes = readGuest<Product>(localStorage.getItem("guestLikes"));
+    if (guestLines.length || guestLikes.length) {
+      mergeGuest(lines, likes, guestLines, guestLikes);
+      const batch = writeBatch(db);
+      if (guestLines.length)
+        batch.set(doc(db, "carts", u.uid), { value: lines });
+      if (guestLikes.length)
+        batch.set(doc(db, "favorites", u.uid), { value: likes });
+      await batch.commit();
+      if (n !== version) return;
+    }
     Object.assign(user, { profile, addresses, reviews, orders });
     cart.lines = lines;
     fav.items = likes;

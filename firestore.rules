@@ -2,7 +2,15 @@ rules_version = '2';
 service cloud.firestore {
  match /databases/{db}/documents {
   match /{bucket}/{uid} {
-   allow read,write: if request.auth != null && request.auth.uid == uid && bucket in ['users','carts','favorites','addresses','orders','reviews'];
+   function owner() {
+    return request.auth != null && request.auth.uid == uid &&
+      bucket in ['users','carts','favorites','addresses','orders','reviews'];
+   }
+   allow get: if owner();
+   allow create, update: if owner() &&
+     request.resource.data.keys().hasOnly(['value']) &&
+     ((bucket == 'users' && request.resource.data.value is map && request.resource.data.value.uid == uid)
+      || (bucket != 'users' && request.resource.data.value is list));
   }
  }
 }
