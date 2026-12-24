@@ -1,78 +1,58 @@
 {
   "teasers": [
     {
-      "title": "Holiday favorites",
+      "title": "New arrivals",
       "items": [
         {
-          "image": "/media/fa16db2b1a16488249af.jpg",
-          "to": "/products/cafe-to-go-travel-mug-20-oz?color=Beetroot%20Shimmer",
-          "title": "Trail Mug 20 OZ"
+          "image": "/media/122226-HP-Discover-1.jpg",
+          "title": "Quencher ProTour in Pale Earth Ripple",
+          "to": "/products/quencher-protour-flipstraw-tumbler?variant=53975038165352"
         },
         {
-          "image": "/media/031e4754c2ad82b73638.jpg",
-          "to": "/products/the-transit-flip-top-mug-20-oz-1?color=Black%20Geode",
-          "title": "Transit Mug 20 OZ"
+          "image": "/media/122226-HP-Discover-2.jpg",
+          "title": "Flowstate Spring Bottle in Carbon Ripple",
+          "to": "/products/flowstate-spring-bottle-20-oz?variant=53975037968744"
         },
         {
-          "image": "/media/45ab4e465d919e8b0d8c.jpg",
-          "to": "/products/the-wellspring-bottle-24-oz?color=Dried%20Pine%20Gloss",
-          "title": "Trail Bottle 24 OZ"
-        }
-      ]
-    },
-    {
-      "title": "Grab stocking stuffers",
-      "items": [
-        {
-          "image": "/media/47d271a36259913bbbaa.jpg",
-          "to": "/products/the-flowstate-mini-bottle-7-oz?color=Rose%20Quartz%20Gloss",
-          "title": "Trail Bottle 7 OZ"
+          "image": "/media/122226-HP-Discover-3.jpg",
+          "title": "Quencher ProTour in Pink Salt Ripple",
+          "to": "/products/quencher-protour-flipstraw-tumbler?variant=53975038198120"
         },
         {
-          "image": "/media/1a89de0238a7944a84b8.jpg",
-          "to": "/products/the-mesa-rose-reserved-wine-tumbler?color=Black%20Geode",
-          "title": "Trail Tumbler #328"
-        },
-        {
-          "image": "/media/d9418d97db5f65ac37b4.jpg",
-          "to": "/products/cafe-to-go-travel-mug-20-oz?color=Salt%20Shimmer",
-          "title": "Trail Mug 20 OZ"
-        },
-        {
-          "image": "/media/cfaf9fb0b8310c3733d7.jpg",
-          "to": "/products/the-stay-hot-stacking-cup-10-oz?color=Rose%20Quartz",
-          "title": "Trail Cup 10 OZ"
+          "image": "/media/122226-HP-Discover-4.jpg",
+          "title": "Flowstate Spring Bottle in Pale Earth Ripple",
+          "to": "/products/flowstate-spring-bottle-20-oz?variant=53975038001512"
         }
       ]
     }
   ],
   "heroes": [
     {
-      "wide": "/media/f84ea8a936d77c7e56fa.jpg",
-      "small": "/media/d063d35fa90f5d136420.jpg",
-      "title": "Wrap up the gifts",
-      "copy": "Last minute still counts.\nOrder with expedited shipping to get yours in time.",
-      "to": "/pages/holiday-gift-guide",
+      "wide": "/media/122226-HP-Hero-D.jpg",
+      "small": "/media/122226-HP-Hero-M.jpg",
       "logo": "",
-      "align": "bottom-right"
+      "title": "The good goes on",
+      "copy": "Fresh finishes. Familiar favorites.\nMade for gifting and everyday routines.",
+      "to": "/collections/new-arrivals",
+      "align": "intro"
     },
     {
-      "wide": "/media/716dc8f27272e851d743.jpg",
-      "small": "/media/88a3f65b99b99d128248.jpg",
-      "title": "Warm wishes,\nfrom Rio.",
-      "copy": "",
-      "to": "/collections/stanley-1913-x-farm-rio-collab",
-      "logo": "/media/f40713901a8e3014b2ae.png",
-      "align": "top-left"
-    },
-    {
-      "wide": "/media/35a755a50d718cd9b902.jpg",
-      "small": "/media/e96c6f642317b404c138.jpg",
-      "title": "Two of a kind",
-      "copy": "25% off matching gifts for people and pets.",
+      "wide": "/media/122226-HP-Hero-2-D.jpg",
+      "small": "/media/122226-HP-Hero-2-M.jpg",
+      "logo": "",
+      "title": "",
+      "copy": "Ends 12/31 at 11:59PM PST. Exclusions apply.",
       "to": "/collections/sale",
+      "align": "sale"
+    },
+    {
+      "wide": "/media/122226-HP-Hero-3-D-v2.jpg",
+      "small": "/media/122226-HP-Hero-3-M-v2.jpg",
       "logo": "",
-      "align": "bottom-left"
+      "title": "Bring your favorites",
+      "copy": "A little prep. Plenty of fuel for lunch with Stanley 1913 essentials.",
+      "to": "/collections/lunch-boxes",
+      "align": "lunch"
     }
   ],
   "lifestyle": [
@@ -1286,5 +1266,33 @@
       "title": "New Arrivals",
       "to": "/collections/new-arrivals"
     }
-  ]
+  ],
+  "feature": {
+    "wide": "/media/122226-HP-FtProduct-D.jpg",
+    "small": "/media/122226-HP-FtProduct-M.jpg",
+    "title": "Ready to go",
+    "eyebrow": "Everyday essentials",
+    "items": [
+      {
+        "title": "Flowstate™ Tote 10L",
+        "image": "/media/122226-HP-FtProduct-2.png",
+        "to": "/products/the-flowstate-tote-10-6-qt?variant=53974942155112"
+      },
+      {
+        "title": "The Flowstate™ Mini Bottle",
+        "image": "/media/122226-HP-FtProduct-1.png",
+        "to": "/products/the-flowstate-mini-bottle-7-oz?variant=53974941860200"
+      },
+      {
+        "title": "Flowstate™ Tote 30L",
+        "image": "/media/122226-HP-FtProduct-3.png",
+        "to": "/products/the-flowstate-tote-31-7-qt?variant=53974942548328"
+      },
+      {
+        "title": "The Flowstate™ Mini Bottle",
+        "image": "/media/122226-HP-FtProduct-4.png",
+        "to": "/products/the-flowstate-mini-bottle-7-oz?variant=53974941794664"
+      }
+    ]
+  }
 }

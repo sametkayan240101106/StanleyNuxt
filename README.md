@@ -2,7 +2,9 @@
 
 Stanley 1913 ABD mağazasının gezinme, kampanya, varyant ve alışveriş akışlarını çalışmak için hazırlanmış bağımsız bir Nuxt uygulaması. Siteyi seçme gerekçesi, geniş koleksiyon yapısı ile aynı ürünün farklı renk ve boyutlarını masaüstü ve mobilde karşılaştırma olanağıdır. Ticari kullanıma veya herkese açık yayına yönelik değildir.
 
-**[Öğretim üyesi için beş dakikalık inceleme rehberi](docs/DEMO.md)** · [Demo videosu](Demo.mp4) · [Teknik rapor](RAPOR.md)
+**[Güncel sesli sunum · 7 dk 30 sn · 1080p](Stanley-Sesli-Sunum-1080p.mp4)** · [İnceleme rehberi](docs/DEMO.md) · [Teknik rapor](RAPOR.md)
+
+Sunumda güncel ana sayfa, mobil menü, ürün seçimi ve örnek sipariş akışı ilgili Vue bileşenleri ve Pinia depolarıyla birlikte gösterilir. GitHub önizlemesi açılmazsa video sayfasındaki **Download raw file** düğmesiyle dosyayı indirebilirsiniz.
 
 ## Kurulum
 

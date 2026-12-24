@@ -1032,10 +1032,11 @@ body:has(dialog[open]) {
 .home-teaser-image {
   display: block;
   overflow: hidden;
-  border-radius: 3px;
+  border-radius: 12px;
   background: #f6f6f6;
 }
 .home-teaser-image img {
+  width: 100%;
   aspect-ratio: 636/876;
   object-fit: cover;
   transition: transform 0.55s cubic-bezier(0.25, 0.46, 0.45, 0.94);
@@ -1880,7 +1881,7 @@ footer.stanley-footer {
   gap: 32px;
 }
 .home-carousel--teaser .hc-track > * {
-  flex-basis: calc((100% - 73.6px) / 3.3);
+  flex-basis: calc((100% - 68px) / 3.08);
 }
 .home-carousel--products .hc-track > * {
   flex-basis: calc((100% - 48px) / 3);

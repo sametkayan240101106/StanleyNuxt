@@ -78,3 +78,9 @@ Delivery, Shipping ve Payment ayrı ekranlara ayrıldı. Eksik adım kontrolü, 
 
 ## Mobil görünüm, veri eşitleme ve teslim
 Ana sayfa ve koleksiyon dört genişlikte incelendi. Küçük ekranlarda ürün boyutları, ödeme özeti, sabit işlem alanı ve mağaza işaretleri düzenlendi. BagIcon sarmalayıcısı kaldırıldı. CheckField tercih formuna bağlandı. Misafir favorileri ve sepeti girişte birleştirilir. Yerel Firestore erişim denetimi altı koleksiyona genişletildi. 27 test, tür denetimi, üretim derlemesi, statik üretim ve 846 rota kontrolü geçti. Derleme paket boyutu ve Nitro önbellek sürücüsü uyarıları verdi. Canlı Firebase kullanılmadı. Eski kayıtlar videoda etiketlendi ve güncel akışlar yazıyla eklendi. docs/DEMO.md inceleme adımlarını içerir.
+
+## Ana sayfa kampanya güncellemesi
+Stanley ABD ana sayfasının 22 Aralık kampanyaları için 16 görsel yerelleştirildi. New arrivals ve Ready to go bağlantıları katalogdaki renk seçeneklerine bağlandı. Ana sayfadaki hediye alanlarının yerini yeni kampanyalar aldı. 27 test ve Nuxt tür kontrolü geçti. Chrome'da 1425 ve 390 piksel genişliklerde görsellerin yüklenmesi, sayfa genişliği ve iki ürün şeridinin okları kontrol edildi.
+
+## Full HD sesli sunum
+Güncel ana sayfa, referans karşılaştırmaları, kod görünümleri ve örnek sipariş akışı yeniden kaydedildi. Önceki Türkçe ses korundu. 1920×1080 piksel, 20 kare/saniye ve 9000 kare doğrulandı. README üzerinden sunuma erişilebilir. 27 test tekrar geçti.

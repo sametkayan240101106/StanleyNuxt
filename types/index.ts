@@ -187,7 +187,15 @@ export interface HomeGiftCard extends ProductRating {
   compareAt?: number;
   swatches: HomeColor[];
 }
+export interface HomeFeature {
+  title: string;
+  eyebrow: string;
+  wide: string;
+  small: string;
+  items: HomeImageLink[];
+}
 export interface HomeLayout {
+  feature: HomeFeature;
   teasers: { title: string; items: HomeImageLink[] }[];
   heroes: HomeHero[];
   lifestyle: HomeImageLink[];

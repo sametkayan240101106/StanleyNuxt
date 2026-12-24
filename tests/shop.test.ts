@@ -88,11 +88,21 @@ test("home campaigns and variant previews refer to local files and catalog produ
   expect(layout).toBeDefined();
   if (!layout) throw Error("Home layout missing");
   expect(layout.heroes).toHaveLength(3);
-  expect(layout.teasers.map((t) => t.items.length)).toEqual([3, 4]);
+  expect(layout.teasers.map((t) => t.items.length)).toEqual([4]);
+  expect(layout.feature.items).toHaveLength(4);
+  for (const item of [...layout.teasers[0].items, ...layout.feature.items]) {
+    const url = new URL(item.to, base);
+    expect(products.some((p) => p.id === url.pathname.split("/").pop())).toBe(
+      true,
+    );
+  }
   expect(layout.lifestyle).toHaveLength(2);
   expect(layout.cards).toHaveLength(12);
   expect(layout.services).toHaveLength(3);
   const photos = [
+    layout.feature.small,
+    layout.feature.wide,
+    ...layout.feature.items.map((item) => item.image),
     ...layout.heroes.flatMap((h) => [h.wide, h.small, h.logo].filter(Boolean)),
     ...layout.teasers.flatMap((t) => t.items.map((i) => i.image)),
     ...layout.lifestyle.map((i) => i.image),
