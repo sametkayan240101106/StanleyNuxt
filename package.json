@@ -9,6 +9,7 @@
     "generate": "nuxt generate",
     "check": "nuxt typecheck",
     "test": "vitest run",
+    "test:routes": "node scripts/test-routes.mjs",
     "postinstall": "nuxt prepare",
     "demo": "node scripts/start.mjs",
     "seed": "node scripts/seed.mjs",

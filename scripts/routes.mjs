@@ -33,6 +33,7 @@ const groups = {
   Markalar: data("brands").map((b) => "/brands/" + b),
   Koleksiyonlar: data("categories").map((c) => "/collections/" + c.id),
   Ürünler: data("products").map((p) => "/products/" + p.id),
+  "Tasarım örneği": ["/customize/adventure-quencher-travel-tumbler-30-oz"],
   İçerik: data("stories").map((s) => s.path),
 };
 const paths = Object.values(groups).flat();
@@ -71,9 +72,12 @@ if (process.argv.includes("--test")) {
     while (queue.length) {
       const path = queue.shift();
       try {
-        const response = await fetch("http://127.0.0.1:3100" + path, {
-          signal: AbortSignal.timeout(15000),
-        });
+        const response = await fetch(
+          "http://127.0.0.1:" + (process.env.TEST_PORT || "3100") + path,
+          {
+            signal: AbortSignal.timeout(15000),
+          },
+        );
         const body = await response.text();
         if (
           !response.ok ||

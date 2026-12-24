@@ -572,6 +572,10 @@ Siparişler için örnek kayıt kullanılır. Ödeme adımları dolu sepet ve ot
 - `/products/vitalize-shaker-bottle-20-oz-arsenal`
 - `/products/wellspring-bottle-16-oz-arsenal`
 
+## Tasarım örneği (1)
+
+- `/customize/adventure-quencher-travel-tumbler-30-oz`
+
 ## İçerik (290)
 
 - `/pages/rewards`

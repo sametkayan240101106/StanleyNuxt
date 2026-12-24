@@ -1,4 +1,9 @@
 export default defineNuxtConfig({
+  buildDir: ["build", "generate"].includes(
+    process.env.npm_lifecycle_event || "",
+  )
+    ? ".nuxt-release"
+    : ".nuxt",
   compatibilityDate: "2025-07-01",
   devtools: { enabled: false },
   modules: ["@pinia/nuxt"],
@@ -17,7 +22,13 @@ export default defineNuxtConfig({
   app: {
     head: {
       htmlAttrs: { lang: "en" },
-      link: [{ rel: "icon", href: "/stanley.svg" }],
+      link: [
+        {
+          rel: "icon",
+          type: "image/png",
+          href: "/media/d81defbe5b76a64f185f.png",
+        },
+      ],
     },
     pageTransition: { name: "page", mode: "out-in" },
   },
@@ -25,6 +36,7 @@ export default defineNuxtConfig({
     "/": { ssr: true },
     "/collections/**": { ssr: true },
     "/products/**": { ssr: true },
+    "/customize/**": { ssr: true },
     "/brands/**": { ssr: true },
     "/explore": { ssr: true },
     "/search": { ssr: true },
