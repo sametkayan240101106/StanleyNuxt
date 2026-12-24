@@ -1,0 +1,152 @@
+[
+  {
+    "city": "Seattle",
+    "state": "Washington",
+    "code": "WA",
+    "zip": "98101",
+    "area": "Pike Street",
+    "lat": 47.61,
+    "lon": -122.33,
+    "products": ["Drinkware", "Coolers"]
+  },
+  {
+    "city": "Portland",
+    "state": "Oregon",
+    "code": "OR",
+    "zip": "97205",
+    "area": "Pearl District",
+    "lat": 45.52,
+    "lon": -122.68,
+    "products": ["Drinkware", "Food storage"]
+  },
+  {
+    "city": "San Francisco",
+    "state": "California",
+    "code": "CA",
+    "zip": "94103",
+    "area": "Market Street",
+    "lat": 37.77,
+    "lon": -122.42,
+    "products": ["Drinkware", "Bags"]
+  },
+  {
+    "city": "Los Angeles",
+    "state": "California",
+    "code": "CA",
+    "zip": "90012",
+    "area": "Grand Avenue",
+    "lat": 34.05,
+    "lon": -118.24,
+    "products": ["Drinkware", "Coolers", "Bags"]
+  },
+  {
+    "city": "Phoenix",
+    "state": "Arizona",
+    "code": "AZ",
+    "zip": "85004",
+    "area": "Central Avenue",
+    "lat": 33.45,
+    "lon": -112.07,
+    "products": ["Drinkware", "Food storage"]
+  },
+  {
+    "city": "Denver",
+    "state": "Colorado",
+    "code": "CO",
+    "zip": "80202",
+    "area": "Union Station",
+    "lat": 39.74,
+    "lon": -104.99,
+    "products": ["Drinkware", "Bags", "Coolers"]
+  },
+  {
+    "city": "Dallas",
+    "state": "Texas",
+    "code": "TX",
+    "zip": "75201",
+    "area": "Arts District",
+    "lat": 32.78,
+    "lon": -96.8,
+    "products": ["Drinkware", "Food storage"]
+  },
+  {
+    "city": "Austin",
+    "state": "Texas",
+    "code": "TX",
+    "zip": "78701",
+    "area": "Congress Avenue",
+    "lat": 30.27,
+    "lon": -97.74,
+    "products": ["Drinkware", "Coolers"]
+  },
+  {
+    "city": "Minneapolis",
+    "state": "Minnesota",
+    "code": "MN",
+    "zip": "55401",
+    "area": "North Loop",
+    "lat": 44.98,
+    "lon": -93.27,
+    "products": ["Drinkware", "Bags"]
+  },
+  {
+    "city": "Chicago",
+    "state": "Illinois",
+    "code": "IL",
+    "zip": "60601",
+    "area": "The Loop",
+    "lat": 41.88,
+    "lon": -87.63,
+    "products": ["Drinkware", "Coolers", "Food storage"]
+  },
+  {
+    "city": "Atlanta",
+    "state": "Georgia",
+    "code": "GA",
+    "zip": "30303",
+    "area": "Peachtree Street",
+    "lat": 33.75,
+    "lon": -84.39,
+    "products": ["Drinkware", "Bags"]
+  },
+  {
+    "city": "Miami",
+    "state": "Florida",
+    "code": "FL",
+    "zip": "33131",
+    "area": "Brickell",
+    "lat": 25.76,
+    "lon": -80.19,
+    "products": ["Drinkware", "Coolers"]
+  },
+  {
+    "city": "Washington",
+    "state": "District of Columbia",
+    "code": "DC",
+    "zip": "20001",
+    "area": "City Center",
+    "lat": 38.91,
+    "lon": -77.04,
+    "products": ["Drinkware", "Food storage"]
+  },
+  {
+    "city": "New York",
+    "state": "New York",
+    "code": "NY",
+    "zip": "10001",
+    "area": "Chelsea",
+    "lat": 40.75,
+    "lon": -73.99,
+    "products": ["Drinkware", "Bags", "Food storage"]
+  },
+  {
+    "city": "Boston",
+    "state": "Massachusetts",
+    "code": "MA",
+    "zip": "02108",
+    "area": "Beacon Hill",
+    "lat": 42.36,
+    "lon": -71.06,
+    "products": ["Drinkware", "Coolers"]
+  }
+]

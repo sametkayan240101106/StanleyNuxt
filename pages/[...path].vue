@@ -1,16 +1,32 @@
 <script setup lang="ts">
-import type { Feature } from "~/types";
+import type { Feature, Story } from "~/types";
+import { companyPage } from "~/lib/company";
 const route = useRoute(),
-  api = useMarket(),
-  selected = ref(0);
+  api = useMarket();
 const { data, error, status, refresh } = await useFetch<Feature>("/story", {
   baseURL: api,
   query: { path: computed(() => route.path) },
 });
 if (error.value?.statusCode === 404) throw createError({ statusCode: 404 });
-useMeta(() => data.value?.title || "Story");
+const page = computed(() => companyPage(route.path));
+const feed = computed(
+  () => page.value?.feed || (route.path.match(/^\/blogs\/([^/]+)$/)?.[1] ?? ""),
+);
+const archive = await useAsyncData(
+  () => "articles-" + feed.value,
+  async () => {
+    if (!feed.value) return [];
+    const prefix = "/blogs/" + feed.value + "/";
+    return (await $fetch<Story[]>(api + "/stories")).filter((s) =>
+      s.path.startsWith(prefix),
+    );
+  },
+);
+useMeta(() => page.value?.title || data.value?.title || "Story");
 const kind = computed(() => route.path.split("/")[1]);
 const destination = computed(() => {
+  if (kind.value === "blogs")
+    return route.path.split("/").slice(0, 3).join("/");
   const map = [
     ["tracking", "/account/orders"],
     ["terms", "/terms"],
@@ -54,55 +70,37 @@ const summary = computed(() => {
     links[destination.value] || "Pick a finish and explore the collection."
   );
 });
-watch(
-  () => route.path,
-  () => (selected.value = 0),
-);
 </script>
 <template>
   <LoadState
     :failed="!!error"
     :pending="status === 'pending'"
     @retry="refresh()"
-    ><article v-if="data" class="wrap story">
-      <template
-        v-if="route.path === '/pages/holiday-gift-guide' && data.picks?.length"
-        ><h1>Holiday Gift Guide</h1>
-        <section class="gift">
-          <div>
-            <h2>Shop by color</h2>
-            <p>Choose a gift for every shade of winter.</p>
-            <div class="chips">
-              <button
-                v-for="(p, i) in data.picks"
-                :key="p.id"
-                :aria-label="p.title"
-                :aria-pressed="i === selected"
-                @click="selected = i"
-              >
-                <PhotoFrame :src="p.gallery[0]" :alt="p.title" />
-              </button>
-            </div>
-            <NuxtLink
-              class="action"
-              :to="'/products/' + data.picks[selected].id"
-              >{{ data.picks[selected].title }}</NuxtLink
-            >
-          </div>
-          <Transition name="fade" mode="out-in"
-            ><PhotoFrame
-              :key="selected"
-              :src="data.picks[selected].gallery[0]"
-              :alt="data.picks[selected].title"
-          /></Transition></section
-      ></template>
-      <template v-else
-        ><small>{{
-          kind === "blogs" ? "STANLEY JOURNAL" : "STANLEY 1913"
-        }}</small>
-        <h1>{{ data.title }}</h1>
-        <p>{{ summary }}</p></template
-      >
+    ><CompanySection
+      v-if="data && (page || feed)"
+      :key="route.path"
+      :content="
+        page ?? {
+          title: data.title,
+          intro: 'Explore the journal.',
+          sections: [],
+        }
+      "
+      :story="data"
+      :articles="archive.data.value ?? []"
+      :pending="archive.status.value === 'pending'"
+      :failed="!!archive.error.value"
+      @retry="archive.refresh()"
+    />
+    <article v-else-if="data" class="wrap story">
+      <small>{{ kind === "blogs" ? "STANLEY JOURNAL" : "STANLEY 1913" }}</small>
+      <h1>{{ data.title }}</h1>
+      <p v-if="kind === 'blogs'">
+        <NuxtLink class="link" :to="destination"
+          >← Back to the archive</NuxtLink
+        >
+      </p>
+      <p v-else>{{ summary }}</p>
       <ProductGrid
         v-if="data.picks?.length"
         rail
@@ -123,9 +121,11 @@ watch(
         >
       </div>
       <NuxtLink class="action" :to="destination">{{
-        destination === "/search"
-          ? "Shop all"
-          : "Explore " + destination.split("/").pop()?.replaceAll("-", " ")
+        kind === "blogs"
+          ? "More stories"
+          : destination === "/search"
+            ? "Shop all"
+            : "Explore " + destination.split("/").pop()?.replaceAll("-", " ")
       }}</NuxtLink>
     </article></LoadState
   >

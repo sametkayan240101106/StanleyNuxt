@@ -5,8 +5,11 @@ const expanded = ref<string[]>([]);
 const email = ref("");
 const subscribed = ref(false);
 const cookies = ref(false);
-const analytics = ref(false);
-const advertising = ref(false);
+const { analytics, advertising, load, save } = useCookiePreferences();
+function openCookies() {
+  load();
+  cookies.value = true;
+}
 function toggle(title: string) {
   expanded.value = expanded.value.includes(title)
     ? expanded.value.filter((s) => s !== title)
@@ -19,13 +22,7 @@ function subscribe() {
   }
 }
 function saveCookies() {
-  localStorage.setItem(
-    "stanley-cookie-preferences",
-    JSON.stringify({
-      analytics: analytics.value,
-      advertising: advertising.value,
-    }),
-  );
+  save();
   cookies.value = false;
 }
 const socials = [
@@ -53,7 +50,7 @@ const socials = [
 </script>
 <template>
   <footer class="stanley-footer">
-    <div class="stanley-footer-news">
+    <div id="newsletter" class="stanley-footer-news">
       <div>
         <h2>Be the first to know</h2>
         <p>Hear about new arrivals, sales, and other news.</p>
@@ -99,9 +96,9 @@ const socials = [
       <div class="footer-help">
         <h2>Need Help?</h2>
         <div>
-          <NuxtLink to="/account/orders">Track My Order</NuxtLink
+          <NuxtLink to="/pages/order-tracking">Track My Order</NuxtLink
           ><NuxtLink to="/returns">Start A Return</NuxtLink
-          ><NuxtLink to="/contact">Contact Us</NuxtLink>
+          ><NuxtLink to="/pages/contact">Contact Us</NuxtLink>
         </div>
       </div>
       <div class="footer-menus">
@@ -130,7 +127,7 @@ const socials = [
               v-if="menu.title === 'Legal'"
               class="footer-cookie"
               type="button"
-              @click="cookies = true"
+              @click="openCookies"
             >
               Cookie Preferences
             </button>
@@ -150,7 +147,10 @@ const socials = [
     <div
       v-if="cookies"
       class="footer-cookie-overlay"
-      @click.self="cookies = false"
+      @click.self="
+        load();
+        cookies = false;
+      "
     >
       <section role="dialog" aria-modal="true" aria-label="Cookie Preferences">
         <h2>Cookie Preferences</h2>
@@ -164,7 +164,14 @@ const socials = [
           ><input v-model="advertising" type="checkbox" /> Advertising
           cookies</label
         ><button class="action" @click="saveCookies">Save preferences</button
-        ><button @click="cookies = false">Close</button>
+        ><button
+          @click="
+            load();
+            cookies = false;
+          "
+        >
+          Close
+        </button>
       </section>
     </div>
   </footer>
