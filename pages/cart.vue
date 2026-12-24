@@ -2,5 +2,5 @@
 useMeta(() => "Shopping bag");
 </script>
 <template>
-  <main class="narrow"><BagContents /></main>
+  <div class="full-bag"><BagContents /></div>
 </template>

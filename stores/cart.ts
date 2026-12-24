@@ -1,13 +1,20 @@
 import { defineStore } from "pinia";
-import type { Line, Product } from "~/types";
+import type { Line, Product, Personalization } from "~/types";
+import { lineKey } from "../lib/personalization";
 export const useCart = defineStore("cart", () => {
   const lines = ref<Line[]>([]);
   const total = computed(() =>
     lines.value.reduce((s, l) => s + l.quantity * l.price, 0),
   );
   const count = computed(() => lines.value.reduce((s, l) => s + l.quantity, 0));
-  function add(p: Product, color: string, quantity = 1) {
-    let row = lines.value.find((l) => l.id === p.id && l.color === color);
+  function add(
+    p: Product,
+    color: string,
+    quantity = 1,
+    design?: Personalization,
+  ) {
+    const key = lineKey({ id: p.id, color, design });
+    const row = lines.value.find((l) => lineKey(l) === key);
     if (row) row.quantity += quantity;
     else
       lines.value.push({
@@ -17,6 +24,7 @@ export const useCart = defineStore("cart", () => {
         image:
           p.variants?.find((v) => v.color === color)?.image || p.gallery[0],
         color,
+        ...(design ? { design: { ...design } } : {}),
         quantity,
       });
   }
