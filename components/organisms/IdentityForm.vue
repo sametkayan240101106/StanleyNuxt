@@ -22,7 +22,9 @@ async function submit() {
     ui.panel = "";
     const next = String(route.query.next || "");
     await navigateTo(
-      next.startsWith("/checkout/") || next.startsWith("/account/")
+      next.startsWith("/checkout/") ||
+        next.startsWith("/account/") ||
+        /^\/pages\/order-tracking(?:\?order=[a-z0-9-]+)?$/i.test(next)
         ? next
         : "/account",
     );

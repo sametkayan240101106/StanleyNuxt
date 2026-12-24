@@ -1,17 +1,34 @@
 <script setup lang="ts">
+defineProps<{ compact?: boolean }>();
+const ui = useUi();
 const { $identity } = useNuxtApp();
+const links = [
+  ["Profile", "/account"],
+  ["Orders", "/account/orders"],
+  ["Favorites", "/account/favorites"],
+  ["Rewards", "/pages/rewards"],
+  ["Take Back", "/pages/take-back-program"],
+  ["Contact Us", "/pages/contact-help-support"],
+  ["FAQ", "/pages/faq"],
+] as const;
 async function logout() {
+  ui.panel = "";
   await $identity("logout");
   await navigateTo("/");
 }
 </script>
 <template>
-  <nav class="stack">
-    <NuxtLink to="/account">Profile</NuxtLink
-    ><NuxtLink to="/account/orders">Orders</NuxtLink
-    ><NuxtLink to="/account/addresses">Addresses</NuxtLink
-    ><NuxtLink to="/account/favorites">Favorites</NuxtLink
-    ><NuxtLink to="/account/reviews">Reviews</NuxtLink
-    ><ActionButton light @click="logout">Sign out</ActionButton>
+  <nav
+    aria-label="Account"
+    :class="compact ? 'account-options' : 'account-sidebar'"
+  >
+    <NuxtLink
+      v-for="[label, path] in links"
+      :key="path"
+      :to="path"
+      @click="ui.panel = ''"
+      >{{ label }}</NuxtLink
+    >
+    <button v-if="!compact" type="button" @click="logout">Sign Out</button>
   </nav>
 </template>

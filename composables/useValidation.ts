@@ -7,7 +7,8 @@ export const useValidation = () => ({
         ? "Use at least eight characters"
         : "",
   address: (a: Address) =>
-    Object.values(a).some((v) => !v.trim()) || !/^\d{5}$/.test(a.zip)
+    [a.name, a.city, a.street, a.zip].some((v) => !v.trim()) ||
+    !/^\d{5}$/.test(a.zip)
       ? "Complete every field and enter a 5 digit ZIP code"
       : "",
   payment: (confirmed: boolean, method: string) =>

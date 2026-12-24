@@ -1,4 +1,5 @@
 <script setup lang="ts">
+defineProps<{ embedded?: boolean }>();
 const auth = useAuth(),
   ui = useUi();
 function edit(i: number) {
@@ -13,6 +14,8 @@ function edit(i: number) {
       :key="i"
       :address="a"
       @edit="edit(i)"
-    /><ActionButton light @click="edit(-1)">Add address</ActionButton>
+    /><ActionButton v-if="!embedded" light @click="edit(-1)"
+      >Add address</ActionButton
+    >
   </div>
 </template>
